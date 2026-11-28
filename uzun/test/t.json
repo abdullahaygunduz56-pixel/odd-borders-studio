@@ -1,0 +1,6 @@
+{"hiz":"-8%","sahneler":[
+{"tip":"kart","no":"#1","baslik":"Test Chapter","alt":"A quick engine test","sure":2.0},
+{"tip":"harita","soz":"Cyprus is split into two parts by a buffer zone.","vurgu":["Cyprus","N. Cyprus"],"kart":"1974"},
+{"tip":"harita","soz":"Alaska and Russia meet at the Bering Strait.","vurgu":["Russia",{"bolge":"Alaska","ulke":"United States of America"}]},
+{"tip":"foto","soz":"This is a photo scene with a caption.","dosya":"foto/t.jpg","yazi":"Test caption","kredi":"Test credit","yon":"sol"}
+]}
