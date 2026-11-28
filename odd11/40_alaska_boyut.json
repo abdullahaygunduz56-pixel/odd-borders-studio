@@ -1,0 +1,41 @@
+{
+ "kanca": "Alaska Is Bigger Than These 3 States Combined",
+ "ulkeler": [
+  {
+   "bolge": "Alaska",
+   "ulke": "United States of America"
+  },
+  {
+   "bolge": "Texas",
+   "ulke": "United States of America"
+  },
+  {
+   "bolge": "California",
+   "ulke": "United States of America"
+  },
+  {
+   "bolge": "Montana",
+   "ulke": "United States of America"
+  }
+ ],
+ "cumleler": [
+  "Alaska is bigger than Texas, California and Montana combined.",
+  "Those are the next three largest states in America.",
+  "Alaska covers about one point seven million square kilometers.",
+  "Texas, California and Montana together cover about one point five million.",
+  "Yet only about seven hundred thousand people live in Alaska.",
+  "Did you know Alaska was this big?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "1.7M KM²"
+  },
+  {
+   "cumle": 3,
+   "metin": "1.5M KM²"
+  }
+ ],
+ "yorum_sorusu": "Did you know it was this big?",
+ "takip": "Follow · Next: The oldest republic"
+}

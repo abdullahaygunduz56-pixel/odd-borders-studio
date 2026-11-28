@@ -1,0 +1,25 @@
+
+## A Felaket kasabası belgeseli
+  [tr] 1,352 (Traces of Life, tr) | 1,239 (Natsu..6, tr)
+  [es] 17,350,699 (Eric Tro, es) | 2,791,737 (MenteExplosiva, es) | 2,012,254 (Mundo Sin Frontera, es-419)
+  [de] 7,090,382 (Um Documentário, pt-BR) | 2,590,918 (Um Documentário, pt-BR) | 977,824 (Astraway, en)
+
+## B Mega mühendislik
+  [tr] 4,550 (Olağanüstü Gerçekl, None) | 1,760 (DEV İŞLER, None) | 1,105 (DEV İŞLER, None)
+  [es] 32,440 (Curiosidades Incrí, pt-BR) | 695 (Segredos do Planet, None) | 418 (KADO explica, pt-BR)
+  [de] 275,754 (Megabauten, de) | 86,627 (Gigantische Bauwer, de-DE) | 1,654 (Gigantische Bauwer, de-DE)
+
+## C Her X açıklandı
+  [tr] 1,253 (Katman 66, None)
+  [es] 6,541,823 (Johanvii, es) | 6,309,457 (Johanvii, es) | 3,546,166 (Johanvii, es)
+  [de] 918,179 (Dinge Erklärt – Ku, de) | 16,874 (AstroFakt, de) | 1,363 (Tiefenraum, de-DE)
+
+## D Antik destan tüm hikaye
+  [tr] 144,876 (ANZU YAPIM, tr) | 122,838 (Şiirin Mekanı - Hi, tr) | 82,389 (Shockvoice, tr)
+  [es] 10,106,769 (Universal Spain, es) | 8,917,549 (Universal Pictures, es) | 6,035,585 (Destripando la His, es)
+  [de] 560,524 (MrWissen2go Geschi, de) | 498,401 (BeHaind, de-DE)
+
+## E Soyu tükenmiş son fotoğraflar
+  [tr] 2,790,323 (Gölge Paradoksu, tr) | 344,417 (Yaban vibes, tr) | 305,451 (YaVuZ TyLeR, tr)
+  [es] 4,758,748 (Jason Thores, es-419) | 4,292,398 (Mundo de Fábulas, es) | 2,481,503 (Criaturas Extrañas, es)
+  [de] 295,471 (Wissenswert, de) | 44,402 (Welt der Fabeln, de) | 16,628 (Welt der Fabeln, de)

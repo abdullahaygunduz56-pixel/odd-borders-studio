@@ -1,0 +1,29 @@
+{
+ "kanca": "The Landlocked Country With a Navy",
+ "ulkeler": [
+  "Bolivia",
+  "Chile",
+  "Peru"
+ ],
+ "yer": {
+  "yer": "Lake Titicaca",
+  "ad": "Lake Titicaca"
+ },
+ "yer_km": 200,
+ "cumleler": [
+  "This country has no coastline, but it still has a navy.",
+  "Bolivia lost its coast to Chile after a war in the eighteen eighties.",
+  "But it never gave up its navy.",
+  "Today thousands of sailors patrol Lake Titicaca and the country's rivers.",
+  "And every year, Bolivia celebrates a Day of the Sea.",
+  "Should a country without a sea have a navy?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 1,
+   "metin": "1884"
+  }
+ ],
+ "yorum_sorusu": "Should it keep its navy?",
+ "takip": "Follow · Next: The lake with no border"
+}

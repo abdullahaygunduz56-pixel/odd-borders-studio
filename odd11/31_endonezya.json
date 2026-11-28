@@ -1,0 +1,30 @@
+{
+ "kanca": "Indonesia Is Wider Than the United States",
+ "ulkeler": [
+  "Indonesia"
+ ],
+ "cumleler": [
+  "This country is wider than the United States.",
+  "From east to west, Indonesia stretches about five thousand one hundred kilometers.",
+  "The mainland United States is about four thousand five hundred kilometers across.",
+  "Indonesia is made of more than seventeen thousand islands.",
+  "And with around two hundred eighty million people, it has the fourth largest population on Earth.",
+  "Did you know Indonesia was this big?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 1,
+   "metin": "5,100 KM"
+  },
+  {
+   "cumle": 2,
+   "metin": "4,500 KM"
+  },
+  {
+   "cumle": 3,
+   "metin": "17,000+ ISLANDS"
+  }
+ ],
+ "yorum_sorusu": "Did you know it was this big?",
+ "takip": "Follow · Next: The highest border on Earth"
+}

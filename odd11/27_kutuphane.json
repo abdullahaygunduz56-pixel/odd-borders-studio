@@ -1,0 +1,28 @@
+{
+ "kanca": "This Library Is in Two Countries",
+ "ulkeler": [
+  "United States of America",
+  "Canada"
+ ],
+ "yer": {
+  "yer": "Derby Line",
+  "ulke": "United States of America"
+ },
+ "yer_km": 4,
+ "cumleler": [
+  "This library sits on the border between the United States and Canada.",
+  "A black line on the floor marks where one country ends and the other begins.",
+  "The front door is in the United States, but most of the books are in Canada.",
+  "Upstairs there is an opera house. The stage is in Canada, while most of the seats are in the US.",
+  "It opened in nineteen oh four, built across the line on purpose.",
+  "Would you read a book in two countries at once?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 4,
+   "metin": "1904"
+  }
+ ],
+ "yorum_sorusu": "Would you read in two countries?",
+ "takip": "Follow · Next: Greenland's real size"
+}

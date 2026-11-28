@@ -1,0 +1,21 @@
+{
+ "kanca": "Can you see tomorrow from here?",
+ "ulkeler": [
+  "Russia",
+  "United States of America"
+ ],
+ "yer": "Little Diomede Island",
+ "cumleler": [
+  "Two islands sit in the Bering Strait.",
+  "One belongs to Russia and one to the United States.",
+  "Little Diomede is American.",
+  "Big Diomede is less than four kilometers away.",
+  "The date line runs between them."
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "3.8 km"
+  }
+ ]
+}

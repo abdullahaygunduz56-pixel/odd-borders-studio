@@ -1,0 +1,24 @@
+{
+ "kanca": "Why does Namibia have this long arm?",
+ "ulkeler": [
+  "Namibia",
+  "Botswana"
+ ],
+ "yer": {
+  "bolge": "Zambezi",
+  "ulke": "Namibia"
+ },
+ "cumleler": [
+  "Namibia has a long thin strip.",
+  "It sticks out between Botswana and Angola.",
+  "This is the Caprivi Strip.",
+  "Germany traded for it in 1890 to reach the Zambezi river.",
+  "The river turned out not to be navigable."
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "1890"
+  }
+ ]
+}

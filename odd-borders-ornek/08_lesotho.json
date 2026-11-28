@@ -1,0 +1,22 @@
+{
+ "kanca": "This Country Has the Highest Low Point",
+ "ulkeler": [
+  "Lesotho",
+  "South Africa"
+ ],
+ "cumleler": [
+  "In one country, even the lowest point is fourteen hundred meters above the sea.",
+  "It is Lesotho, completely surrounded by South Africa.",
+  "No other country on Earth has a lowest point this high.",
+  "More than eighty percent of the country lies above eighteen hundred meters.",
+  "That is why it is nicknamed the Kingdom in the Sky.",
+  "Its mountains also made it hard to conquer, which helped it stay separate.",
+  "So this small kingdom sits like a fortress in the middle of another country."
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "1,400 m"
+  }
+ ]
+}

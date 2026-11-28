@@ -1,0 +1,30 @@
+{
+ "kanca": "The World's Biggest Lake Is Called a Sea",
+ "ulkeler": [
+  "Kazakhstan",
+  "Russia",
+  "Azerbaijan",
+  "Iran",
+  "Turkmenistan"
+ ],
+ "cumleler": [
+  "The world's biggest lake is called a sea.",
+  "The Caspian Sea is bigger than the whole of Germany.",
+  "Five countries surround it: Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan.",
+  "For decades they argued whether it was a lake or a sea, because the rules for dividing it are different.",
+  "In twenty eighteen they signed a deal giving it a special status of its own.",
+  "So, lake or sea? What do you think?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 1,
+   "metin": "371,000 KM²"
+  },
+  {
+   "cumle": 4,
+   "metin": "2018"
+  }
+ ],
+ "yorum_sorusu": "Lake or sea?",
+ "takip": "Follow · Next: America you can't drive to"
+}

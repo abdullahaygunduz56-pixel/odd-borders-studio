@@ -1,0 +1,37 @@
+{
+ "kanca": "Why Does California's Border Bend?",
+ "ulkeler": [
+  {
+   "bolge": "California",
+   "ulke": "United States of America"
+  },
+  {
+   "bolge": "Nevada",
+   "ulke": "United States of America"
+  }
+ ],
+ "yer": {
+  "yer": "Lake Tahoe",
+  "ulke": "United States of America"
+ },
+ "yer_km": 90,
+ "cumleler": [
+  "California's eastern border starts straight, then suddenly bends.",
+  "It runs between California and Nevada.",
+  "The bend happens right here, in the middle of Lake Tahoe.",
+  "In eighteen forty nine, California's founders drew the line with simple coordinates.",
+  "Straight down the hundred and twentieth meridian, from Oregon to Lake Tahoe.",
+  "Then a diagonal line all the way to the Colorado River, to keep the Sierra Nevada inside California.",
+  "That is why Lake Tahoe is split between two states, and the border takes a sharp turn in the water."
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "1849"
+  },
+  {
+   "cumle": 4,
+   "metin": "120° W"
+  }
+ ]
+}

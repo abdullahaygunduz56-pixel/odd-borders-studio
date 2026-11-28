@@ -1,0 +1,30 @@
+{
+ "kanca": "Why Does Britain Own This French Island?",
+ "ulkeler": [
+  "United Kingdom",
+  "France"
+ ],
+ "yer": "Jersey",
+ "yer_km": 70,
+ "cumleler": [
+  "This island is just twenty two kilometers from France, but it belongs to the British Crown.",
+  "It sits in the sea between the United Kingdom and France.",
+  "This is Jersey, one of the Channel Islands.",
+  "It was once part of the Duchy of Normandy, whose dukes also became kings of England.",
+  "In twelve oh four, England lost Normandy, but Jersey stayed loyal to the English crown.",
+  "Today it is not even part of the United Kingdom. It has its own government and laws.",
+  "So is Jersey British or French?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 0,
+   "metin": "22 km"
+  },
+  {
+   "cumle": 4,
+   "metin": "1204"
+  }
+ ],
+ "yorum_sorusu": "British or French?",
+ "takip": "Follow for a new odd border every day"
+}

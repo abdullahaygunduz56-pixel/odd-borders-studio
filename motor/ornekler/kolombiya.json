@@ -1,0 +1,25 @@
+{
+ "kanca": "Why do Colombia and Venezuela argue over this sea?",
+ "ulkeler": [
+  "Colombia",
+  "Venezuela"
+ ],
+ "yer": "Gulf of Venezuela",
+ "cumleler": [
+  "Colombia and Venezuela share a long land border.",
+  "It runs for about two thousand two hundred kilometers.",
+  "But the Gulf of Venezuela was never fully divided.",
+  "In 1987 a naval standoff raised tensions.",
+  "The sea border is still debated today."
+ ],
+ "kartlar": [
+  {
+   "cumle": 1,
+   "metin": "2,219 km"
+  },
+  {
+   "cumle": 3,
+   "metin": "1987"
+  }
+ ]
+}

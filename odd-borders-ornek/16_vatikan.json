@@ -1,0 +1,29 @@
+{
+ "kanca": "A Country Smaller Than a Golf Course",
+ "ulkeler": [
+  "Italy"
+ ],
+ "yer": "Vatican",
+ "yer_km": 4,
+ "cumleler": [
+  "The smallest country in the world is inside a city.",
+  "It sits in the middle of Rome, completely surrounded by Italy.",
+  "This is Vatican City, less than half a square kilometer.",
+  "The popes once ruled a large part of central Italy, called the Papal States.",
+  "In eighteen seventy, Italy took Rome, and the popes refused to accept it.",
+  "In nineteen twenty nine, a treaty finally made the Vatican an independent country.",
+  "Could you live in a country you can walk across in twenty minutes?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "0.44 km²"
+  },
+  {
+   "cumle": 5,
+   "metin": "1929"
+  }
+ ],
+ "yorum_sorusu": "Would you live here?",
+ "takip": "Follow · Next: Spain's town inside France"
+}

@@ -1,0 +1,24 @@
+{
+ "kanca": "Why is Russia inside the EU?",
+ "ulkeler": [
+  "Poland",
+  "Lithuania"
+ ],
+ "yer": {
+  "bolge": "Kaliningrad",
+  "ulke": "Russia"
+ },
+ "cumleler": [
+  "A piece of Russia sits far from the rest of the country.",
+  "It is squeezed between Poland and Lithuania.",
+  "It is called Kaliningrad, once the German city of Königsberg.",
+  "The Soviet Union took it after World War Two.",
+  "When the Soviet Union collapsed, it was cut off from Russia."
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "1945"
+  }
+ ]
+}

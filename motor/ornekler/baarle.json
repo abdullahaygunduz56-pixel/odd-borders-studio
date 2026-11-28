@@ -1,0 +1,24 @@
+{
+ "kanca": "Belgium or Netherlands? Both?",
+ "ulkeler": [
+  "Belgium",
+  "Netherlands"
+ ],
+ "yer": {
+  "yer": "Baarle-Hertog",
+  "ulke": "Belgium"
+ },
+ "cumleler": [
+  "There is a town where the border runs through houses.",
+  "It sits between Belgium and the Netherlands.",
+  "Baarle-Hertog is a Belgian town broken into many pieces.",
+  "Medieval land deals created the patchwork.",
+  "Nobody ever cleaned it up."
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "22 enclaves"
+  }
+ ]
+}

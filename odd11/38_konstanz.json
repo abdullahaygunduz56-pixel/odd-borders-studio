@@ -1,0 +1,29 @@
+{
+ "kanca": "This Lake Has No Border",
+ "ulkeler": [
+  "Germany",
+  "Switzerland",
+  "Austria"
+ ],
+ "yer": {
+  "yer": "Lake Constance"
+ },
+ "yer_km": 80,
+ "cumleler": [
+  "This lake has no official border.",
+  "Lake Constance is shared by Germany, Switzerland and Austria.",
+  "But the three countries have never agreed where the lines run on the water.",
+  "Switzerland says the border runs down the middle. Austria says the lake belongs to all three together.",
+  "Germany has never taken a clear position.",
+  "In practice, they simply share it, and it works.",
+  "Should every border be this relaxed?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 0,
+   "metin": "NO BORDER"
+  }
+ ],
+ "yorum_sorusu": "Should every border be like this?",
+ "takip": "Follow · Next: India's islands near Indonesia"
+}

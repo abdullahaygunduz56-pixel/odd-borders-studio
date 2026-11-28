@@ -1,0 +1,27 @@
+{
+ "kanca": "The Country Shaped Like a River",
+ "ulkeler": [
+  "Gambia",
+  "Senegal"
+ ],
+ "cumleler": [
+  "This country is almost completely swallowed by another.",
+  "The Gambia is surrounded by Senegal on every side except its short coastline.",
+  "It follows the Gambia River for about four hundred eighty kilometers, but in places it is less than fifty kilometers wide.",
+  "Britain and France drew the border along the river in eighteen eighty nine.",
+  "It is the smallest country on mainland Africa.",
+  "Could you find it on a map without help?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "480 KM"
+  },
+  {
+   "cumle": 3,
+   "metin": "1889"
+  }
+ ],
+ "yorum_sorusu": "Could you find it on a map?",
+ "takip": "Follow · Next: Atlantic to Pacific... going east"
+}

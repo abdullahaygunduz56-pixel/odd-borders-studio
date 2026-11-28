@@ -1,0 +1,37 @@
+{
+ "kanca": "Why Does Oklahoma Have a Handle?",
+ "ulkeler": [
+  {
+   "bolge": "Oklahoma",
+   "ulke": "United States of America"
+  },
+  {
+   "bolge": "Texas",
+   "ulke": "United States of America"
+  }
+ ],
+ "yer": {
+  "yer": "Oklahoma Panhandle",
+  "ulke": "United States of America",
+  "ad": "Panhandle"
+ },
+ "cumleler": [
+  "Oklahoma has a long, thin strip sticking out to the west.",
+  "It sits right on top of Texas.",
+  "This is the Oklahoma Panhandle.",
+  "When Texas joined the United States as a slave state, it could not keep land north of a line where slavery was banned.",
+  "That left a thin strip with no state and no government, known as No Man's Land.",
+  "For about forty years, it had no laws and no courts of its own.",
+  "In eighteen ninety, the strip was finally added to Oklahoma, giving the state its handle."
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "36°30' N"
+  },
+  {
+   "cumle": 6,
+   "metin": "1890"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "kanca": "A Spanish Town Trapped in France",
+ "ulkeler": [
+  "Spain",
+  "France"
+ ],
+ "yer": {
+  "yer": "Llívia",
+  "ulke": "Spain"
+ },
+ "yer_km": 30,
+ "cumleler": [
+  "This Spanish town is completely surrounded by France.",
+  "It sits just north of the border between Spain and France, in the Pyrenees.",
+  "This is Llívia, about thirteen square kilometers.",
+  "In sixteen fifty nine, Spain gave France thirty three villages in this valley.",
+  "But Llívia was officially a town, not a village.",
+  "So it stayed Spanish, and today a road connects it to Spain.",
+  "Is that a clever loophole or a mistake?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "1659"
+  },
+  {
+   "cumle": 3,
+   "metin": "33 villages"
+  }
+ ],
+ "yorum_sorusu": "Loophole or mistake?",
+ "takip": "Follow · Next: Britain's island next to France"
+}

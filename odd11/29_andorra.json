@@ -1,0 +1,25 @@
+{
+ "kanca": "The French President Is Also a Prince",
+ "ulkeler": [
+  "Andorra",
+  "France",
+  "Spain"
+ ],
+ "cumleler": [
+  "The President of France is also the prince of another country.",
+  "Andorra sits high in the Pyrenees, between France and Spain.",
+  "It has two co-princes: the French President and a Spanish bishop.",
+  "This unusual deal dates back to twelve seventy eight.",
+  "Neither prince lives in Andorra.",
+  "Today Andorra runs its own government, but the two princes are still its heads of state.",
+  "Would you want a foreign leader as your prince?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "1278"
+  }
+ ],
+ "yorum_sorusu": "Would you accept a foreign prince?",
+ "takip": "Follow · Next: A village touching its country at 1 point"
+}

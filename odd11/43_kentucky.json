@@ -1,0 +1,38 @@
+{
+ "kanca": "The Piece of Kentucky You Can't Drive To",
+ "ulkeler": [
+  {
+   "bolge": "Kentucky",
+   "ulke": "United States of America"
+  },
+  {
+   "bolge": "Tennessee",
+   "ulke": "United States of America"
+  },
+  {
+   "bolge": "Missouri",
+   "ulke": "United States of America"
+  }
+ ],
+ "yer": {
+  "yer": "Kentucky Bend",
+  "ulke": "United States of America"
+ },
+ "yer_km": 30,
+ "cumleler": [
+  "This piece of Kentucky can only be reached by road through Tennessee.",
+  "It's called the Kentucky Bend, a loop of land inside a curve of the Mississippi River.",
+  "When the border was drawn, surveyors didn't know the river bent back on itself.",
+  "So the line cut this loop off from the rest of Kentucky.",
+  "Only around twenty people live there today.",
+  "Have you ever heard of this place?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 4,
+   "metin": "~20 PEOPLE"
+  }
+ ],
+ "yorum_sorusu": "Had you heard of it?",
+ "takip": "Follow · Next: The lake called a sea"
+}

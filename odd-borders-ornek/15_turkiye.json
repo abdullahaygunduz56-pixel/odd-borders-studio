@@ -1,0 +1,34 @@
+{
+ "kanca": "Turkey Is in Europe AND Asia?",
+ "ulkeler": [
+  "Turkey",
+  "Greece",
+  "Bulgaria"
+ ],
+ "yer": {
+  "yer": "Bosphorus",
+  "ulke": "Turkey"
+ },
+ "yer_km": 110,
+ "cumleler": [
+  "Turkey is one of the few countries that sits on two continents.",
+  "Only about three percent of it is in Europe, next to Greece and Bulgaria.",
+  "This is the Bosphorus, a strait that splits Istanbul between Europe and Asia.",
+  "At its narrowest, it is only about seven hundred meters wide.",
+  "The Ottoman Empire once ruled much of southeastern Europe.",
+  "After the Balkan Wars and World War One, only this small piece remained.",
+  "So is Turkey a European country or an Asian one?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 1,
+   "metin": "3% in Europe"
+  },
+  {
+   "cumle": 3,
+   "metin": "700 m"
+  }
+ ],
+ "yorum_sorusu": "Europe or Asia?",
+ "takip": "Follow · Next: The smallest country on Earth"
+}

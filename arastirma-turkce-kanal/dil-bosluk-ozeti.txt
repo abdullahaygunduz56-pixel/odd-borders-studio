@@ -1,0 +1,9 @@
+257:### 16 Kasım — Dil taşıma fırsat araştırması (yt/firsat.py, yt/firsat.json, yt/dil-kontrol.txt)
+258-- Kullanıcı: tutmuş konsepti başka dile taşıyalım (Paleoz örneği; gerçek: 10 vid, 26.3K abone, 3.58M izlenme; Mythora kopyası 351 abone).
+259-- EN patlayanlar (2025-06 sonrası açılan): Um Documentário (PT, 1 saatlik felaket kasabası belgeseli, 132K/7 ay), Overengineered (mega mühendislik, Japonya duvarı 4.9M), Bluntly Explained/Paintify ("Every X explained"), Animated History (+Indonesia sürümü 53K = taşıma kanıtı), Deep Dive History (antik destanlar tüm hikâye), Mavora, Yesterday, Nils History.
+260-- Boşluklar: TR felaket kasabası belgeseli YOK (1.3K), TR mega mühendislik çok zayıf (4.5K), TR "Every X explained" yok; ES mega mühendislik boş (sonuçlar Portekizce/küçük); DE felaket belgeseli boş. Dolu: ES felaket/açıklama/destan/soyu tükenmiş, TR soyu tükenmiş (2.79M).
+261-- Öneri: ES mega mühendislik (uydu harita becerimize uygun, RPM iyi) veya TR felaket belgeseli (kullanıcı dili bilir). Seçim bekleniyor.
+262-
+263-### 16 Kasım — KÖKTEN ÇÖZÜM: Şablon Motoru (sablon/motor/, sablon/sablon-motoru.zip) + Güncelleme 11
+264-- Kullanıcı bıktı ("hata istemiyorum"). Kök sebep: görüntü kararları LLM'de. Çözüm: YZ sadece konu.json (ülke kodu, koordinat, cümleler) yazar; motor.py kamera/vurgu/etiket(polylabel, serbest alan)/yazı bantlarını kodla hesaplar, kod kalite kontrolü, çıkış kodu 0/2/3.
+265-- Test: darien.json ve kaliningrad.json TAMAM. 3 işçiyle ~3 dk / 35 sn video (ilk çalıştırmada karo indirme uzun).

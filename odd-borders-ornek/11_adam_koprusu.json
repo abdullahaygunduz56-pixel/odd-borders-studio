@@ -1,0 +1,28 @@
+{
+ "kanca": "You Could Once Walk From India to Sri Lanka?",
+ "ulkeler": [
+  "India",
+  "Sri Lanka"
+ ],
+ "yer": "Adam's Bridge",
+ "yer_km": 120,
+ "cumleler": [
+  "There is a chain of sandbanks that almost connects two countries.",
+  "It stretches across the sea between India and Sri Lanka.",
+  "This is Adam's Bridge, also called Ram Setu, about forty eight kilometers long.",
+  "Today the sea above it is only one to ten meters deep.",
+  "According to temple records, people could walk across it until the fifteenth century.",
+  "Then storms are said to have broken it apart.",
+  "In Hindu tradition, it is the bridge built for Lord Rama, which is why so many people still know its name."
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "48 km"
+  },
+  {
+   "cumle": 3,
+   "metin": "1–10 m deep"
+  }
+ ]
+}

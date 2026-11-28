@@ -1,0 +1,30 @@
+{
+ "kanca": "Russia Is Bigger Than Pluto",
+ "ulkeler": [
+  "Russia"
+ ],
+ "cumleler": [
+  "Russia is bigger than the entire surface of Pluto.",
+  "Russia covers about seventeen point one million square kilometers.",
+  "Pluto's whole surface is only about sixteen point seven million.",
+  "Russia stretches across eleven time zones, from Europe to the Pacific.",
+  "It borders fourteen countries, tied with China for the most in the world.",
+  "Did you know Pluto was that small?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 1,
+   "metin": "17.1M KM²"
+  },
+  {
+   "cumle": 2,
+   "metin": "16.7M KM²"
+  },
+  {
+   "cumle": 3,
+   "metin": "11 TIME ZONES"
+  }
+ ],
+ "yorum_sorusu": "Did you know Pluto was this small?",
+ "takip": "Follow · Next: Kentucky you can't drive to"
+}

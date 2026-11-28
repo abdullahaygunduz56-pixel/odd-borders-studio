@@ -1,0 +1,32 @@
+{
+ "kanca": "You Can't Drive Here From America",
+ "ulkeler": [
+  "United States of America",
+  "Canada"
+ ],
+ "yer": {
+  "yer": "Point Roberts",
+  "ulke": "United States of America"
+ },
+ "yer_km": 28,
+ "cumleler": [
+  "This American town can only be reached by driving through Canada.",
+  "It is Point Roberts, on the tip of a peninsula below Vancouver.",
+  "In eighteen forty six, the US and Britain agreed on a border along the forty ninth parallel.",
+  "Nobody noticed that the line cut off the tip of this peninsula.",
+  "So about a thousand Americans live here, and their kids cross the border twice just to get to school.",
+  "Which country should it belong to?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "1846"
+  },
+  {
+   "cumle": 4,
+   "metin": "~1,000 people"
+  }
+ ],
+ "yorum_sorusu": "USA or Canada?",
+ "takip": "Follow for a new odd border every day"
+}

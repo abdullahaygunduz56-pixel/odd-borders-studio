@@ -1,0 +1,31 @@
+{
+ "kanca": "Going From the Atlantic to the Pacific? You Travel East",
+ "ulkeler": [
+  "Panama"
+ ],
+ "yer": {
+  "yer": "Panama Canal",
+  "ulke": "Panama"
+ },
+ "yer_km": 90,
+ "cumleler": [
+  "Ships crossing the Panama Canal from the Atlantic to the Pacific actually travel east.",
+  "Panama bends like an S, so the Pacific end of the canal is further east than the Atlantic end.",
+  "The canal is about eighty two kilometers long.",
+  "Locks lift ships about twenty six meters up to a lake in the middle.",
+  "A full crossing takes around eight to ten hours.",
+  "Did you know the Pacific is east of the Atlantic here?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "82 KM"
+  },
+  {
+   "cumle": 3,
+   "metin": "26 M UP"
+  }
+ ],
+ "yorum_sorusu": "Did you know this?",
+ "takip": "Follow · Next: A landlocked navy"
+}

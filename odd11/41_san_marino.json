@@ -1,0 +1,24 @@
+{
+ "kanca": "The Oldest Republic Is Hiding Inside Italy",
+ "ulkeler": [
+  "San Marino",
+  "Italy"
+ ],
+ "cumleler": [
+  "This tiny country is completely surrounded by Italy.",
+  "San Marino covers just sixty one square kilometers.",
+  "According to tradition, it was founded in the year three hundred one.",
+  "That would make it the oldest republic in the world.",
+  "Around thirty four thousand people live there, around Mount Titano.",
+  "It has its own army, its own stamps and its own football team.",
+  "Would you visit the world's oldest republic?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "301 AD"
+  }
+ ],
+ "yorum_sorusu": "Would you visit?",
+ "takip": "Follow · Next: The country bigger than Pluto"
+}

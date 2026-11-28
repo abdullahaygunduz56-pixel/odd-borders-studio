@@ -1,0 +1,28 @@
+{
+ "kanca": "This Country Is Smaller Than Central Park",
+ "ulkeler": [
+  "Monaco",
+  "France"
+ ],
+ "cumleler": [
+  "This entire country is smaller than New York's Central Park.",
+  "Monaco covers about two square kilometers. Central Park covers about three and a half.",
+  "It is surrounded by France on every side except the sea.",
+  "Around thirty eight thousand people live here, making it the most densely populated country on Earth.",
+  "Its whole land border is only about six kilometers long.",
+  "You could walk across the entire country in under an hour.",
+  "Would you live in a country this small?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 1,
+   "metin": "2 KM²"
+  },
+  {
+   "cumle": 3,
+   "metin": "38,000"
+  }
+ ],
+ "yorum_sorusu": "Would you live here?",
+ "takip": "Follow · Next: India inside Bangladesh inside India"
+}

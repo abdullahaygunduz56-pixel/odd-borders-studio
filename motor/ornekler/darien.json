@@ -1,0 +1,21 @@
+{
+ "kanca": "Why can't you drive Panama to Colombia?",
+ "ulkeler": [
+  "Panama",
+  "Colombia"
+ ],
+ "yer": "Darién Gap",
+ "cumleler": [
+  "One road runs from Alaska almost to the bottom of South America.",
+  "But between Panama and Colombia, the road simply stops.",
+  "This is the Darién Gap, about a hundred kilometers of jungle and swamp.",
+  "Plans to pave it were stopped by cost and environmental concerns.",
+  "So drivers ship their cars around it by sea."
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "106 km"
+  }
+ ]
+}

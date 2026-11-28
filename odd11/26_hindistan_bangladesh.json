@@ -1,0 +1,33 @@
+{
+ "kanca": "A Piece of India Inside Bangladesh Inside India",
+ "ulkeler": [
+  "India",
+  "Bangladesh"
+ ],
+ "yer": {
+  "yer": "Cooch Behar",
+  "ulke": "India"
+ },
+ "yer_km": 80,
+ "cumleler": [
+  "There was once a piece of India, inside a piece of Bangladesh, inside a piece of India, inside Bangladesh.",
+  "It was called Dahala Khagrabari, the only enclave like it in the world.",
+  "Along this border there were one hundred sixty two enclaves in total.",
+  "People living in them were cut off, surrounded by the other country.",
+  "In twenty fifteen, India and Bangladesh finally swapped them.",
+  "Residents could choose which country they wanted to belong to.",
+  "Would you stay or move?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "162"
+  },
+  {
+   "cumle": 4,
+   "metin": "2015"
+  }
+ ],
+ "yorum_sorusu": "Would you stay or move?",
+ "takip": "Follow · Next: A library in two countries"
+}

@@ -1,0 +1,31 @@
+{
+ "kanca": "Why Is This Tiny Island's Border Zigzag?",
+ "ulkeler": [
+  "Sweden",
+  "Finland"
+ ],
+ "yer": {
+  "yer": "Märket",
+  "ulke": "Finland"
+ },
+ "cumleler": [
+  "There is a tiny rocky island split between two countries.",
+  "It sits in the sea between Sweden and Finland.",
+  "This is Märket, smaller than five football fields.",
+  "In eighteen eighty five, Finland built a lighthouse here, but on the Swedish half.",
+  "So in nineteen eighty five, the two countries redrew the border into a strange zigzag.",
+  "The lighthouse became Finnish, and both sides kept exactly the same amount of land.",
+  "That is why one of Europe's smallest islands has one of its strangest borders."
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "1885"
+  },
+  {
+   "cumle": 4,
+   "metin": "1985"
+  }
+ ],
+ "yer_km": 170
+}

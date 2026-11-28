@@ -1,0 +1,12 @@
+motor/veri/
+*.mp4
+*.mp3
+*.wav
+*.log
+**/teslim/
+odd*/s_*.jpg
+odd*/c*.jpg
+__pycache__/
+*_rapor.json
+*_konu.json
+motor/onbellek/

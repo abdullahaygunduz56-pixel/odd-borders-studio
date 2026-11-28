@@ -1,0 +1,27 @@
+{
+ "kanca": "India Is 3,000 km Wide but Has One Time Zone",
+ "ulkeler": [
+  "India"
+ ],
+ "cumleler": [
+  "This huge country uses just one time zone.",
+  "India stretches almost three thousand kilometers from west to east.",
+  "But the whole country runs on Indian Standard Time.",
+  "In the far northeast, the summer sun can rise around four thirty in the morning.",
+  "In the far west, it rises almost two hours later.",
+  "Some people in the northeast have asked for their own time zone.",
+  "Should India have two time zones?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 1,
+   "metin": "3,000 KM"
+  },
+  {
+   "cumle": 2,
+   "metin": "UTC+5:30"
+  }
+ ],
+ "yorum_sorusu": "Should India have two time zones?",
+ "takip": "Follow · Next: Niagara's two countries"
+}

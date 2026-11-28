@@ -1,0 +1,29 @@
+{
+ "kanca": "This Village Touches Its Country at One Single Point",
+ "ulkeler": [
+  "Austria",
+  "Germany"
+ ],
+ "yer": {
+  "yer": "Jungholz",
+  "ulke": "Austria"
+ },
+ "yer_km": 15,
+ "cumleler": [
+  "This Austrian village can only be reached by road through Germany.",
+  "Jungholz touches the rest of Austria at just one single point, on a mountain top.",
+  "Everywhere else, it is surrounded by Germany.",
+  "Before the euro, it even used the German mark instead of Austrian money.",
+  "About three hundred people live there.",
+  "With open borders in Europe today, most visitors never notice.",
+  "Is that a border or a dot?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 1,
+   "metin": "1 POINT"
+  }
+ ],
+ "yorum_sorusu": "Border or dot?",
+ "takip": "Follow · Next: The country wider than the US"
+}

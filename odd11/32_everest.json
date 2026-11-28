@@ -1,0 +1,27 @@
+{
+ "kanca": "The Highest Border on Earth",
+ "ulkeler": [
+  "Nepal",
+  "China"
+ ],
+ "yer": {
+  "yer": "Mount Everest"
+ },
+ "yer_km": 30,
+ "cumleler": [
+  "The border between two countries runs right over the top of Mount Everest.",
+  "One side of the summit is Nepal. The other side is China.",
+  "At the top, climbers can stand with one foot in each country.",
+  "In twenty twenty, both countries agreed on its official height: eight thousand eight hundred forty eight meters.",
+  "Most climbers start from Nepal in the south. Others climb from Tibet in the north.",
+  "Would you climb the world's highest border?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "8,848 M"
+  }
+ ],
+ "yorum_sorusu": "Would you climb it?",
+ "takip": "Follow · Next: India's one time zone"
+}

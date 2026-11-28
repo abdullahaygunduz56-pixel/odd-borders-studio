@@ -1,0 +1,29 @@
+{
+ "kanca": "Niagara Falls Belongs to Two Countries",
+ "ulkeler": [
+  "United States of America",
+  "Canada"
+ ],
+ "yer": {
+  "yer": "Horseshoe Falls",
+  "ulke": "Canada",
+  "ad": "Niagara Falls"
+ },
+ "yer_km": 5,
+ "cumleler": [
+  "Niagara Falls belongs to two countries.",
+  "The border between the United States and Canada runs right through it.",
+  "The biggest part, the Horseshoe Falls, is mostly in Canada.",
+  "The smaller American Falls are completely in the United States.",
+  "At its peak, about one hundred sixty eight thousand cubic meters of water go over every minute.",
+  "Which side would you visit, the US or Canada?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 4,
+   "metin": "168,000 M³"
+  }
+ ],
+ "yorum_sorusu": "US side or Canada side?",
+ "takip": "Follow · Next: The country shaped like a river"
+}

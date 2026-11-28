@@ -1,0 +1,24 @@
+{
+ "kanca": "Why is this German town inside Switzerland?",
+ "ulkeler": [
+  "Germany",
+  "Switzerland"
+ ],
+ "yer": {
+  "yer": "Büsingen am Hochrhein",
+  "ulke": "Germany"
+ },
+ "cumleler": [
+  "There is a German town surrounded by Switzerland.",
+  "It sits on the Rhine river.",
+  "This is Büsingen.",
+  "A 1967 treaty settled its unusual status.",
+  "Locals pay in Swiss francs."
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "1967"
+  }
+ ]
+}

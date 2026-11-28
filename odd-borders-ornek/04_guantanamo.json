@@ -1,0 +1,31 @@
+{
+ "kanca": "Why Does America Rent Land in Cuba?",
+ "ulkeler": [
+  "Cuba",
+  "United States of America"
+ ],
+ "yer": {
+  "yer": "Guantanamo Bay Naval Base",
+  "ulke": "Cuba",
+  "ad": "Guantanamo Bay"
+ },
+ "cumleler": [
+  "The United States rents a piece of Cuba, and has for more than a century.",
+  "Cuba lies just south of the United States.",
+  "This is Guantanamo Bay, home to a US naval base.",
+  "In nineteen oh three, Cuba leased the land to the United States.",
+  "A later treaty set the rent at about four thousand dollars a year.",
+  "And the lease can only end if both countries agree.",
+  "Cuba says the base is illegal, and it has refused to cash the rent checks for decades."
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "1903"
+  },
+  {
+   "cumle": 4,
+   "metin": "$4,085 a year"
+  }
+ ]
+}

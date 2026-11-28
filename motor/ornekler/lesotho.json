@@ -1,0 +1,20 @@
+{
+ "kanca": "Why is Lesotho inside South Africa?",
+ "ulkeler": [
+  "Lesotho",
+  "South Africa"
+ ],
+ "cumleler": [
+  "One country is completely surrounded by another.",
+  "Lesotho sits inside South Africa.",
+  "Its whole territory is high mountains.",
+  "It became a British protectorate in 1868.",
+  "That kept it separate from South Africa."
+ ],
+ "kartlar": [
+  {
+   "cumle": 3,
+   "metin": "1868"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "plan": [
+  [
+   "COLD OPEN – Bomber saldırısı",
+   [
+    "A61",
+    "A62",
+    "A64",
+    "A09",
+    "A10",
+    "A20",
+    "A14"
+   ]
+  ],
+  [
+   "1. THE LEMON – Zamperini, Berlin 1936, B-24'ler, Nauru",
+   [
+    "M02",
+    "A01",
+    "A03",
+    "M05",
+    "M06",
+    "M10",
+    "M11",
+    "M12",
+    "H1"
+   ]
+  ],
+  [
+   "2. EIGHT HUNDRED FEET – Arama uçuşu ve kaza",
+   [
+    "H2",
+    "M08",
+    "M09",
+    "M07",
+    "A32",
+    "A14"
+   ]
+  ],
+  [
+   "3. THE RAFTS – Can salları, susuzluk, köpekbalıkları",
+   [
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A20",
+    "A21",
+    "A22"
+   ]
+  ],
+  [
+   "4. KEEPING THE MIND ALIVE – Albatroslar, okyanus",
+   [
+    "A24",
+    "A25",
+    "A28",
+    "A18",
+    "A19",
+    "A33"
+   ]
+  ],
+  [
+   "5. THE BOMBER – Japon G3M bombardıman uçağı",
+   [
+    "A61",
+    "A62",
+    "A63",
+    "A64",
+    "A65",
+    "A66",
+    "A11"
+   ]
+  ],
+  [
+   "6. THE THIRTY-THIRD DAY – Fırtına",
+   [
+    "A32",
+    "A33",
+    "A14"
+   ]
+  ],
+  [
+   "7. LAND – Marshall Adaları, esaret, eve dönüş",
+   [
+    "H3",
+    "A45",
+    "A47",
+    "A36",
+    "A40",
+    "A41",
+    "H4",
+    "M13",
+    "M15",
+    "M25",
+    "M31",
+    "M01",
+    "A55",
+    "A56",
+    "M03"
+   ]
+  ]
+ ],
+ "dosyalar": {
+  "A61": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/g3m_00.jpg",
+  "A62": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/g3m_01.jpg",
+  "A64": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/g3m_03.jpg",
+  "A09": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/sal_02.jpg",
+  "A10": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/sal_03.jpg",
+  "A20": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/kopekbaligi_02.jpg",
+  "A14": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/denizalt_02.jpg",
+  "M02": "../arsiv/Zamperini-arsiv/02_Louis-Zamperini-at-USC-1938.jpg",
+  "A01": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/berlin_1936_00.jpg",
+  "A03": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/berlin_1936_02.jpg",
+  "M05": "../arsiv/Zamperini-arsiv/05_90th-Bomb-Group-B-24s-1943.jpg",
+  "M06": "../arsiv/Zamperini-arsiv/06_A-B-24-parked-at-Muroc-Army-Airfield-now-Edwards-Air-F.jpg",
+  "M10": "../arsiv/Zamperini-arsiv/10_Nauru-Island-under-attack-by-Liberator-bombers-of-the-S.jpg",
+  "M11": "../arsiv/Zamperini-arsiv/11_DUKW-comes-ashore-on-an-island-in-the-Ellice-Islands-c.jpg",
+  "M12": "../arsiv/Zamperini-arsiv/12_Marine-tractor-pulls-OS2U-on-Funafuti-Beach-1943.jpg",
+  "H1": "harita/H1_hawaii_funafuti_nauru.jpg",
+  "H2": "harita/H2_arama_ucusu.jpg",
+  "M08": "../arsiv/Zamperini-arsiv/08_Bombing-campaign-Southeast-Asia-the-Pacific-NARA.jpg",
+  "M09": "../arsiv/Zamperini-arsiv/09_Bombing-campaign-Southeast-Asia-the-Pacific-NARA.jpg",
+  "M07": "../arsiv/Zamperini-arsiv/07_Atka-Bomber-Cockpit-32051253706.jpg",
+  "A32": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/firtina_02.jpg",
+  "A07": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/sal_00.jpg",
+  "A08": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/sal_01.jpg",
+  "A11": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/sal_04.jpg",
+  "A21": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/kopekbaligi_03.jpg",
+  "A22": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/kopekbaligi_04.jpg",
+  "A24": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/albatros_00.jpg",
+  "A25": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/albatros_01.jpg",
+  "A28": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/albatros_04.jpg",
+  "A18": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/kopekbaligi_00.jpg",
+  "A19": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/kopekbaligi_01.jpg",
+  "A33": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/firtina_03.jpg",
+  "A63": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/g3m_02.jpg",
+  "A65": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/g3m_04.jpg",
+  "A66": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/g3m_05.jpg",
+  "H3": "harita/H3_surukleme.jpg",
+  "A45": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/marshall_03.jpg",
+  "A47": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/marshall_05.jpg",
+  "A36": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/kwajalein_00.jpg",
+  "A40": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/kwajalein_04.jpg",
+  "A41": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/kwajalein_05.jpg",
+  "H4": "harita/H4_kwajalein_ofuna.jpg",
+  "M13": "../arsiv/Zamperini-arsiv/13_Aerial-view-of-the-Omori-prisoner-of-war-camp-Japan-i.jpg",
+  "M15": "../arsiv/Zamperini-arsiv/15_New-Clothes-for-Released-Allied-Prisoners-NARA-6200.jpg",
+  "M25": "../arsiv/Zamperini-arsiv/25_Admiral-Chester-Nimitz-signs-as-Supreme-Allied-Commande.jpg",
+  "M31": "../arsiv/Zamperini-arsiv/31_Surrender-of-Japan-USS-Missouri.jpg",
+  "M01": "../arsiv/Zamperini-arsiv/01_Louis-Zamperini-1953.jpg",
+  "A55": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/nagano_01.jpg",
+  "A56": "/tmp/claude-0/-home-user/d6646ff9-4bf6-5f20-a9cc-406b68f764de/scratchpad/bpl/aday/nagano_02.jpg",
+  "M03": "../arsiv/Zamperini-arsiv/03_Louis-Zamperini-with-his-son-Luke-during-the-Wingman-Da.jpg"
+ }
+}

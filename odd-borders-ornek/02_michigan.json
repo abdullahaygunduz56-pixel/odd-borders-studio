@@ -1,0 +1,32 @@
+{
+ "kanca": "Why Is Michigan in Two Pieces?",
+ "ulkeler": [
+  {
+   "bolge": "Michigan",
+   "ulke": "United States of America"
+  },
+  {
+   "bolge": "Ohio",
+   "ulke": "United States of America"
+  }
+ ],
+ "yer": {
+  "yer": "Toledo",
+  "ulke": "United States of America"
+ },
+ "cumleler": [
+  "Michigan is made of two big pieces that do not touch.",
+  "In the eighteen thirties, Michigan and Ohio both claimed a strip of land on their border.",
+  "The prize was the port town of Toledo.",
+  "Both sides sent militias in a standoff later called the Toledo War, but almost no one was hurt.",
+  "In eighteen thirty six, Congress gave Toledo to Ohio.",
+  "As compensation, Michigan got the western Upper Peninsula, which most people saw as a bad deal.",
+  "Then huge deposits of copper and iron were found there, and the bad deal turned into a fortune."
+ ],
+ "kartlar": [
+  {
+   "cumle": 4,
+   "metin": "1836"
+  }
+ ]
+}

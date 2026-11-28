@@ -1,0 +1,30 @@
+{
+ "kanca": "These Indian Islands Are Closer to Indonesia",
+ "ulkeler": [
+  "India",
+  "Indonesia"
+ ],
+ "yer": {
+  "yer": "Andaman and Nicobar Islands"
+ },
+ "cumleler": [
+  "These Indian islands are closer to Indonesia than to mainland India.",
+  "The Andaman and Nicobar Islands sit in the Bay of Bengal.",
+  "Their southern tip, Indira Point, is only about one hundred fifty kilometers from Indonesia.",
+  "But the Indian mainland is more than twelve hundred kilometers away.",
+  "Even Myanmar and Thailand are closer than India's own coast.",
+  "Have you ever been to the Andaman Islands?"
+ ],
+ "kartlar": [
+  {
+   "cumle": 2,
+   "metin": "150 KM"
+  },
+  {
+   "cumle": 3,
+   "metin": "1,200 KM"
+  }
+ ],
+ "yorum_sorusu": "Have you been there?",
+ "takip": "Follow · Next: How big Alaska really is"
+}
