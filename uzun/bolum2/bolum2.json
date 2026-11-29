@@ -1,0 +1,1054 @@
+{
+ "hiz": "-8%",
+ "crf": 23,
+ "sahneler": [
+  {
+   "tip": "foto",
+   "soz": "Imagine living in a country where, to drive to your own capital, you have to cross the border into another country.",
+   "dosya": "foto/peljesac.jpg",
+   "yon": "out",
+   "yazi": "Pelješac Bridge, Croatia",
+   "kredi": "Photo: kallerna, CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "tip": "harita",
+   "soz": "Or a country whose capital sits on an island, right off the coast of its neighbor.",
+   "vurgu": [
+    "Equatorial Guinea",
+    "Cameroon"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "There are countries on Earth that are split into two or more pieces, with another country or the sea in between.",
+   "vurgu": [
+    "Oman",
+    {
+     "kod": "ARE",
+     "ad": "UAE"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Some were split by old treaties. Some by rivers. And one by a decision made by village elders almost a hundred years ago.",
+   "vurgu": [
+    "Croatia",
+    "Bosnia and Herzegovina"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Some of these places are famous. Others you have probably never heard of. But in every one of them, people deal with a border that cuts their own country in half.",
+   "vurgu": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "doluluk": 0.6
+  },
+  {
+   "tip": "harita",
+   "soz": "These are ten countries split in two, and number one has a piece of another country hidden inside its own piece.",
+   "vurgu": [
+    "Malaysia",
+    "Brunei",
+    "Indonesia"
+   ]
+  },
+  {
+   "tip": "kart",
+   "no": "TOP 10",
+   "baslik": "COUNTRIES SPLIT IN TWO",
+   "alt": "",
+   "sure": 2.2
+  },
+  {
+   "tip": "kart",
+   "no": "#10",
+   "baslik": "EQUATORIAL GUINEA",
+   "alt": "The capital on someone else's coast",
+   "sure": 2.6
+  },
+  {
+   "tip": "harita",
+   "soz": "Equatorial Guinea is a small country in Central Africa, and most people could not find it on a map.",
+   "vurgu": [
+    "Equatorial Guinea"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Its mainland, called Río Muni, sits between Cameroon and Gabon.",
+   "vurgu": [
+    "Equatorial Guinea",
+    "Cameroon",
+    "Gabon"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "But its capital, Malabo, is not on the mainland at all. It is on Bioko, an island in the Gulf of Guinea.",
+   "vurgu": [
+    "Equatorial Guinea",
+    "Cameroon"
+   ],
+   "cerceve": [
+    {
+     "yer": "Bioko",
+     "ulke": "Equatorial Guinea"
+    }
+   ],
+   "km": 200
+  },
+  {
+   "tip": "harita",
+   "soz": "Bioko is only about thirty kilometers from the coast of Cameroon, much closer than to the rest of its own country.",
+   "vurgu": [
+    "Equatorial Guinea",
+    "Cameroon"
+   ],
+   "km": 250,
+   "kart": "32 KM",
+   "cerceve": [
+    {
+     "yer": "Bioko",
+     "ulke": "Equatorial Guinea"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "And there is a third piece too: the tiny island of Annobón, hundreds of kilometers to the south, past the islands of São Tomé.",
+   "vurgu": [
+    "Equatorial Guinea",
+    "Sao Tome and Principe"
+   ],
+   "doluluk": 0.7
+  },
+  {
+   "tip": "harita",
+   "soz": "It is a leftover of Spanish colonial rule, which also makes Equatorial Guinea the only country in Africa where Spanish is an official language.",
+   "vurgu": [
+    "Equatorial Guinea",
+    "Spain"
+   ],
+   "doluluk": 0.6
+  },
+  {
+   "tip": "harita",
+   "soz": "Spain ruled here until nineteen sixty eight. Today, the government is even building a brand new capital on the mainland, far from the island.",
+   "vurgu": [
+    "Equatorial Guinea"
+   ],
+   "kart": "1968"
+  },
+  {
+   "tip": "kart",
+   "no": "#9",
+   "baslik": "THE NETHERLANDS",
+   "alt": "The region you reach through Belgium",
+   "sure": 2.6
+  },
+  {
+   "tip": "harita",
+   "soz": "You might think a small, flat country like the Netherlands would be all in one piece.",
+   "vurgu": [
+    "Netherlands",
+    "Belgium"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "But its southwest corner, called Zeelandic Flanders, is cut off by a wide river mouth called the Western Scheldt.",
+   "vurgu": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "cerceve": [
+    {
+     "yer": "Zeeuws-Vlaanderen",
+     "ulke": "Netherlands",
+     "ad": "Zeelandic Flanders"
+    }
+   ],
+   "km": 90
+  },
+  {
+   "tip": "harita",
+   "soz": "The only land route from there to the rest of the Netherlands goes through Belgium.",
+   "vurgu": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "km": 120,
+   "cerceve": [
+    {
+     "yer": "Zeeuws-Vlaanderen",
+     "ulke": "Netherlands",
+     "ad": "Zeelandic Flanders"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "For centuries, people relied on ferries. Then in two thousand three, a tunnel more than six kilometers long was opened under the water.",
+   "vurgu": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "km": 60,
+   "kart": "2003",
+   "cerceve": [
+    {
+     "yer": "Zeeuws-Vlaanderen",
+     "ulke": "Netherlands",
+     "ad": "Zeelandic Flanders"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Around a hundred thousand Dutch people live there today, closer to the Belgian city of Ghent than to Amsterdam.",
+   "vurgu": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "km": 200,
+   "cerceve": [
+    {
+     "yer": "Zeeuws-Vlaanderen",
+     "ulke": "Netherlands",
+     "ad": "Zeelandic Flanders"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Locals can take the tunnel, hop on a ferry for bikes and pedestrians, or simply drive the long way around, through Belgium.",
+   "vurgu": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "km": 120,
+   "cerceve": [
+    {
+     "yer": "Zeeuws-Vlaanderen",
+     "ulke": "Netherlands",
+     "ad": "Zeelandic Flanders"
+    }
+   ]
+  },
+  {
+   "tip": "kart",
+   "no": "#8",
+   "baslik": "BRUNEI",
+   "alt": "Cut in half by Malaysia",
+   "sure": 2.6
+  },
+  {
+   "tip": "harita",
+   "soz": "Brunei is a small, wealthy country on the island of Borneo.",
+   "vurgu": [
+    "Brunei",
+    "Malaysia",
+    "Indonesia"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "It is a little smaller than the US state of Delaware, yet thanks to oil and gas, it is one of the richest countries in Asia.",
+   "vurgu": [
+    "Brunei",
+    "Malaysia"
+   ],
+   "cerceve": [
+    "Brunei"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Its ruler, the Sultan, lives in one of the largest palaces in the world.",
+   "vurgu": [
+    "Brunei"
+   ],
+   "km": 40,
+   "cerceve": [
+    {
+     "yer": "Bandar Seri Begawan",
+     "ulke": "Brunei"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Look closer, and you will see it is actually two separate pieces of land.",
+   "vurgu": [
+    "Brunei",
+    "Malaysia"
+   ],
+   "cerceve": [
+    "Brunei"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Between them lies Limbang, a district of Malaysia that Brunei lost in eighteen ninety.",
+   "vurgu": [
+    "Brunei",
+    "Malaysia",
+    {
+     "yer": "Limbang",
+     "ulke": "Malaysia"
+    }
+   ],
+   "cerceve": [
+    {
+     "yer": "Limbang",
+     "ulke": "Malaysia"
+    }
+   ],
+   "km": 150,
+   "kart": "1890"
+  },
+  {
+   "tip": "foto",
+   "soz": "For more than a century, going from the capital to the eastern district of Temburong meant crossing Malaysia, or taking a boat.",
+   "dosya": "foto/bsb.jpg",
+   "yon": "sol",
+   "yazi": "Bandar Seri Begawan, Brunei",
+   "kredi": "Photo: sam garza, CC BY 2.0 (Wikimedia Commons)"
+  },
+  {
+   "tip": "foto",
+   "soz": "Then in twenty twenty, Brunei opened one of the longest bridges in Southeast Asia, about thirty kilometers long, mostly over the sea. Now it can finally drive around its neighbor.",
+   "dosya": "foto/temburong.jpg",
+   "yon": "in",
+   "yazi": "Temburong Bridge, Brunei",
+   "kredi": "Photo: Pangalau, CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "tip": "kart",
+   "no": "#7",
+   "baslik": "ANGOLA",
+   "alt": "Separated by a river mouth",
+   "sure": 2.6
+  },
+  {
+   "tip": "harita",
+   "soz": "Angola is one of the largest countries in Africa.",
+   "vurgu": [
+    "Angola"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "But it has a piece up north called Cabinda, completely separated from the rest of the country.",
+   "vurgu": [
+    "Angola",
+    "Democratic Republic of the Congo",
+    "Republic of the Congo",
+    {
+     "bolge": "Cabinda",
+     "ulke": "Angola",
+     "ad": "Cabinda"
+    }
+   ],
+   "cerceve": [
+    {
+     "bolge": "Cabinda",
+     "ulke": "Angola",
+     "ad": "Cabinda"
+    }
+   ],
+   "km": 400
+  },
+  {
+   "tip": "harita",
+   "soz": "Between them is a narrow strip of the Democratic Republic of the Congo, only about sixty kilometers wide. It is the Congo's only way to the ocean.",
+   "vurgu": [
+    "Angola",
+    "Democratic Republic of the Congo",
+    {
+     "bolge": "Cabinda",
+     "ulke": "Angola",
+     "ad": "Cabinda"
+    }
+   ],
+   "km": 350,
+   "kart": "60 KM",
+   "cerceve": [
+    {
+     "bolge": "Cabinda",
+     "ulke": "Angola",
+     "ad": "Cabinda"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "On a map, Cabinda looks like it should belong to the Congo. But Cabinda and Angola were both ruled by Portugal, so they stayed together when Angola became independent in nineteen seventy five.",
+   "vurgu": [
+    "Angola",
+    "Republic of the Congo",
+    "Democratic Republic of the Congo",
+    {
+     "bolge": "Cabinda",
+     "ulke": "Angola",
+     "ad": "Cabinda"
+    }
+   ],
+   "km": 600,
+   "kart": "1975",
+   "cerceve": [
+    {
+     "bolge": "Cabinda",
+     "ulke": "Angola",
+     "ad": "Cabinda"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Cabinda is small, but it matters a lot, because much of Angola's oil is pumped from the sea off its coast.",
+   "vurgu": [
+    "Angola",
+    "Democratic Republic of the Congo",
+    {
+     "bolge": "Cabinda",
+     "ulke": "Angola",
+     "ad": "Cabinda"
+    }
+   ],
+   "km": 250,
+   "cerceve": [
+    {
+     "bolge": "Cabinda",
+     "ulke": "Angola",
+     "ad": "Cabinda"
+    }
+   ]
+  },
+  {
+   "tip": "kart",
+   "no": "#6",
+   "baslik": "TIMOR-LESTE",
+   "alt": "A piece left on the other side",
+   "sure": 2.6
+  },
+  {
+   "tip": "harita",
+   "soz": "Timor-Leste, also known as East Timor, shares the island of Timor with Indonesia.",
+   "vurgu": [
+    "Timor-Leste",
+    "Indonesia"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Most of the country is in the east. But there is one piece in the west, called Oecusse, surrounded by Indonesia on land.",
+   "vurgu": [
+    "Timor-Leste",
+    "Indonesia",
+    {
+     "bolge": "Oecusse",
+     "ulke": "Timor-Leste",
+     "ad": "Oecusse"
+    }
+   ],
+   "km": 300,
+   "cerceve": [
+    {
+     "bolge": "Oecusse",
+     "ulke": "Timor-Leste",
+     "ad": "Oecusse"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Oecusse is where the Portuguese first landed on Timor, five hundred years ago. When the island was divided between colonial powers, Portugal kept it.",
+   "vurgu": [
+    "Timor-Leste",
+    "Indonesia",
+    {
+     "bolge": "Oecusse",
+     "ulke": "Timor-Leste",
+     "ad": "Oecusse"
+    }
+   ],
+   "km": 120,
+   "cerceve": [
+    {
+     "bolge": "Oecusse",
+     "ulke": "Timor-Leste",
+     "ad": "Oecusse"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Today about seventy thousand people live there, and to reach the capital, Dili, by road, they cross into Indonesia.",
+   "vurgu": [
+    "Timor-Leste",
+    "Indonesia",
+    {
+     "bolge": "Oecusse",
+     "ulke": "Timor-Leste",
+     "ad": "Oecusse"
+    }
+   ],
+   "km": 350,
+   "cerceve": [
+    {
+     "bolge": "Oecusse",
+     "ulke": "Timor-Leste",
+     "ad": "Oecusse"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Oecusse also has its own small airport, and a ferry that sails along the coast to Dili.",
+   "vurgu": [
+    "Timor-Leste",
+    "Indonesia",
+    {
+     "bolge": "Oecusse",
+     "ulke": "Timor-Leste",
+     "ad": "Oecusse"
+    }
+   ],
+   "km": 200,
+   "cerceve": [
+    {
+     "bolge": "Oecusse",
+     "ulke": "Timor-Leste",
+     "ad": "Oecusse"
+    }
+   ]
+  },
+  {
+   "tip": "kart",
+   "no": "#5",
+   "baslik": "MALAYSIA",
+   "alt": "Two halves, one ocean apart",
+   "sure": 2.6
+  },
+  {
+   "tip": "harita",
+   "soz": "Malaysia may be the best-known country on this list.",
+   "vurgu": [
+    "Malaysia",
+    "Thailand",
+    "Indonesia"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Half of it is on the Malay Peninsula, with the capital Kuala Lumpur.",
+   "vurgu": [
+    "Malaysia",
+    "Thailand",
+    "Singapore"
+   ],
+   "cerceve": [
+    {
+     "bolge": "Selangor",
+     "ulke": "Malaysia",
+     "ad": "Peninsular Malaysia"
+    }
+   ],
+   "km": 900
+  },
+  {
+   "tip": "harita",
+   "soz": "The other half is on the island of Borneo, more than six hundred kilometers away across the South China Sea.",
+   "vurgu": [
+    "Malaysia",
+    "Brunei",
+    "Indonesia"
+   ],
+   "kart": "600+ KM"
+  },
+  {
+   "tip": "harita",
+   "soz": "The Borneo half is actually bigger in area, but most Malaysians live on the peninsula. A flight between the two takes over two hours.",
+   "vurgu": [
+    "Malaysia",
+    "Brunei",
+    "Indonesia"
+   ],
+   "kart": "2.5 HOURS"
+  },
+  {
+   "tip": "harita",
+   "soz": "The two halves joined together in nineteen sixty three. Singapore was part of the deal too, but it left just two years later.",
+   "vurgu": [
+    "Malaysia",
+    "Singapore"
+   ],
+   "kart": "1963"
+  },
+  {
+   "tip": "kart",
+   "no": "#4",
+   "baslik": "EGYPT",
+   "alt": "One country, two continents",
+   "sure": 2.6
+  },
+  {
+   "tip": "harita",
+   "soz": "Egypt is split too, not by another country, but by a canal.",
+   "vurgu": [
+    "Egypt"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Most of Egypt is in Africa. But the Sinai Peninsula, on the other side of the Suez Canal, is part of Asia.",
+   "vurgu": [
+    "Egypt",
+    "Saudi Arabia",
+    "Jordan"
+   ],
+   "cerceve": [
+    {
+     "bolge": "Janub Sina'",
+     "ulke": "Egypt",
+     "ad": "Sinai"
+    }
+   ],
+   "km": 500
+  },
+  {
+   "tip": "harita",
+   "soz": "The Sinai is home to Mount Sinai, and to the beach resorts of Sharm El Sheikh on the Red Sea.",
+   "vurgu": [
+    "Egypt"
+   ],
+   "cerceve": [
+    {
+     "bolge": "Janub Sina'",
+     "ulke": "Egypt",
+     "ad": "Sinai"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "When the canal opened in eighteen sixty nine, it cut a waterway straight through Egyptian land.",
+   "vurgu": [
+    "Egypt"
+   ],
+   "km": 250,
+   "kart": "1869",
+   "cerceve": [
+    {
+     "yer": "Ismailia",
+     "ulke": "Egypt",
+     "ad": "Suez Canal"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Today, roads cross it on a bridge and through tunnels, while giant ships from all over the world pass in between.",
+   "vurgu": [
+    "Egypt"
+   ],
+   "km": 120,
+   "cerceve": [
+    {
+     "yer": "Ismailia",
+     "ulke": "Egypt",
+     "ad": "Suez Canal"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Around twelve percent of the world's trade passes through this canal, between the African and the Asian part of the same country.",
+   "vurgu": [
+    "Egypt",
+    "Saudi Arabia"
+   ],
+   "km": 400,
+   "kart": "12%",
+   "cerceve": [
+    {
+     "yer": "Ismailia",
+     "ulke": "Egypt",
+     "ad": "Suez Canal"
+    }
+   ]
+  },
+  {
+   "tip": "kart",
+   "no": "#3",
+   "baslik": "THE UNITED STATES",
+   "alt": "The state on the other side of Canada",
+   "sure": 2.6
+  },
+  {
+   "tip": "harita",
+   "soz": "The United States has two states that do not touch the rest of the country.",
+   "vurgu": [
+    "United States of America",
+    "Canada"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Hawaii is in the middle of the Pacific Ocean. But Alaska is on the same continent, and still cut off.",
+   "vurgu": [
+    {
+     "bolge": "Alaska",
+     "ulke": "United States of America"
+    },
+    {
+     "bolge": "Hawaii",
+     "ulke": "United States of America"
+    },
+    "Canada"
+   ],
+   "doluluk": 0.8
+  },
+  {
+   "tip": "harita",
+   "soz": "Hawaii lies almost four thousand kilometers from California, in the middle of the ocean.",
+   "vurgu": [
+    {
+     "bolge": "Hawaii",
+     "ulke": "United States of America"
+    }
+   ],
+   "kart": "3,900 KM"
+  },
+  {
+   "tip": "harita",
+   "soz": "Between Alaska and the state of Washington lies about eight hundred kilometers of Canada.",
+   "vurgu": [
+    {
+     "bolge": "Alaska",
+     "ulke": "United States of America"
+    },
+    {
+     "bolge": "Washington",
+     "ulke": "United States of America"
+    },
+    "Canada"
+   ],
+   "kart": "800 KM"
+  },
+  {
+   "tip": "harita",
+   "soz": "And Alaska is the biggest state in the country, more than twice the size of Texas.",
+   "vurgu": [
+    {
+     "bolge": "Alaska",
+     "ulke": "United States of America"
+    },
+    {
+     "bolge": "Texas",
+     "ulke": "United States of America"
+    }
+   ],
+   "doluluk": 0.8
+  },
+  {
+   "tip": "harita",
+   "soz": "The United States bought Alaska from Russia in eighteen sixty seven, for about seven million dollars. Driving there from Seattle still means a long trip through Canada.",
+   "vurgu": [
+    {
+     "bolge": "Alaska",
+     "ulke": "United States of America"
+    },
+    "Canada",
+    "Russia"
+   ],
+   "kart": "1867"
+  },
+  {
+   "tip": "kart",
+   "no": "#2",
+   "baslik": "CROATIA",
+   "alt": "The bridge that skipped a border",
+   "sure": 2.6
+  },
+  {
+   "tip": "foto",
+   "soz": "Croatia's most famous city, Dubrovnik, used to be cut off from the rest of the country.",
+   "dosya": "foto/dubrovnik.jpg",
+   "yon": "out",
+   "yazi": "Dubrovnik, Croatia",
+   "kredi": "Photo: VynedJ, CC BY 4.0 (Wikimedia Commons)"
+  },
+  {
+   "tip": "harita",
+   "soz": "The reason is a tiny piece of coast, about twenty kilometers long, that belongs to Bosnia and Herzegovina.",
+   "vurgu": [
+    "Croatia",
+    "Bosnia and Herzegovina"
+   ],
+   "cerceve": [
+    {
+     "yer": "Neum",
+     "ulke": "Bosnia and Herzegovina"
+    }
+   ],
+   "km": 60
+  },
+  {
+   "tip": "harita",
+   "soz": "It is the town of Neum, Bosnia's only stretch of sea coast.",
+   "vurgu": [
+    "Croatia",
+    "Bosnia and Herzegovina"
+   ],
+   "cerceve": [
+    {
+     "yer": "Neum",
+     "ulke": "Bosnia and Herzegovina"
+    }
+   ],
+   "km": 30,
+   "kart": "~20 KM"
+  },
+  {
+   "tip": "harita",
+   "soz": "It goes back to sixteen ninety nine. The old Republic of Ragusa, today's Dubrovnik, gave this strip to the Ottoman Empire on purpose, as a buffer against its rival, Venice.",
+   "vurgu": [
+    "Croatia",
+    "Bosnia and Herzegovina"
+   ],
+   "km": 150,
+   "kart": "1699",
+   "cerceve": [
+    {
+     "yer": "Neum",
+     "ulke": "Bosnia and Herzegovina"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "For decades, anyone driving to Dubrovnik had to cross two borders in a few minutes.",
+   "vurgu": [
+    "Croatia",
+    "Bosnia and Herzegovina"
+   ],
+   "km": 80,
+   "cerceve": [
+    {
+     "yer": "Neum",
+     "ulke": "Bosnia and Herzegovina"
+    }
+   ]
+  },
+  {
+   "tip": "foto",
+   "soz": "Then in twenty twenty two, Croatia opened the Pelješac Bridge, which goes around Neum over the sea. For the first time, Croatians could drive to Dubrovnik without leaving their country.",
+   "dosya": "foto/peljesac2.jpg",
+   "yon": "sag",
+   "yazi": "Pelješac Bridge, opened 2022",
+   "kredi": "Photo: kallerna, CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "tip": "harita",
+   "soz": "The bridge is about two point four kilometers long, and most of the money came from the European Union.",
+   "vurgu": [
+    "Croatia",
+    "Bosnia and Herzegovina"
+   ],
+   "km": 70,
+   "kart": "2.4 KM",
+   "cerceve": [
+    {
+     "yer": "Neum",
+     "ulke": "Bosnia and Herzegovina"
+    }
+   ]
+  },
+  {
+   "tip": "kart",
+   "no": "#1",
+   "baslik": "OMAN",
+   "alt": "A country inside a country inside a country",
+   "sure": 2.6
+  },
+  {
+   "tip": "harita",
+   "soz": "And number one is Oman.",
+   "vurgu": [
+    "Oman",
+    {
+     "kod": "ARE",
+     "ad": "UAE"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "It is a country of about five million people, and its map is one of the most puzzling in the world.",
+   "vurgu": [
+    "Oman",
+    {
+     "kod": "ARE",
+     "ad": "UAE"
+    },
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "At the tip of the Arabian Peninsula, on the Strait of Hormuz, sits Musandam, a rocky piece of Oman cut off from the rest by the United Arab Emirates.",
+   "vurgu": [
+    "Oman",
+    {
+     "kod": "ARE",
+     "ad": "UAE"
+    },
+    {
+     "bolge": "Musandam",
+     "ulke": "Oman",
+     "ad": "Musandam"
+    }
+   ],
+   "cerceve": [
+    {
+     "bolge": "Musandam",
+     "ulke": "Oman",
+     "ad": "Musandam"
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "soz": "Its northern tip looks out over the Strait of Hormuz, one of the busiest shipping lanes on the planet.",
+   "vurgu": [
+    "Oman",
+    {
+     "kod": "ARE",
+     "ad": "UAE"
+    },
+    "Iran"
+   ],
+   "km": 250,
+   "cerceve": [
+    {
+     "bolge": "Musandam",
+     "ulke": "Oman",
+     "ad": "Musandam"
+    }
+   ]
+  },
+  {
+   "tip": "foto",
+   "soz": "It is famous for its steep mountains and deep bays, sometimes called the fjords of Arabia.",
+   "dosya": "foto/musandam.jpg",
+   "yon": "in",
+   "yazi": "Musandam, Oman",
+   "kredi": "Photo: Jc8136, CC BY-SA 3.0 (Wikimedia Commons)"
+  },
+  {
+   "tip": "harita",
+   "soz": "But it gets stranger. Between Musandam and the rest of Oman, there is another tiny piece of Oman, called Madha, completely surrounded by the Emirates.",
+   "vurgu": [
+    "Oman",
+    {
+     "kod": "ARE",
+     "ad": "UAE"
+    },
+    {
+     "yer": "Madha",
+     "ulke": "Oman",
+     "ad": "Madha"
+    }
+   ],
+   "cerceve": [
+    {
+     "yer": "Madha",
+     "ulke": "Oman"
+    }
+   ],
+   "km": 60
+  },
+  {
+   "tip": "harita",
+   "soz": "According to local history, in the nineteen thirties, the village elders of Madha were asked whom they wanted to belong to, and they chose Oman.",
+   "vurgu": [
+    "Oman",
+    {
+     "kod": "ARE",
+     "ad": "UAE"
+    },
+    {
+     "yer": "Madha",
+     "ulke": "Oman",
+     "ad": "Madha"
+    }
+   ],
+   "cerceve": [
+    {
+     "yer": "Madha",
+     "ulke": "Oman"
+    }
+   ],
+   "km": 30
+  },
+  {
+   "tip": "harita",
+   "soz": "And inside Madha, there is a village called Nahwa, which belongs to the United Arab Emirates.",
+   "vurgu": [
+    "Oman",
+    {
+     "kod": "ARE",
+     "ad": "UAE"
+    },
+    {
+     "yer": "Madha",
+     "ulke": "Oman",
+     "ad": "Madha"
+    },
+    {
+     "yer": "Nahwa",
+     "ulke": "United Arab Emirates",
+     "ad": "Nahwa"
+    }
+   ],
+   "cerceve": [
+    {
+     "yer": "Nahwa",
+     "ulke": "United Arab Emirates"
+    }
+   ],
+   "km": 15
+  },
+  {
+   "tip": "foto",
+   "soz": "So in Nahwa, you are in the Emirates, inside Oman, inside the Emirates. One of the only places like it on Earth.",
+   "dosya": "foto/madha.jpg",
+   "yon": "out",
+   "yazi": "Madha–Nahwa border crossing",
+   "kredi": "Photo: IbrahimKumar, CC BY-SA 4.0 (Wikimedia Commons)"
+  },
+  {
+   "tip": "harita",
+   "soz": "Which of these countries surprised you the most? Tell us in the comments, and subscribe, because every week we explore new places where the map stops making sense.",
+   "vurgu": [
+    "Oman",
+    "Croatia",
+    "Brunei",
+    "Equatorial Guinea"
+   ],
+   "doluluk": 0.9
+  },
+  {
+   "tip": "kart",
+   "no": "NEXT",
+   "baslik": "ISLANDS WITH STRANGE OWNERS",
+   "alt": "Subscribe so you don't miss it",
+   "sure": 3.0
+  }
+ ]
+}
