@@ -1009,11 +1009,6 @@
      "yer": "Madha",
      "ulke": "Oman",
      "ad": "Madha"
-    },
-    {
-     "yer": "Nahwa",
-     "ulke": "United Arab Emirates",
-     "ad": "Nahwa"
     }
    ],
    "cerceve": [
@@ -1022,7 +1017,7 @@
      "ulke": "United Arab Emirates"
     }
    ],
-   "km": 15
+   "km": 40
   },
   {
    "tip": "foto",
