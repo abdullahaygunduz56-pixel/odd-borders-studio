@@ -10,3 +10,10 @@ __pycache__/
 *_rapor.json
 *_konu.json
 motor/onbellek/
+uzun/*/aday/
+uzun/*/adaylar.jpg
+uzun/*/kontrol.jpg
+uzun/*/test.jpg
+uzun/*/n_*.jpg
+uzun/*/nahwa.jpg
+uzun/test/
