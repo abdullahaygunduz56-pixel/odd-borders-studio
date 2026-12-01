@@ -1,0 +1,36 @@
+YouTube Studio'da The Odd Borders kanalında aşağıdakileri yap. Her adımdan sonra kaydet. Kanal adını ve kullanıcı adını DEĞİŞTİRME. Bitince madde madde rapor ver; bir seçenek yoksa veya gri/kilitliyse "YOK" diye yaz, zorlamaya çalışma.
+
+1) Ayarlar > Kanal > Temel bilgiler: Kanal dili (Country/language) = English. Ülke boş ise United States seç.
+
+2) Ayarlar > Yükleme varsayılanları > Gelişmiş ayarlar: "Video dili" = English, "Başlık ve açıklama dili" = English. Kaydet.
+
+3) Özelleştirme > Temel bilgiler: Ana açıklama (English) şu olsun:
+How did your country get its shape? 🌍 The Odd Borders shows the evolution of nations and empires — and the strangest borders on Earth — on real satellite maps. New Shorts every day. Comment your country and we might make it next! Borders shown are approximate.
+
+4) Aynı sayfada "Dil ekle / Add language" (çeviri) ile aşağıdaki 7 dili ekle. Her dilde kanal adı "The Odd Borders" aynı kalsın, açıklamayı şunlarla doldur:
+
+[Turkish / Türkçe]
+Ülkenin bugünkü şeklini nasıl aldığını hiç merak ettin mi? 🌍 The Odd Borders, ulusların ve imparatorlukların evrimini ve dünyanın en tuhaf sınırlarını gerçek uydu haritalarında gösteriyor. Her gün yeni Shorts. Ülkeni yorumlara yaz, sıradaki video o olabilir! Sınırlar yaklaşıktır.
+
+[Hindi / हिन्दी]
+आपके देश को उसका आकार कैसे मिला? 🌍 The Odd Borders असली सैटेलाइट मैप पर देशों और साम्राज्यों का विकास — और दुनिया की सबसे अजीब सीमाएँ — दिखाता है। हर दिन नए Shorts. कमेंट में अपने देश का नाम लिखें, अगला वीडियो उसी पर हो सकता है! दिखाई गई सीमाएँ अनुमानित हैं।
+
+[Spanish / Español]
+¿Cómo obtuvo tu país su forma? 🌍 The Odd Borders muestra la evolución de naciones e imperios — y las fronteras más extrañas del mundo — en mapas satelitales reales. Nuevos Shorts cada día. ¡Comenta tu país y podría ser el próximo! Las fronteras son aproximadas.
+
+[Portuguese / Português]
+Como o seu país ganhou a forma que tem hoje? 🌍 The Odd Borders mostra a evolução de nações e impérios — e as fronteiras mais estranhas do mundo — em mapas de satélite reais. Shorts novos todos os dias. Comente o seu país e ele pode ser o próximo! As fronteiras são aproximadas.
+
+[Arabic / العربية]
+كيف حصلت بلادك على شكلها الحالي؟ 🌍 تعرض قناة The Odd Borders تطوّر الأمم والإمبراطوريات — وأغرب الحدود في العالم — على خرائط أقمار صناعية حقيقية. فيديوهات Shorts جديدة كل يوم. اكتب اسم بلدك في التعليقات وقد يكون الفيديو القادم عنه! الحدود المعروضة تقريبية.
+
+[Indonesian / Bahasa Indonesia]
+Bagaimana negaramu mendapatkan bentuknya? 🌍 The Odd Borders menampilkan evolusi bangsa dan kekaisaran — serta perbatasan paling aneh di dunia — di peta satelit asli. Shorts baru setiap hari. Tulis negaramu di komentar, mungkin itu video berikutnya! Perbatasan yang ditampilkan bersifat perkiraan.
+
+[German / Deutsch]
+Wie hat dein Land seine Form bekommen? 🌍 The Odd Borders zeigt die Entwicklung von Nationen und Imperien — und die seltsamsten Grenzen der Welt — auf echten Satellitenkarten. Jeden Tag neue Shorts. Schreib dein Land in die Kommentare, vielleicht ist es das nächste Video! Die gezeigten Grenzen sind ungefähr.
+
+5) Kontrol et ve SADECE raporla (değiştirme):
+   a) Herhangi bir videonun "Diller/Languages" sayfasında "Ses parçası ekle / Add audio track" (çok dilli ses) seçeneği var mı?
+   b) Ayarlar > Yükleme varsayılanları veya Ayarlar > Kanal altında "Otomatik dublaj / Automatic dubbing" seçeneği var mı? Varsa açık mı kapalı mı?
+   c) Bir videonun "Diller" sayfasında "Dil ekle" ile başlık/açıklama çevirisi ve altyazı yüklenebiliyor mu?
