@@ -175,6 +175,7 @@ def main(js, cikti):
             f.write(f"file '{q}'\n")
     anlatim = os.path.join(tmp, "anlatim.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "l.txt"), "-c", "copy", anlatim], check=True)
+    KA = A[b.get("kanca_asama", -1)]   # açılışta gösterilecek dönem (kanca kanıtı)
     yillar = [a.get("yil_sayi") for a in A if a.get("yil_sayi") is not None]
     y0, y1 = min(yillar), max(yillar)
 
@@ -185,11 +186,11 @@ def main(js, cikti):
             j += 1
         yerel = t - zam[j][0]; sn = zam[j][1] - zam[j][0]
         if j == 0:                                   # açılış: bugünkü hali
-            a = A[-1]; i = -1; k = a["_kam"]; u = min(1, t / sn)
+            a = KA; i = -1; k = a["_kam"]; u = min(1, t / sn)
             kam = motor.sinirla((k[0], k[1], k[2] - 1.0 * (1 - u) ** 2 + 0.08 * u)); alfa = min(1.0, t * 3)
         else:
             i = j - 1; a = A[i]; kam = a["_kam"]; alfa = 1.0
-            onceki = A[i - 1] if i > 0 else A[-1]
+            onceki = A[i - 1] if i > 0 else KA
             if yerel < GECIS:
                 u = yerel / GECIS; u = u * u * (3 - 2 * u); kam = motor.ara(onceki["_kam"], a["_kam"], u)
             kam = (kam[0], kam[1], kam[2] + 0.12 * min(1, max(0, (yerel - GECIS) / max(sn - GECIS, 0.1))))
@@ -202,7 +203,7 @@ def main(js, cikti):
         P = motor.ekrana(kam)
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
         if j > 0 and yerel < GECIS:
-            onceki = A[i - 1] if i > 0 else A[-1]; u = yerel / GECIS
+            onceki = A[i - 1] if i > 0 else KA; u = yerel / GECIS
             evrim.poly_ciz(d, onceki["_g"], P, onceki["_renk"] + (int(150 * (1 - u)),), (255, 255, 255, int(220 * (1 - u))), 4)
             alfa = u
         # rakip devletler (gri)
@@ -229,6 +230,12 @@ def main(js, cikti):
         elif j == 0:
             katman.putalpha(katman.split()[3].point(lambda v: int(v * alfa)))
         ov = Image.alpha_composite(ov, katman); d = ImageDraw.Draw(ov)
+        # açılış: bugünkü sınır beyaz çizgiyle (karşılaştırma)
+        if j == 0 and KA is not A[-1]:
+            evrim.poly_ciz(d, A[-1]["_g"], P, (255, 255, 255, int(60 * alfa)), (255, 255, 255, int(255 * alfa)), 7)
+            c = A[-1]["_g"].representative_point(); x, y = P(c.x, c.y)
+            f = motor.font(52); m = b.get("bugun_etiket", "TODAY"); w = d.textlength(m, font=f)
+            d.text((x - w / 2, y - 30), m, font=f, fill=(255, 255, 255), stroke_width=6, stroke_fill=(0, 0, 0))
         # rakip etiketleri
         if j > 0:
             for rg, ret in a["_rakip"]:
@@ -257,7 +264,7 @@ def main(js, cikti):
                         d.rounded_rectangle((tx - 14, uc[1] + 26, tx + w + 14, uc[1] + 90), 12, fill=(0, 0, 0, 210))
                         d.text((tx, uc[1] + 30), ok[2], font=f, fill=SARI)
         # başkent
-        if a.get("baskent") and alfa > 0.5:
+        if a.get("baskent") and alfa > 0.5 and j > 0:
             ad, lo, la = a["baskent"]; x, y = P(lo, la); r = 14 + 4 * math.sin(yerel * 8)
             d.ellipse((x - r - 8, y - r - 8, x + r + 8, y + r + 8), outline=SARI + (200,), width=4)
             d.ellipse((x - 11, y - 11, x + 11, y + 11), fill=SARI + (255,), outline=(0, 0, 0, 255), width=3)

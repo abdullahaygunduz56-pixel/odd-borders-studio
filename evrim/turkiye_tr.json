@@ -1,9 +1,9 @@
 {
  "baslik": "TÜRKİYE'NİN EVRİMİ",
- "kanca": "BURAYA NASIL GELDİ?",
+ "kanca": "BUGÜNKÜNÜN 7 KATI!",
  "ses": "tr-TR-AhmetNeural",
  "hiz": "+4%",
- "kanca_soz": "Bu, bugünkü Türkiye. Ama hikâyesi iki bin yıldan uzun süre önce, çok uzaklarda, doğuda başladı.",
+ "kanca_soz": "Bu topraklar bir dönem bugünkü Türkiye'nin tam yedi katıydı. Ama hikâye Anadolu'da değil, Moğol bozkırlarında başladı.",
  "soru": "Sizce en güçlü dönem hangisi?",
  "yorum_cagri": "YORUMLARA YAZ",
  "takip": "Takip et · Sıradaki: İran'ın evrimi",
@@ -392,5 +392,7 @@
    ],
    "bayrak_img": "bayrak/turkiye.png"
   }
- ]
+ ],
+ "kanca_asama": 8,
+ "bugun_etiket": "BUGÜN"
 }

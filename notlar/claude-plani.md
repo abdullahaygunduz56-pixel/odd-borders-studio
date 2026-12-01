@@ -291,3 +291,9 @@ E HaberKlipleri klasörü, F binance videosunu tamamla, H kanal profilleri, G ko
 - Haftalık düzen: her cumartesi 21 Shorts (günde 3: 02:00/16:00/22:00 TR) + uzun videolar Salı/Perşembe/Cumartesi 20:00.
 - odd11: 21 Shorts (Monaco ... Point Roberts), 29 Kas 16:00 – 6 Ara 02:00 planı. Kanaldaki tüm başlıklar API ile kontrol edildi.
 - GitHub: kullanıcı hesabı abdullahaygunduz56-pixel; özel repo açmak için kullanıcı izni bekleniyor.
+
+## 1 Aralık 2026 — Evolution formatı
+- Örnek: ReboundDoors "Evolution of Türkiye" 797K izlenme (milli gurur + tartışma). evrim.py (sade) → kullanıcı "çok sade" dedi → evrim2.py: anlatım, altyazı, portre, başkent, zaman çizgisi, bayrak (16 Büyük Türk Devleti bayrakları, Commons), alan sayacı, rakip devletler (gri), fetih okları, başkentten büyüyen sınır, Türkçe ses (tr-TR-AhmetNeural, BUYUK() Türkçe büyük harf).
+- Kanca kuralı (kullanıcı): Bağlam → Öne eğilme → Ters köşe. CLAUDE.md'de.
+- Kullanıcı istemeden çoklu video üretme ("örnek dedim"): önce tek örnek, onay sonra seri.
+- Veri hataları: historical-basemaps 1930/1938 Türkiye doğusu eksik, 900 Oğuz yanlış. Hindistan (Keşmir) şimdilik yok.
