@@ -1,0 +1,233 @@
+{
+ "baslik": "EVOLUTION OF TÜRKİYE",
+ "kanca": "HOW DID IT GET HERE?",
+ "hiz": "+2%",
+ "kanca_soz": "This is Türkiye today. But its story began more than two thousand years ago, far to the east.",
+ "soru": "Which era was the strongest?",
+ "takip": "Follow for more country evolutions",
+ "zaman_bas": "200 BC",
+ "zaman_son": "TODAY",
+ "asamalar": [
+  {
+   "dosya": "world_bc200",
+   "ad": [
+    "Xiongnu"
+   ],
+   "etiket": "XIONGNU EMPIRE",
+   "yil": "200 BC",
+   "yil_sayi": -200,
+   "soz": "On the steppes of Mongolia, the Xiongnu, seen by many Turks as their ancestors, built a vast nomadic empire.",
+   "renk": [
+    30,
+    110,
+    230
+   ]
+  },
+  {
+   "dosya": "world_400",
+   "ad": [
+    "Hunnic Empire"
+   ],
+   "etiket": "HUNNIC EMPIRE",
+   "yil": "400 AD",
+   "yil_sayi": 400,
+   "soz": "The Huns swept into Europe, and under Attila, even Rome trembled.",
+   "renk": [
+    150,
+    60,
+    200
+   ]
+  },
+  {
+   "dosya": "world_600",
+   "ad": [
+    "Göktürks"
+   ],
+   "etiket": "GÖKTÜRK KHAGANATE",
+   "yil": "552",
+   "yil_sayi": 552,
+   "soz": "In five fifty two, the Göktürks founded the first state to carry the name Türk.",
+   "renk": [
+    0,
+    170,
+    190
+   ],
+   "baskent": [
+    "Ötüken",
+    102.7,
+    47.5
+   ]
+  },
+  {
+   "dosya": "world_800",
+   "ad": [
+    "Uyghurs"
+   ],
+   "etiket": "UYGHUR KHAGANATE",
+   "yil": "744",
+   "yil_sayi": 744,
+   "soz": "Then the Uyghurs took over the eastern steppe.",
+   "renk": [
+    40,
+    170,
+    90
+   ]
+  },
+  {
+   "dosya": "world_1100",
+   "ad": [
+    "Seljuk Empire"
+   ],
+   "etiket": "GREAT SELJUK EMPIRE",
+   "yil": "1071",
+   "yil_sayi": 1071,
+   "soz": "In ten seventy one, the Seljuks won the Battle of Manzikert, and the gates of Anatolia opened.",
+   "renk": [
+    0,
+    140,
+    170
+   ],
+   "baskent": [
+    "Isfahan",
+    51.67,
+    32.65
+   ]
+  },
+  {
+   "dosya": "world_1279",
+   "ad": [
+    "Seljuk Caliphate"
+   ],
+   "etiket": "SULTANATE OF RUM",
+   "yil": "1279",
+   "yil_sayi": 1279,
+   "soz": "The Sultanate of Rum, ruling from Konya, turned Anatolia into a Turkish homeland.",
+   "renk": [
+    240,
+    150,
+    20
+   ],
+   "baskent": [
+    "Konya",
+    32.49,
+    37.87
+   ]
+  },
+  {
+   "dosya": "world_1400",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1400",
+   "yil_sayi": 1400,
+   "soz": "A small principality founded by Osman grew into the Ottoman Empire.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "Edirne",
+    26.56,
+    41.68
+   ]
+  },
+  {
+   "dosya": "world_1500",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1453",
+   "yil_sayi": 1453,
+   "soz": "In fourteen fifty three, Mehmed the Conqueror captured Constantinople.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "Istanbul",
+    28.97,
+    41.01
+   ],
+   "portre": "foto/mehmed.jpg",
+   "portre_ad": "Mehmed II"
+  },
+  {
+   "dosya": "world_1600",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1566",
+   "yil_sayi": 1566,
+   "soz": "Under Suleiman the Magnificent, the empire stretched across three continents.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "Istanbul",
+    28.97,
+    41.01
+   ],
+   "portre": "foto/kanuni.jpg",
+   "portre_ad": "Suleiman I"
+  },
+  {
+   "dosya": "world_1914",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1914",
+   "yil_sayi": 1914,
+   "soz": "But over the next centuries, it slowly lost its lands.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "bayrak": "hilal"
+  },
+  {
+   "dosya": "world_1920",
+   "ad": [
+    "Ottoman Sultanate"
+   ],
+   "etiket": "TREATY OF SÈVRES",
+   "yil": "1920",
+   "yil_sayi": 1920,
+   "soz": "In nineteen twenty, the Treaty of Sèvres planned to divide what was left.",
+   "renk": [
+    120,
+    20,
+    30
+   ]
+  },
+  {
+   "dosya": "world_1945",
+   "ad": [
+    "Turkey"
+   ],
+   "etiket": "REPUBLIC OF TÜRKİYE",
+   "yil": "1923",
+   "yil_sayi": 2026,
+   "soz": "After the War of Independence, the Republic of Türkiye was founded in nineteen twenty three, with Ankara as its capital.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "Ankara",
+    32.86,
+    39.93
+   ],
+   "bayrak": "hilal"
+  }
+ ]
+}
