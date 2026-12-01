@@ -1,0 +1,98 @@
+{
+ "baslik": "EVOLUTION OF IRAN",
+ "soru": "Which Persian empire was the greatest?",
+ "takip": "Follow · Next: Evolution of Egypt",
+ "asamalar": [
+  {
+   "dosya": "world_bc500",
+   "ad": [
+    "Achaemenid Empire"
+   ],
+   "etiket": "ACHAEMENID EMPIRE",
+   "yil": "500 BC",
+   "renk": [
+    30,
+    110,
+    230
+   ]
+  },
+  {
+   "dosya": "world_100",
+   "ad": [
+    "Parthian Empire"
+   ],
+   "etiket": "PARTHIAN EMPIRE",
+   "yil": "100 AD",
+   "renk": [
+    150,
+    60,
+    200
+   ]
+  },
+  {
+   "dosya": "world_600",
+   "ad": [
+    "Sasanian Empire"
+   ],
+   "etiket": "SASANIAN EMPIRE",
+   "yil": "600",
+   "renk": [
+    0,
+    170,
+    190
+   ]
+  },
+  {
+   "dosya": "world_1600",
+   "ad": [
+    "Safavid Empire"
+   ],
+   "etiket": "SAFAVID EMPIRE",
+   "yil": "1600",
+   "renk": [
+    40,
+    170,
+    90
+   ]
+  },
+  {
+   "dosya": "world_1800",
+   "ad": [
+    "Persia"
+   ],
+   "etiket": "PERSIA",
+   "yil": "1800",
+   "renk": [
+    240,
+    150,
+    20
+   ]
+  },
+  {
+   "dosya": "world_1900",
+   "ad": [
+    "Persia"
+   ],
+   "etiket": "PERSIA",
+   "yil": "1900",
+   "renk": [
+    240,
+    150,
+    20
+   ]
+  },
+  {
+   "dosya": "world_2010",
+   "ad": [
+    "Iran"
+   ],
+   "etiket": "IRAN",
+   "yil": "TODAY",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  }
+ ]
+}

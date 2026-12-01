@@ -85,11 +85,14 @@ def yazi_ortala(d, txt, y, boy, renk, maxw=W - 100):
 def main(js, cikti):
     b = json.load(open(js, encoding="utf-8"))
     A = b["asamalar"]
+    from shapely.geometry import GeometryCollection
     for i, a in enumerate(A):
+        a["_renk"] = tuple(a.get("renk") or RENKLER[i % len(RENKLER)])
+        if a.get("bos"):            # haritada yok (örn. Polonya 1795–1918): önceki kamerayı kullan
+            a["_g"] = GeometryCollection(); a["_kam"] = A[i - 1]["_kam"]; continue
         a["_g"] = yukle(a["dosya"], a["ad"])
         g = motor.ana_govde(a["_g"], 25.0) if a.get("ana_govde", True) else a["_g"]
         a["_kam"] = motor.sinirla(motor.kamera_sigdir(g, hedef=(40, 420, W - 40, 1500), doluluk=0.9, zmin=1.0, zmax=7))
-        a["_renk"] = tuple(a.get("renk") or RENKLER[i % len(RENKLER)])
     giris = 1.8
     toplam = giris + SURE * len(A) + 3.0
     tmp = tempfile.mkdtemp(prefix="evrim_")
@@ -151,7 +154,7 @@ def main(js, cikti):
         return fi
 
     n = int(toplam * FPS)
-    for a in A:   # karoları önceden indir
+    for a in A:   # karoları önceden indir (boş aşamalar önceki kamerayı kullanır)
         motor.arka_plan(a["_kam"])
     import multiprocessing as mp
     global _F

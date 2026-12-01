@@ -1,0 +1,124 @@
+{
+ "baslik": "EVOLUTION OF ITALY",
+ "soru": "Rome or modern Italy: which was greater?",
+ "takip": "Follow · Next: Evolution of Poland",
+ "asamalar": [
+  {
+   "dosya": "world_bc500",
+   "ad": [
+    "Rome"
+   ],
+   "etiket": "ROME",
+   "yil": "500 BC",
+   "renk": [
+    240,
+    150,
+    20
+   ]
+  },
+  {
+   "dosya": "world_bc300",
+   "ad": [
+    "Roman Republic"
+   ],
+   "etiket": "ROMAN REPUBLIC",
+   "yil": "300 BC",
+   "renk": [
+    150,
+    60,
+    200
+   ]
+  },
+  {
+   "dosya": "world_bc100",
+   "ad": [
+    "Roman Republic"
+   ],
+   "etiket": "ROMAN REPUBLIC",
+   "yil": "100 BC",
+   "renk": [
+    150,
+    60,
+    200
+   ]
+  },
+  {
+   "dosya": "world_100",
+   "ad": [
+    "Roman Empire"
+   ],
+   "etiket": "ROMAN EMPIRE",
+   "yil": "100 AD",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_400",
+   "ad": [
+    "Western Roman Empire"
+   ],
+   "etiket": "WESTERN ROMAN EMPIRE",
+   "yil": "400",
+   "renk": [
+    30,
+    110,
+    230
+   ]
+  },
+  {
+   "dosya": "world_1500",
+   "ad": [
+    "Papal States"
+   ],
+   "etiket": "PAPAL STATES",
+   "yil": "1500",
+   "renk": [
+    0,
+    170,
+    190
+   ]
+  },
+  {
+   "dosya": "world_1815",
+   "ad": [
+    "Kingdom of Sardinia"
+   ],
+   "etiket": "KINGDOM OF SARDINIA",
+   "yil": "1815",
+   "renk": [
+    40,
+    170,
+    90
+   ]
+  },
+  {
+   "dosya": "world_1880",
+   "ad": [
+    "Italy"
+   ],
+   "etiket": "KINGDOM OF ITALY",
+   "yil": "1880",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_2010",
+   "ad": [
+    "Italy"
+   ],
+   "etiket": "ITALY",
+   "yil": "TODAY",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  }
+ ]
+}

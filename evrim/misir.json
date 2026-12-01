@@ -1,0 +1,111 @@
+{
+ "baslik": "EVOLUTION OF EGYPT",
+ "soru": "Which era of Egypt was the greatest?",
+ "takip": "Follow · Next: Evolution of Mongolia",
+ "asamalar": [
+  {
+   "dosya": "world_bc1500",
+   "ad": [
+    "Egypt"
+   ],
+   "etiket": "NEW KINGDOM OF EGYPT",
+   "yil": "1500 BC",
+   "renk": [
+    240,
+    150,
+    20
+   ]
+  },
+  {
+   "dosya": "world_bc1000",
+   "ad": [
+    "Egypt"
+   ],
+   "etiket": "ANCIENT EGYPT",
+   "yil": "1000 BC",
+   "renk": [
+    240,
+    150,
+    20
+   ]
+  },
+  {
+   "dosya": "world_bc200",
+   "ad": [
+    "Ptolemaic Kingdom"
+   ],
+   "etiket": "PTOLEMAIC KINGDOM",
+   "yil": "200 BC",
+   "renk": [
+    30,
+    110,
+    230
+   ]
+  },
+  {
+   "dosya": "world_1000",
+   "ad": [
+    "Fatimid Caliphate"
+   ],
+   "etiket": "FATIMID CALIPHATE",
+   "yil": "1000",
+   "renk": [
+    40,
+    170,
+    90
+   ]
+  },
+  {
+   "dosya": "world_1300",
+   "ad": [
+    "Mamluke Sultanate"
+   ],
+   "etiket": "MAMLUK SULTANATE",
+   "yil": "1300",
+   "renk": [
+    150,
+    60,
+    200
+   ]
+  },
+  {
+   "dosya": "world_1815",
+   "ad": [
+    "Egypt"
+   ],
+   "etiket": "EGYPT",
+   "yil": "1815",
+   "renk": [
+    0,
+    170,
+    190
+   ]
+  },
+  {
+   "dosya": "world_1880",
+   "ad": [
+    "Egypt"
+   ],
+   "etiket": "EGYPT",
+   "yil": "1880",
+   "renk": [
+    0,
+    170,
+    190
+   ]
+  },
+  {
+   "dosya": "world_2010",
+   "ad": [
+    "Egypt"
+   ],
+   "etiket": "EGYPT",
+   "yil": "TODAY",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  }
+ ]
+}

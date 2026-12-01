@@ -1,17 +1,189 @@
-{"baslik":"EVOLUTION OF TÜRKİYE","soru":"Which era was the strongest?","takip":"Follow · Next: Evolution of India",
-"asamalar":[
-{"dosya":"world_bc200","ad":["Xiongnu"],"etiket":"XIONGNU EMPIRE","yil":"200 BC","renk":[30,110,230]},
-{"dosya":"world_400","ad":["Hunnic Empire"],"etiket":"HUNNIC EMPIRE","yil":"400 AD","renk":[150,60,200]},
-{"dosya":"world_600","ad":["Göktürks"],"etiket":"GÖKTÜRK KHAGANATE","yil":"600","renk":[0,170,190]},
-{"dosya":"world_800","ad":["Uyghurs"],"etiket":"UYGHUR KHAGANATE","yil":"800","renk":[40,170,90]},
-{"dosya":"world_1100","ad":["Seljuk Empire"],"etiket":"GREAT SELJUK EMPIRE","yil":"1100","renk":[0,140,170]},
-{"dosya":"world_1279","ad":["Seljuk Caliphate"],"etiket":"SULTANATE OF RUM","yil":"1279","renk":[240,150,20]},
-{"dosya":"world_1400","ad":["Ottoman Empire"],"etiket":"OTTOMAN EMPIRE","yil":"1400","renk":[220,30,40]},
-{"dosya":"world_1500","ad":["Ottoman Empire"],"etiket":"OTTOMAN EMPIRE","yil":"1500","renk":[220,30,40]},
-{"dosya":"world_1600","ad":["Ottoman Empire"],"etiket":"OTTOMAN EMPIRE","yil":"1600","renk":[220,30,40]},
-{"dosya":"world_1700","ad":["Ottoman Empire"],"etiket":"OTTOMAN EMPIRE","yil":"1700","renk":[220,30,40]},
-{"dosya":"world_1800","ad":["Ottoman Empire"],"etiket":"OTTOMAN EMPIRE","yil":"1800","renk":[220,30,40]},
-{"dosya":"world_1914","ad":["Ottoman Empire"],"etiket":"OTTOMAN EMPIRE","yil":"1914","renk":[220,30,40]},
-{"dosya":"world_1920","ad":["Ottoman Sultanate"],"etiket":"TREATY OF SÈVRES","yil":"1920","renk":[120,20,30]},
-{"dosya":"world_1945","ad":["Turkey"],"etiket":"REPUBLIC OF TÜRKİYE","yil":"1923 – TODAY","renk":[220,30,40]}
-]}
+{
+ "baslik": "EVOLUTION OF TÜRKİYE",
+ "soru": "Which era was the strongest?",
+ "takip": "Follow · Next: Evolution of Iran",
+ "asamalar": [
+  {
+   "dosya": "world_bc200",
+   "ad": [
+    "Xiongnu"
+   ],
+   "etiket": "XIONGNU EMPIRE",
+   "yil": "200 BC",
+   "renk": [
+    30,
+    110,
+    230
+   ]
+  },
+  {
+   "dosya": "world_400",
+   "ad": [
+    "Hunnic Empire"
+   ],
+   "etiket": "HUNNIC EMPIRE",
+   "yil": "400 AD",
+   "renk": [
+    150,
+    60,
+    200
+   ]
+  },
+  {
+   "dosya": "world_600",
+   "ad": [
+    "Göktürks"
+   ],
+   "etiket": "GÖKTÜRK KHAGANATE",
+   "yil": "600",
+   "renk": [
+    0,
+    170,
+    190
+   ]
+  },
+  {
+   "dosya": "world_800",
+   "ad": [
+    "Uyghurs"
+   ],
+   "etiket": "UYGHUR KHAGANATE",
+   "yil": "800",
+   "renk": [
+    40,
+    170,
+    90
+   ]
+  },
+  {
+   "dosya": "world_1100",
+   "ad": [
+    "Seljuk Empire"
+   ],
+   "etiket": "GREAT SELJUK EMPIRE",
+   "yil": "1100",
+   "renk": [
+    0,
+    140,
+    170
+   ]
+  },
+  {
+   "dosya": "world_1279",
+   "ad": [
+    "Seljuk Caliphate"
+   ],
+   "etiket": "SULTANATE OF RUM",
+   "yil": "1279",
+   "renk": [
+    240,
+    150,
+    20
+   ]
+  },
+  {
+   "dosya": "world_1400",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1400",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1500",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1500",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1600",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1600",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1700",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1700",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1800",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1800",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1914",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OTTOMAN EMPIRE",
+   "yil": "1914",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1920",
+   "ad": [
+    "Ottoman Sultanate"
+   ],
+   "etiket": "TREATY OF SÈVRES",
+   "yil": "1920",
+   "renk": [
+    120,
+    20,
+    30
+   ]
+  },
+  {
+   "dosya": "world_1945",
+   "ad": [
+    "Turkey"
+   ],
+   "etiket": "REPUBLIC OF TÜRKİYE",
+   "yil": "1923 – TODAY",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  }
+ ]
+}

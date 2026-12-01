@@ -1,0 +1,101 @@
+{
+ "baslik": "EVOLUTION OF MONGOLIA",
+ "soru": "Could any empire beat the Mongols?",
+ "takip": "Follow · Next: Evolution of Italy",
+ "asamalar": [
+  {
+   "dosya": "world_bc200",
+   "ad": [
+    "Xiongnu"
+   ],
+   "etiket": "XIONGNU",
+   "yil": "200 BC",
+   "renk": [
+    30,
+    110,
+    230
+   ]
+  },
+  {
+   "dosya": "world_1100",
+   "ad": [
+    "Mongols"
+   ],
+   "etiket": "MONGOL TRIBES",
+   "yil": "1100",
+   "renk": [
+    0,
+    170,
+    190
+   ]
+  },
+  {
+   "dosya": "world_1200",
+   "ad": [
+    "Mongol Empire"
+   ],
+   "etiket": "MONGOL EMPIRE",
+   "yil": "1200",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1279",
+   "ad": [
+    "Great Khanate",
+    "Khanate of the Golden Horde",
+    "Chagatai Khanate",
+    "Ilkhanate"
+   ],
+   "etiket": "MONGOL EMPIRE",
+   "yil": "1279",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1400",
+   "ad": [
+    "Chagatai Khanate"
+   ],
+   "etiket": "CHAGATAI KHANATE",
+   "yil": "1400",
+   "renk": [
+    240,
+    150,
+    20
+   ]
+  },
+  {
+   "dosya": "world_1914",
+   "ad": [
+    "Mongolia"
+   ],
+   "etiket": "MONGOLIA",
+   "yil": "1914",
+   "renk": [
+    40,
+    170,
+    90
+   ]
+  },
+  {
+   "dosya": "world_2010",
+   "ad": [
+    "Mongolia"
+   ],
+   "etiket": "MONGOLIA",
+   "yil": "TODAY",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  }
+ ]
+}

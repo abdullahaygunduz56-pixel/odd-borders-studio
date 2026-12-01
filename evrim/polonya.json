@@ -1,0 +1,103 @@
+{
+ "baslik": "EVOLUTION OF POLAND",
+ "soru": "Which era was Poland's greatest?",
+ "takip": "Follow for more country evolutions",
+ "asamalar": [
+  {
+   "dosya": "world_1000",
+   "ad": [
+    "Poland"
+   ],
+   "etiket": "KINGDOM OF POLAND",
+   "yil": "1000",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1279",
+   "ad": [
+    "Poland"
+   ],
+   "etiket": "POLAND",
+   "yil": "1279",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_1400",
+   "ad": [
+    "Poland-Lithuania"
+   ],
+   "etiket": "POLAND-LITHUANIA",
+   "yil": "1400",
+   "renk": [
+    240,
+    150,
+    20
+   ]
+  },
+  {
+   "dosya": "world_1650",
+   "ad": [
+    "Polish–Lithuanian Commonwealth"
+   ],
+   "etiket": "POLISH-LITHUANIAN COMMONWEALTH",
+   "yil": "1650",
+   "renk": [
+    240,
+    150,
+    20
+   ]
+  },
+  {
+   "dosya": "world_1783",
+   "ad": [
+    "Poland"
+   ],
+   "etiket": "POLAND",
+   "yil": "1783",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "bos": true,
+   "etiket": "POLAND DISAPPEARS",
+   "yil": "1795 – 1918"
+  },
+  {
+   "dosya": "world_1920",
+   "ad": [
+    "Poland"
+   ],
+   "etiket": "SECOND POLISH REPUBLIC",
+   "yil": "1920",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  },
+  {
+   "dosya": "world_2010",
+   "ad": [
+    "Poland"
+   ],
+   "etiket": "POLAND",
+   "yil": "TODAY",
+   "renk": [
+    220,
+    30,
+    40
+   ]
+  }
+ ]
+}

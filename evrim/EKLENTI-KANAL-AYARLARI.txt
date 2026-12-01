@@ -1,0 +1,15 @@
+YouTube Studio'da The Odd Borders kanalında şu ayarları yap. Her adımdan sonra kaydet, bitince ne yaptığını madde madde raporla. Kanal adını ve kullanıcı adını DEĞİŞTİRME.
+
+1) Özelleştirme > Temel bilgiler > Açıklama alanını şununla değiştir:
+How did your country get its shape? 🌍
+The Odd Borders shows the evolution of nations and empires — and the strangest borders on Earth — on real satellite maps.
+New Shorts every day · longer map stories every week.
+Comment your country and we might make it next! Borders shown are approximate. Respectful discussion only.
+
+2) İçerik > Oynatma listeleri: "Evolution of Countries" adında herkese açık yeni bir oynatma listesi oluştur. Açıklaması: "How every country got its borders — from ancient empires to today."
+
+3) Ayarlar > Topluluk > Otomatik filtreler (Automated filters): "Olası uygunsuz yorumları incelemeye al" (Hold potentially inappropriate comments for review) seçeneğini aç, sıkılık seviyesini "Artırılmış/Increased strictness" yap.
+
+4) Aynı sayfada "Engellenen kelimeler" listesine şunları ekle: nazi, terrorist, genocide, kill yourself, subhuman
+
+5) Özelleştirme > Düzen: "Öne çıkan bölümler"e "Evolution of Countries" oynatma listesini en üste ekle (liste boşsa bu adımı atla, sonra yaparız).
