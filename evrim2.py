@@ -5,6 +5,7 @@ Aşama alanları: dosya, ad, etiket, yil, yil_sayi (zaman çizgisi için), soz (
 Kök alanlar: baslik, kanca_soz (açılış anlatımı), kanca, soru, takip, ses, hiz
 """
 import asyncio, json, math, os, subprocess, sys, tempfile
+import numpy as np
 from PIL import Image, ImageDraw, ImageOps, ImageFilter
 from shapely.geometry import GeometryCollection
 
@@ -62,6 +63,54 @@ def hilal(d, cx, cy, r, renk=(255, 255, 255, 255), zemin=(220, 30, 40, 255)):
     d.polygon(pts, fill=renk)
 
 
+TR = False
+
+
+def BUYUK(m):
+    """Türkçe büyük harf: i→İ, ı→I (Python'un upper()'ı bunu yanlış yapar)."""
+    return (m.replace("i", "İ").replace("ı", "I") if TR else m).upper()
+
+
+def alan_km2(g):
+    """Yaklaşık alan (km²): her parçayı kendi enleminde düzelt."""
+    t = 0.0
+    for p in getattr(g, "geoms", [g]):
+        if p.is_empty or p.geom_type != "Polygon":
+            continue
+        t += p.area * (111.32 ** 2) * math.cos(math.radians(p.centroid.y))
+    return t
+
+
+def sayi_tr(n):
+    return f"{int(round(n, -4)):,}".replace(",", ".")
+
+
+def kilic(d, x, y, r, renk=(255, 255, 255, 255)):
+    """Çapraz kılıç simgesi."""
+    for s in (1, -1):
+        d.line((x - r * s, y - r, x + r * s, y + r), fill=(0, 0, 0, 255), width=12)
+        d.line((x - r * s, y - r, x + r * s, y + r), fill=renk, width=6)
+        d.line((x - r * s * 0.55 - 10 * s, y + r * 0.45 + 10, x - r * s * 0.55 + 10 * s, y + r * 0.45 - 10), fill=renk, width=6)
+
+
+def ok_ciz(d, P, a, b, u, renk=(255, 214, 0, 255)):
+    """a'dan b'ye u oranında büyüyen kavisli ok."""
+    (x0, y0), (x1, y1) = P(*a), P(*b)
+    mx, my = (x0 + x1) / 2, (y0 + y1) / 2; dx, dy = x1 - x0, y1 - y0
+    cx, cy = mx - dy * 0.18, my + dx * 0.18
+    pts = []
+    for k in range(31):
+        t = u * k / 30
+        pts.append(((1 - t) ** 2 * x0 + 2 * (1 - t) * t * cx + t * t * x1, (1 - t) ** 2 * y0 + 2 * (1 - t) * t * cy + t * t * y1))
+    if len(pts) < 2:
+        return None
+    d.line(pts, fill=(0, 0, 0, 200), width=20, joint="curve"); d.line(pts, fill=renk, width=11, joint="curve")
+    (ax, ay), (bx, by) = pts[-2], pts[-1]; ang = math.atan2(by - ay, bx - ax); L = 38
+    d.polygon([(bx + 8 * math.cos(ang), by + 8 * math.sin(ang)), (bx - L * math.cos(ang - 0.5), by - L * math.sin(ang - 0.5)),
+               (bx - L * math.cos(ang + 0.5), by - L * math.sin(ang + 0.5))], fill=renk, outline=(0, 0, 0, 255))
+    return pts[-1]
+
+
 def altyazi(d, metin, yerel, sn):
     kel = metin.split(); parca = [kel[i:i + 4] for i in range(0, len(kel), 4)]
     top = sum(len(p) for p in parca); t = 0.0; sec = parca[-1]
@@ -69,28 +118,41 @@ def altyazi(d, metin, yerel, sn):
         t += max(sn - 0.2, 0.3) * len(p) / top
         if yerel < t:
             sec = p; break
-    f = motor.font(74); satir = " ".join(sec).upper(); w = d.textlength(satir, font=f)
+    f = motor.font(74); satir = BUYUK(" ".join(sec)); w = d.textlength(satir, font=f)
     while w > W - 80:
         f = motor.font(f.size - 4); w = d.textlength(satir, font=f)
     x = (W - w) / 2; y = 1560
     vurgu = max(range(len(sec)), key=lambda j: len(sec[j].strip(",.?!")))
     for j, k in enumerate(sec):
-        d.text((x, y), k.upper(), font=f, fill=SARI if j == vurgu else (255, 255, 255), stroke_width=7, stroke_fill=(0, 0, 0))
-        x += d.textlength(k.upper() + " ", font=f)
+        d.text((x, y), BUYUK(k), font=f, fill=SARI if j == vurgu else (255, 255, 255), stroke_width=7, stroke_fill=(0, 0, 0))
+        x += d.textlength(BUYUK(k) + " ", font=f)
 
 
 def main(js, cikti):
     b = json.load(open(js, encoding="utf-8")); taban = os.path.dirname(os.path.abspath(js))
     A = b["asamalar"]; ses = b.get("ses", "en-US-AndrewNeural"); hiz = b.get("hiz", "+0%")
+    global TR
+    TR = ses.startswith("tr-")
     for i, a in enumerate(A):
         a["_renk"] = tuple(a.get("renk") or evrim.RENKLER[i % len(evrim.RENKLER)])
         if a.get("bos"):
-            a["_g"] = GeometryCollection(); a["_kam"] = A[i - 1]["_kam"]; continue
+            a["_g"] = GeometryCollection(); a["_kam"] = A[i - 1]["_kam"]; a["_alan"] = 0; a["_rakip"] = []; continue
         a["_g"] = evrim.yukle(a["dosya"], a["ad"])
+        a["_alan"] = 0
         g = motor.ana_govde(a["_g"], 25.0)
         a["_kam"] = motor.sinirla(motor.kamera_sigdir(g, hedef=(40, 560, W - 40, 1480), doluluk=0.88, zmin=1.0, zmax=7))
         if a.get("portre"):
             a["_portre"] = portre_yuvarlak(os.path.join(taban, a["portre"]))
+        a["_alan"] = alan_km2(a["_g"])
+        a["_rakip"] = []
+        for veri_ad, etiket in a.get("rakipler", []):
+            try:
+                a["_rakip"].append((evrim.yukle(a["dosya"], [veri_ad]), etiket))
+            except SystemExit:
+                print("rakip yok:", veri_ad)
+        if a.get("bayrak_img"):
+            fl = Image.open(os.path.join(taban, a["bayrak_img"])).convert("RGBA"); fl.thumbnail((230, 160))
+            a["_bayrak"] = fl
     tmp = tempfile.mkdtemp(prefix="evrim2_"); os.makedirs(os.path.join(tmp, "k"))
     # anlatım: açılış + her aşama
     parcalar = []; zam = []; t = 0.0
@@ -143,11 +205,57 @@ def main(js, cikti):
             onceki = A[i - 1] if i > 0 else A[-1]; u = yerel / GECIS
             evrim.poly_ciz(d, onceki["_g"], P, onceki["_renk"] + (int(150 * (1 - u)),), (255, 255, 255, int(220 * (1 - u))), 4)
             alfa = u
-        # parlayan sınır: önce kalın yarı saydam, sonra ince
+        # rakip devletler (gri)
+        if j > 0:
+            ra = min(1.0, max(0.0, (yerel - 0.2) / 0.4))
+            for rg, ret in a["_rakip"]:
+                evrim.poly_ciz(d, rg, P, (150, 150, 150, int(70 * ra)), (210, 210, 210, int(170 * ra)), 3)
+        # büyüyen sınır: başkentten (yoksa merkezden) dışa doğru açılır
+        katman = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dk = ImageDraw.Draw(katman)
         glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dg = ImageDraw.Draw(glow)
-        evrim.poly_ciz(dg, a["_g"], P, (0, 0, 0, 0), a["_renk"] + (int(200 * alfa),), 22)
-        ov = Image.alpha_composite(ov, glow.filter(ImageFilter.GaussianBlur(10))); d = ImageDraw.Draw(ov)
-        evrim.poly_ciz(d, a["_g"], P, a["_renk"] + (int(140 * alfa),), (255, 255, 255, int(245 * alfa)), 5)
+        evrim.poly_ciz(dg, a["_g"], P, (0, 0, 0, 0), a["_renk"] + (230,), 22)
+        katman = Image.alpha_composite(katman, glow.filter(ImageFilter.GaussianBlur(10))); dk = ImageDraw.Draw(katman)
+        evrim.poly_ciz(dk, a["_g"], P, a["_renk"] + (145,), (255, 255, 255, 250), 5)
+        if j > 0 and not a["_g"].is_empty:
+            bu = min(1.0, max(0.0, (yerel - 0.15) / 1.0)); bu = 1 - (1 - bu) ** 3
+            if a.get("baskent"):
+                ox, oy = P(a["baskent"][1], a["baskent"][2])
+            else:
+                c = a["_g"].representative_point(); ox, oy = P(c.x, c.y)
+            rmax = math.hypot(max(ox, W - ox), max(oy, H - oy))
+            mask = Image.new("L", (W, H), 0); rr = rmax * bu
+            ImageDraw.Draw(mask).ellipse((ox - rr, oy - rr, ox + rr, oy + rr), fill=255)
+            katman.putalpha(Image.fromarray((np.asarray(katman.split()[3], dtype=np.uint16) * np.asarray(mask.filter(ImageFilter.GaussianBlur(25))) // 255).astype("uint8")))
+        elif j == 0:
+            katman.putalpha(katman.split()[3].point(lambda v: int(v * alfa)))
+        ov = Image.alpha_composite(ov, katman); d = ImageDraw.Draw(ov)
+        # rakip etiketleri
+        if j > 0:
+            for rg, ret in a["_rakip"]:
+                gv = rg.intersection(motor.gorunen_alan(kam, 0.0))
+                if gv.is_empty:
+                    continue
+                en = max(getattr(gv, "geoms", [gv]), key=lambda q: q.area)
+                if en.geom_type != "Polygon":
+                    continue
+                c = en.representative_point(); x, y = P(c.x, c.y)
+                if not (60 < x < W - 60 and 560 < y < 1440):
+                    continue
+                f = motor.font(40); w = d.textlength(ret, font=f)
+                d.text((x - w / 2, y - 22), ret, font=f, fill=(235, 235, 235, int(255 * ra)), stroke_width=4, stroke_fill=(40, 40, 40, int(255 * ra)))
+        # fetih okları
+        if j > 0:
+            for ok in a.get("oklar", []):
+                u_ok = min(1.0, max(0.0, (yerel - 0.6) / 1.0))
+                if u_ok <= 0:
+                    continue
+                uc = ok_ciz(d, P, ok[0], ok[1], u_ok)
+                if uc and u_ok >= 1:
+                    kilic(d, uc[0], uc[1] - 70, 30)
+                    if len(ok) > 2:
+                        f = motor.font(48); w = d.textlength(ok[2], font=f); tx = min(max(uc[0] - w / 2, 30), W - w - 30)
+                        d.rounded_rectangle((tx - 14, uc[1] + 26, tx + w + 14, uc[1] + 90), 12, fill=(0, 0, 0, 210))
+                        d.text((tx, uc[1] + 30), ok[2], font=f, fill=SARI)
         # başkent
         if a.get("baskent") and alfa > 0.5:
             ad, lo, la = a["baskent"]; x, y = P(lo, la); r = 14 + 4 * math.sin(yerel * 8)
@@ -168,7 +276,11 @@ def main(js, cikti):
             pop = min(1.0, yerel / 0.25)
             evrim.yazi_ortala(d, a["etiket"].upper(), 230, int(92 * (0.8 + 0.2 * pop)), (255, 255, 255))
             evrim.yazi_ortala(d, a["yil"], 355, int(120 * (0.8 + 0.2 * pop)), SARI)
-            if a.get("bayrak") == "hilal":
+            if a.get("_bayrak") is not None:
+                fl = a["_bayrak"]; bx, by = W - fl.width - 50, 470
+                d.rectangle((bx - 6, by - 6, bx + fl.width + 6, by + fl.height + 6), fill=(255, 255, 255, 255))
+                img.alpha_composite(fl, (bx, by)); d = ImageDraw.Draw(img)
+            elif a.get("bayrak") == "hilal":
                 bx, by = W - 190, 470
                 d.rounded_rectangle((bx - 90, by - 60, bx + 90, by + 60), 10, fill=(220, 30, 40, 255), outline=(255, 255, 255, 255), width=3)
                 hilal(d, bx - 15, by, 36)
@@ -177,9 +289,16 @@ def main(js, cikti):
                 if g2 > 0:
                     pr = a["_portre"]; px, py = 40, 470
                     img.alpha_composite(Image.eval(pr, lambda v: v) if g2 >= 1 else Image.blend(Image.new("RGBA", pr.size, (0, 0, 0, 0)), pr, g2), (px, py))
-                    d = ImageDraw.Draw(img); f = motor.font(40); m = a.get("portre_ad", "").upper(); w = d.textlength(m, font=f)
+                    d = ImageDraw.Draw(img); f = motor.font(40); m = BUYUK(a.get("portre_ad", "")); w = d.textlength(m, font=f)
                     d.rounded_rectangle((px + 158 - w / 2 - 16, py + 322, px + 158 + w / 2 + 16, py + 378), 12, fill=(0, 0, 0, 210))
                     d.text((px + 158 - w / 2, py + 326), m, font=f, fill=SARI)
+        # alan sayacı
+        if j > 0 and a["_alan"] > 0 and b.get("alan_sayaci", True):
+            hedef_alan = a["_alan"]; once = (A[i - 1]["_alan"] if i > 0 else 0)
+            uu = min(1.0, yerel / 1.0); deger = once + (hedef_alan - once) * (1 - (1 - uu) ** 3)
+            f = motor.font(52); m = f"~{sayi_tr(deger)} KM²"; w = d.textlength(m, font=f)
+            d.rounded_rectangle((W / 2 - w / 2 - 24, 1390 - 70, W / 2 + w / 2 + 24, 1390), 14, fill=(0, 0, 0, 200))
+            d.text((W / 2 - w / 2, 1390 - 66), m, font=f, fill=(255, 255, 255))
         # zaman çizgisi
         zx0, zx1, zy = 90, W - 90, 1480
         d.line((zx0, zy, zx1, zy), fill=(255, 255, 255, 140), width=6)
@@ -202,15 +321,15 @@ def main(js, cikti):
         son = zam[-1][1]
         if t > son - 0.2:
             aa = min(1.0, (t - son + 0.2) / 0.3)
-            f2, sat = motor.sigan_satirlar(b["soru"].upper(), d, W - 180, 300, 84, 48)
+            f2, sat = motor.sigan_satirlar(BUYUK(b["soru"]), d, W - 180, 300, 84, 48)
             hh = len(sat) * f2.size * 1.18 + 120; y0k = int(H * 0.40 - hh / 2)
             d.rounded_rectangle((60, y0k - 30, W - 60, y0k + hh), 28, fill=(0, 0, 0, int(220 * aa)), outline=SARI + (int(255 * aa),), width=5)
             yy = y0k
             for line in sat:
                 w = d.textlength(line, font=f2); d.text(((W - w) / 2, yy), line, font=f2, fill=(255, 255, 255)); yy += f2.size * 1.18
-            f3 = motor.font(50); m = "COMMENT YOUR ANSWER"; w = d.textlength(m, font=f3); d.text(((W - w) / 2, yy + 22), m, font=f3, fill=SARI)
+            f3 = motor.font(50); m = b.get("yorum_cagri", "COMMENT YOUR ANSWER"); w = d.textlength(m, font=f3); d.text(((W - w) / 2, yy + 22), m, font=f3, fill=SARI)
             if b.get("takip"):
-                f4 = motor.font(44); m = b["takip"].upper(); w = d.textlength(m, font=f4)
+                f4 = motor.font(44); m = BUYUK(b["takip"]); w = d.textlength(m, font=f4)
                 d.rounded_rectangle(((W - w) / 2 - 24, 1300, (W + w) / 2 + 24, 1362), 14, fill=(220, 30, 40, 230)); d.text(((W - w) / 2, 1302), m, font=f4, fill=(255, 255, 255))
         d.text((28, H - 74), "Borders: historical-basemaps (aourednik, GPL-3.0) · approximate", font=motor.font(22), fill=(255, 255, 255, 150))
         d.text((28, H - 46), motor.KAYNAK, font=motor.font(22), fill=(255, 255, 255, 150))

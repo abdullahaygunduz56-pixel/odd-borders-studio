@@ -1,0 +1,396 @@
+{
+ "baslik": "TÜRKİYE'NİN EVRİMİ",
+ "kanca": "BURAYA NASIL GELDİ?",
+ "ses": "tr-TR-AhmetNeural",
+ "hiz": "+4%",
+ "kanca_soz": "Bu, bugünkü Türkiye. Ama hikâyesi iki bin yıldan uzun süre önce, çok uzaklarda, doğuda başladı.",
+ "soru": "Sizce en güçlü dönem hangisi?",
+ "yorum_cagri": "YORUMLARA YAZ",
+ "takip": "Takip et · Sıradaki: İran'ın evrimi",
+ "zaman_bas": "M.Ö. 200",
+ "zaman_son": "BUGÜN",
+ "asamalar": [
+  {
+   "dosya": "world_bc200",
+   "ad": [
+    "Xiongnu"
+   ],
+   "etiket": "ASYA HUN İMPARATORLUĞU",
+   "yil": "M.Ö. 200",
+   "yil_sayi": -200,
+   "soz": "Moğol bozkırlarında Asya Hunları, büyük bir bozkır imparatorluğu kurdu.",
+   "renk": [
+    30,
+    110,
+    230
+   ],
+   "bayrak_img": "bayrak/hun.png",
+   "rakipler": [
+    [
+     "Han Empire",
+     "HAN ÇİN"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_400",
+   "ad": [
+    "Hunnic Empire"
+   ],
+   "etiket": "AVRUPA HUN İMPARATORLUĞU",
+   "yil": "400",
+   "yil_sayi": 400,
+   "soz": "Avrupa Hunları batıya ilerledi ve Attila döneminde Roma'yı bile titretti.",
+   "renk": [
+    150,
+    60,
+    200
+   ],
+   "bayrak_img": "bayrak/hun.png",
+   "rakipler": [
+    [
+     "Western Roman Empire",
+     "BATI ROMA"
+    ],
+    [
+     "Eastern Roman Empire",
+     "DOĞU ROMA"
+    ],
+    [
+     "Persia",
+     "SASANİ"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_600",
+   "ad": [
+    "Göktürks"
+   ],
+   "etiket": "GÖKTÜRK KAĞANLIĞI",
+   "yil": "552",
+   "yil_sayi": 552,
+   "soz": "Beş yüz elli ikide Göktürkler, Türk adını taşıyan ilk devleti kurdu.",
+   "renk": [
+    0,
+    170,
+    190
+   ],
+   "baskent": [
+    "Ötüken",
+    102.7,
+    47.5
+   ],
+   "bayrak_img": "bayrak/gokturk.png",
+   "rakipler": [
+    [
+     "Sui Empire",
+     "SUİ ÇİN"
+    ],
+    [
+     "Sasanian Empire",
+     "SASANİ"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_800",
+   "ad": [
+    "Uyghurs"
+   ],
+   "etiket": "UYGUR KAĞANLIĞI",
+   "yil": "744",
+   "yil_sayi": 744,
+   "soz": "Ardından Uygurlar, doğu bozkırlarının hâkimi oldu.",
+   "renk": [
+    40,
+    170,
+    90
+   ],
+   "bayrak_img": "bayrak/uygur.png",
+   "rakipler": [
+    [
+     "Tang Empire",
+     "TANG ÇİN"
+    ],
+    [
+     "Tibetan Empire",
+     "TİBET"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1100",
+   "ad": [
+    "Seljuk Empire"
+   ],
+   "etiket": "BÜYÜK SELÇUKLU",
+   "yil": "1071",
+   "yil_sayi": 1071,
+   "soz": "Bin yetmiş birde Selçuklular Malazgirt'te Bizans'ı yendi ve Anadolu'nun kapıları açıldı.",
+   "renk": [
+    0,
+    140,
+    170
+   ],
+   "baskent": [
+    "İsfahan",
+    51.67,
+    32.65
+   ],
+   "bayrak_img": "bayrak/selcuklu.png",
+   "rakipler": [
+    [
+     "Byzantine Empire",
+     "BİZANS"
+    ],
+    [
+     "Fatimid Caliphate",
+     "FATIMİ"
+    ]
+   ],
+   "oklar": [
+    [
+     [
+      47.0,
+      37.5
+     ],
+     [
+      42.53,
+      39.14
+     ],
+     "MALAZGİRT 1071"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1279",
+   "ad": [
+    "Seljuk Caliphate"
+   ],
+   "etiket": "ANADOLU SELÇUKLU",
+   "yil": "1279",
+   "yil_sayi": 1279,
+   "soz": "Konya merkezli Anadolu Selçuklu Devleti, Anadolu'yu Türk yurdu yaptı.",
+   "renk": [
+    240,
+    150,
+    20
+   ],
+   "baskent": [
+    "Konya",
+    32.49,
+    37.87
+   ],
+   "bayrak_img": "bayrak/rum.png",
+   "rakipler": [
+    [
+     "Byzantine Empire",
+     "BİZANS"
+    ],
+    [
+     "Ilkhanate",
+     "İLHANLI"
+    ],
+    [
+     "Mamluke Sultanate",
+     "MEMLÜK"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1400",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OSMANLI İMPARATORLUĞU",
+   "yil": "1400",
+   "yil_sayi": 1400,
+   "soz": "Osman Bey'in kurduğu küçük beylik, büyük bir imparatorluğa dönüştü.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "Edirne",
+    26.56,
+    41.68
+   ],
+   "bayrak_img": "bayrak/osmanli_kare.png",
+   "rakipler": [
+    [
+     "Timurid Empire",
+     "TİMURLU"
+    ],
+    [
+     "Kingdom of Hungary",
+     "MACARİSTAN"
+    ],
+    [
+     "Mamluke Sultanate",
+     "MEMLÜK"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1500",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OSMANLI İMPARATORLUĞU",
+   "yil": "1453",
+   "yil_sayi": 1453,
+   "soz": "Bin dört yüz elli üçte Fatih Sultan Mehmet, İstanbul'u fethetti.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "İstanbul",
+    28.97,
+    41.01
+   ],
+   "portre": "foto/mehmed.jpg",
+   "portre_ad": "Fatih Sultan Mehmet",
+   "bayrak_img": "bayrak/osmanli_kare.png",
+   "rakipler": [
+    [
+     "Mamluke Sultanate",
+     "MEMLÜK"
+    ],
+    [
+     "Emirate of the White Sheep Turks",
+     "AKKOYUNLU"
+    ]
+   ],
+   "oklar": [
+    [
+     [
+      26.56,
+      41.68
+     ],
+     [
+      28.97,
+      41.01
+     ],
+     "İSTANBUL 1453"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1600",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OSMANLI İMPARATORLUĞU",
+   "yil": "1566",
+   "yil_sayi": 1566,
+   "soz": "Kanuni Sultan Süleyman döneminde imparatorluk üç kıtaya yayıldı.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "İstanbul",
+    28.97,
+    41.01
+   ],
+   "portre": "foto/kanuni.jpg",
+   "portre_ad": "Kanuni Sultan Süleyman",
+   "bayrak_img": "bayrak/osmanli_kare.png",
+   "rakipler": [
+    [
+     "Safavid Empire",
+     "SAFEVİ"
+    ],
+    [
+     "Holy Roman Empire",
+     "KUTSAL ROMA"
+    ],
+    [
+     "Tsardom of Muscovy",
+     "RUSYA"
+    ]
+   ],
+   "oklar": [
+    [
+     [
+      28.97,
+      41.01
+     ],
+     [
+      16.37,
+      48.21
+     ],
+     "VİYANA 1529"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1914",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "etiket": "OSMANLI İMPARATORLUĞU",
+   "yil": "1914",
+   "yil_sayi": 1914,
+   "soz": "Ama sonraki yüzyıllarda imparatorluk, topraklarını yavaş yavaş kaybetti.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "bayrak_img": "bayrak/osmanli.png",
+   "rakipler": [
+    [
+     "Russian Empire",
+     "RUSYA"
+    ],
+    [
+     "Persia",
+     "İRAN"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1920",
+   "ad": [
+    "Ottoman Sultanate"
+   ],
+   "etiket": "SEVR ANTLAŞMASI",
+   "yil": "1920",
+   "yil_sayi": 1920,
+   "soz": "Bin dokuz yüz yirmide Sevr Antlaşması, geriye kalan toprakları da paylaştırmayı planladı.",
+   "renk": [
+    120,
+    20,
+    30
+   ],
+   "bayrak_img": "bayrak/osmanli.png"
+  },
+  {
+   "dosya": "world_1945",
+   "ad": [
+    "Turkey"
+   ],
+   "etiket": "TÜRKİYE CUMHURİYETİ",
+   "yil": "1923",
+   "yil_sayi": 2026,
+   "soz": "Kurtuluş Savaşı'nın ardından, bin dokuz yüz yirmi üçte Türkiye Cumhuriyeti kuruldu ve başkent Ankara oldu.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "Ankara",
+    32.86,
+    39.93
+   ],
+   "bayrak_img": "bayrak/turkiye.png"
+  }
+ ]
+}
