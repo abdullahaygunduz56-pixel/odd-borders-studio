@@ -1,7 +1,16 @@
-YouTube Studio'da The Odd Borders kanalında taslak olarak yüklenmiş 3 Shorts var: "turkiye_en", "iran_en", "misir_en". Her biri için:
+YouTube Studio'da The Odd Borders kanalında iki iş yapacaksın. Önce 1. işi bitir, sonra 2. işe geç. Bitince hepsini raporla.
+
+=== 1. İŞ: YARININ PLANLI SHORTS'LARINI KAYDIR ===
+a) İçerik > Shorts'ta planlanmış videoların listesini aç ve tüm planlı tarihleri not et.
+b) 3 Aralık 2026 tarihine planlı olan Shorts'ları bul (saat 02:00, 16:00, 22:00 — muhtemelen "Atlantic to Pacific? You Travel East", "The Landlocked Country With a Navy", "This Lake Has No Border").
+c) Kanaldaki EN SON planlı Shorts'un tarih-saatini bul. Bu 3 Shorts'u, o son saatten sonraki boş saatlere sırayla taşı. Saat düzeni her gün 02:00 → 16:00 → 22:00 (GMT+03:00). Örnek: en son planlı 6 Aralık 16:00 ise sırasıyla 6 Aralık 22:00, 7 Aralık 02:00, 7 Aralık 16:00.
+d) Başlık, açıklama ve diğer hiçbir şeyi değiştirme; sadece planlama tarihini değiştir.
+
+=== 2. İŞ: 3 YENİ VİDEO ===
+Taslak olarak yüklenmiş 3 Shorts var: "turkiye_en", "iran_en", "misir_en". Her biri için:
 1) Ayrıntılar: Başlık ve açıklamayı aşağıdaki ENGLISH metinle gir. "Hayır, çocuklara özel değil". Oynatma listesi: Evolution of Countries (yoksa oluştur).
 2) Diller sayfası: "Video dili" English olsun. "Dil ekle" ile Turkish, Hindi, Spanish, Portuguese, Arabic, Indonesian, German ekle; her dil için "Başlık ve açıklama" bölümüne aşağıdaki çeviriyi gir ve yayınla.
-3) Görünürlük: Planla → turkiye_en: 3 Aralık 2026 13:00 · iran_en: 4 Aralık 2026 13:00 · misir_en: 5 Aralık 2026 13:00 (GMT+03:00). Hemen yayınlama.
+3) Görünürlük: Planla → turkiye_en: 3 Aralık 2026 02:00 · iran_en: 3 Aralık 2026 16:00 · misir_en: 3 Aralık 2026 22:00 (GMT+03:00). Bu saatlerden biri geçmişse o videoyu bir sonraki boş saate koy. Hemen yayınlama.
 Bitince her video için yaptıklarını kısaca raporla.
 
 ORTAK SON (her dilde açıklamanın sonuna ekle):
