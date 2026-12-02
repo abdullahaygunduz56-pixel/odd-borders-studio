@@ -7,3 +7,11 @@ osmanli_kare.png: Flag of Ottoman Empire (Square).svg | Public domain | Wikimedi
 osmanli.png: Flag of the Ottoman Empire (1844–1922).svg | Public domain | Wikimedia Commons
 turkiye.png: Flag of Turkey.svg | Public domain | Wikimedia Commons
 (Eski devletlerin bayrakları temsilidir / modern yorumlardır.)
+bayrak/sasani.png: Derafsh Kaviani flag of the late Sassanid Empire.svg | PD
+bayrak/safevi.png: Safavid Flag.svg | PD
+bayrak/kacar.png: State flag of Persia (1907–1933).svg | PD
+bayrak/iran.png: Flag of Iran.svg | PD
+bayrak/fatimi.png: Fatimid Flag.svg | CC BY-SA 3.0
+bayrak/memluk.png: Mameluke Flag.svg | PD
+bayrak/misir1922.png: Flag of Egypt (1922-1958).svg | PD
+bayrak/misir.png: Flag of Egypt.svg | PD

@@ -1,0 +1,226 @@
+{
+ "baslik": "EVOLUTION OF IRAN",
+ "kanca": "3X BIGGER THAN TODAY!",
+ "ses": "en-US-AndrewNeural",
+ "hiz": "+2%",
+ "kanca_asama": 0,
+ "bugun_etiket": "TODAY",
+ "kanca_soz": "Iran was once the biggest empire the world had ever seen, more than three times larger than Iran today. But it didn't fall to Rome or China. It fell to one young king from Macedonia.",
+ "soru": "Which Persian empire was the greatest?",
+ "yorum_cagri": "COMMENT YOUR ANSWER",
+ "takip": "Follow · Next: Evolution of Egypt",
+ "zaman_bas": "500 BC",
+ "zaman_son": "TODAY",
+ "asamalar": [
+  {
+   "dosya": "world_bc500",
+   "ad": [
+    "Achaemenid Empire"
+   ],
+   "etiket": "ACHAEMENID EMPIRE",
+   "yil": "500 BC",
+   "yil_sayi": -500,
+   "soz": "Around five hundred BC, the Achaemenid Persians ruled from Egypt all the way to India.",
+   "renk": [
+    30,
+    110,
+    230
+   ],
+   "baskent": [
+    "Persepolis",
+    52.89,
+    29.93
+   ],
+   "rakipler": [
+    [
+     "Greek city-states",
+     "GREEKS"
+    ]
+   ],
+   "oklar": [
+    [
+     [
+      22.0,
+      40.6
+     ],
+     [
+      45.0,
+      33.0
+     ],
+     "ALEXANDER 334 BC"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_100",
+   "ad": [
+    "Parthian Empire"
+   ],
+   "etiket": "PARTHIAN EMPIRE",
+   "yil": "100 AD",
+   "yil_sayi": 100,
+   "soz": "After Alexander, the Parthians rebuilt Persian power and fought Rome for centuries.",
+   "renk": [
+    150,
+    60,
+    200
+   ],
+   "baskent": [
+    "Ctesiphon",
+    44.58,
+    33.09
+   ],
+   "rakipler": [
+    [
+     "Roman Empire",
+     "ROME"
+    ],
+    [
+     "Kushan Empire",
+     "KUSHANS"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_600",
+   "ad": [
+    "Sasanian Empire"
+   ],
+   "etiket": "SASANIAN EMPIRE",
+   "yil": "600",
+   "yil_sayi": 600,
+   "soz": "The Sasanian Empire became Rome's greatest rival, until the Arab conquests in the seventh century.",
+   "renk": [
+    0,
+    170,
+    190
+   ],
+   "baskent": [
+    "Ctesiphon",
+    44.58,
+    33.09
+   ],
+   "bayrak_img": "bayrak/sasani.png",
+   "rakipler": [
+    [
+     "Eastern Roman Empire",
+     "BYZANTIUM"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1600",
+   "ad": [
+    "Safavid Empire"
+   ],
+   "etiket": "SAFAVID EMPIRE",
+   "yil": "1501",
+   "yil_sayi": 1501,
+   "soz": "In fifteen oh one, the Safavids united Iran again, and later made Isfahan their dazzling capital.",
+   "renk": [
+    40,
+    170,
+    90
+   ],
+   "baskent": [
+    "Isfahan",
+    51.67,
+    32.65
+   ],
+   "bayrak_img": "bayrak/safevi.png",
+   "rakipler": [
+    [
+     "Ottoman Empire",
+     "OTTOMANS"
+    ],
+    [
+     "Mughal Empire",
+     "MUGHALS"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1800",
+   "ad": [
+    "Persia"
+   ],
+   "etiket": "QAJAR PERSIA",
+   "yil": "1800",
+   "yil_sayi": 1800,
+   "soz": "Under the Qajars, Tehran became the capital, but Persia soon lost the Caucasus to Russia.",
+   "renk": [
+    240,
+    150,
+    20
+   ],
+   "baskent": [
+    "Tehran",
+    51.39,
+    35.69
+   ],
+   "bayrak_img": "bayrak/kacar.png",
+   "rakipler": [
+    [
+     "Russian Empire",
+     "RUSSIA"
+    ],
+    [
+     "Ottoman Empire",
+     "OTTOMANS"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1900",
+   "ad": [
+    "Persia"
+   ],
+   "etiket": "PERSIA",
+   "yil": "1900",
+   "yil_sayi": 1900,
+   "soz": "By nineteen hundred, Russia and Britain were competing for influence over Persia.",
+   "renk": [
+    240,
+    150,
+    20
+   ],
+   "baskent": [
+    "Tehran",
+    51.39,
+    35.69
+   ],
+   "bayrak_img": "bayrak/kacar.png",
+   "rakipler": [
+    [
+     "Russian Empire",
+     "RUSSIA"
+    ],
+    [
+     "British Raj",
+     "BRITISH INDIA"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_2010",
+   "ad": [
+    "Iran"
+   ],
+   "etiket": "IRAN",
+   "yil": "1935",
+   "yil_sayi": 2026,
+   "soz": "In nineteen thirty five, Persia officially became Iran, the name its own people had used for centuries.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "Tehran",
+    51.39,
+    35.69
+   ],
+   "bayrak_img": "bayrak/iran.png"
+  }
+ ]
+}

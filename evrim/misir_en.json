@@ -1,0 +1,225 @@
+{
+ "baslik": "EVOLUTION OF EGYPT",
+ "kanca": "ALMOST 2X TODAY!",
+ "ses": "en-US-AndrewNeural",
+ "hiz": "+2%",
+ "kanca_asama": 2,
+ "bugun_etiket": "TODAY",
+ "kanca_soz": "Egypt once ruled an empire from North Africa to Syria, almost twice its size today. But it wasn't built by the pharaohs. It was built by a dynasty that came from Tunisia.",
+ "soru": "Which era of Egypt was the greatest?",
+ "yorum_cagri": "COMMENT YOUR ANSWER",
+ "takip": "Follow for more country evolutions",
+ "zaman_bas": "1500 BC",
+ "zaman_son": "TODAY",
+ "asamalar": [
+  {
+   "dosya": "world_bc1500",
+   "ad": [
+    "Egypt"
+   ],
+   "etiket": "NEW KINGDOM OF EGYPT",
+   "yil": "1500 BC",
+   "yil_sayi": -1500,
+   "soz": "Around fifteen hundred BC, the pharaohs of the New Kingdom ruled the Nile valley.",
+   "renk": [
+    240,
+    150,
+    20
+   ],
+   "baskent": [
+    "Thebes",
+    32.64,
+    25.7
+   ],
+   "rakipler": [
+    [
+     "Hittites",
+     "HITTITES"
+    ],
+    [
+     "Kush",
+     "KUSH"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_bc200",
+   "ad": [
+    "Ptolemaic Kingdom"
+   ],
+   "etiket": "PTOLEMAIC KINGDOM",
+   "yil": "200 BC",
+   "yil_sayi": -200,
+   "soz": "After Alexander the Great, a Greek dynasty, the Ptolemies, ruled Egypt from Alexandria.",
+   "renk": [
+    30,
+    110,
+    230
+   ],
+   "baskent": [
+    "Alexandria",
+    29.92,
+    31.2
+   ],
+   "rakipler": [
+    [
+     "Seleucid Kingdom",
+     "SELEUCIDS"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1000",
+   "ad": [
+    "Fatimid Caliphate"
+   ],
+   "etiket": "FATIMID CALIPHATE",
+   "yil": "969",
+   "yil_sayi": 969,
+   "soz": "In nine sixty nine, the Fatimids conquered Egypt and founded Cairo as their capital.",
+   "renk": [
+    40,
+    170,
+    90
+   ],
+   "baskent": [
+    "Cairo",
+    31.24,
+    30.04
+   ],
+   "bayrak_img": "bayrak/fatimi.png",
+   "rakipler": [
+    [
+     "Byzantine Empire",
+     "BYZANTIUM"
+    ],
+    [
+     "Buwayhid Emirates",
+     "BUYIDS"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1300",
+   "ad": [
+    "Mamluke Sultanate"
+   ],
+   "etiket": "MAMLUK SULTANATE",
+   "yil": "1260",
+   "yil_sayi": 1260,
+   "soz": "The Mamluks stopped the Mongols at the Battle of Ain Jalut in twelve sixty.",
+   "renk": [
+    150,
+    60,
+    200
+   ],
+   "baskent": [
+    "Cairo",
+    31.24,
+    30.04
+   ],
+   "bayrak_img": "bayrak/memluk.png",
+   "rakipler": [
+    [
+     "Ilkhanate",
+     "MONGOLS"
+    ],
+    [
+     "Byzantine Empire",
+     "BYZANTIUM"
+    ]
+   ],
+   "oklar": [
+    [
+     [
+      31.24,
+      30.04
+     ],
+     [
+      35.36,
+      32.55
+     ],
+     "AIN JALUT 1260"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1815",
+   "ad": [
+    "Egypt"
+   ],
+   "etiket": "EGYPT",
+   "yil": "1815",
+   "yil_sayi": 1815,
+   "soz": "In the eighteen hundreds, Muhammad Ali turned Egypt into a regional power.",
+   "renk": [
+    0,
+    170,
+    190
+   ],
+   "baskent": [
+    "Cairo",
+    31.24,
+    30.04
+   ],
+   "rakipler": [
+    [
+     "Ottoman Empire",
+     "OTTOMANS"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1880",
+   "ad": [
+    "Egypt"
+   ],
+   "etiket": "EGYPT",
+   "yil": "1880",
+   "yil_sayi": 1880,
+   "soz": "Egypt even pushed deep into Sudan, until the British took control in eighteen eighty two.",
+   "renk": [
+    0,
+    170,
+    190
+   ],
+   "baskent": [
+    "Cairo",
+    31.24,
+    30.04
+   ],
+   "bayrak_img": "bayrak/misir1922.png",
+   "rakipler": [
+    [
+     "Ottoman Empire",
+     "OTTOMANS"
+    ],
+    [
+     "Ethiopia",
+     "ETHIOPIA"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_2010",
+   "ad": [
+    "Egypt"
+   ],
+   "etiket": "EGYPT",
+   "yil": "1953",
+   "yil_sayi": 2026,
+   "soz": "In nineteen fifty three, Egypt became a republic, the country we know today.",
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "baskent": [
+    "Cairo",
+    31.24,
+    30.04
+   ],
+   "bayrak_img": "bayrak/misir.png"
+  }
+ ]
+}

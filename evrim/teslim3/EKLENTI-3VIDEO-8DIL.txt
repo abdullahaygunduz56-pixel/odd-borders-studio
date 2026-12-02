@@ -1,0 +1,41 @@
+YouTube Studio'da The Odd Borders kanalında taslak olarak yüklenmiş 3 Shorts var: "turkiye_en", "iran_en", "misir_en". Her biri için:
+1) Ayrıntılar: Başlık ve açıklamayı aşağıdaki ENGLISH metinle gir. "Hayır, çocuklara özel değil". Oynatma listesi: Evolution of Countries (yoksa oluştur).
+2) Diller sayfası: "Video dili" English olsun. "Dil ekle" ile Turkish, Hindi, Spanish, Portuguese, Arabic, Indonesian, German ekle; her dil için "Başlık ve açıklama" bölümüne aşağıdaki çeviriyi gir ve yayınla.
+3) Görünürlük: Planla → turkiye_en: 3 Aralık 2026 13:00 · iran_en: 4 Aralık 2026 13:00 · misir_en: 5 Aralık 2026 13:00 (GMT+03:00). Hemen yayınlama.
+Bitince her video için yaptıklarını kısaca raporla.
+
+ORTAK SON (her dilde açıklamanın sonuna ekle):
+Borders are approximate. Historical borders: historical-basemaps (A. Ourednik, GPL-3.0) · Satellite: Sentinel-2 cloudless 2016, EOX (CC BY 4.0) · Flags: Wikimedia Commons · Music: original
+#history #geography #maps
+
+================ 1) turkiye_en ================
+EN | Evolution of Türkiye 🇹🇷 #shorts | 2,200 years of Turkic history on one map — from the Xiongnu and Göktürks to the Seljuks, the Ottoman Empire and the Republic of Türkiye. Which era was the strongest? 👇
+TR | Türkiye'nin Evrimi 🇹🇷 #shorts | 2200 yıllık Türk tarihi tek haritada: Hunlar ve Göktürklerden Selçuklulara, Osmanlı İmparatorluğu'na ve Türkiye Cumhuriyeti'ne. Sizce en güçlü dönem hangisi? 👇
+HI | तुर्किये का विकास 🇹🇷 #shorts | एक नक्शे पर 2,200 साल का तुर्क इतिहास — शियोंगनु और गोकतुर्क से सेल्जुक, उस्मानी साम्राज्य और तुर्किये गणराज्य तक। सबसे शक्तिशाली दौर कौन सा था? 👇
+ES | La evolución de Turquía 🇹🇷 #shorts | 2.200 años de historia túrquica en un mapa: de los xiongnu y los göktürks a los selyúcidas, el Imperio otomano y la República de Turquía. ¿Qué época fue la más fuerte? 👇
+PT | A evolução da Turquia 🇹🇷 #shorts | 2.200 anos de história turca num só mapa — dos xiongnu e göktürks aos seljúcidas, ao Império Otomano e à República da Turquia. Qual época foi a mais forte? 👇
+AR | تطوّر تركيا 🇹🇷 #shorts | 2200 عام من التاريخ التركي على خريطة واحدة — من الهون والغوك ترك إلى السلاجقة والإمبراطورية العثمانية والجمهورية التركية. أيّ حقبة كانت الأقوى؟ 👇
+ID | Evolusi Turki 🇹🇷 #shorts | 2.200 tahun sejarah Turk dalam satu peta — dari Xiongnu dan Göktürk hingga Seljuk, Kekaisaran Ottoman, dan Republik Turki. Era mana yang paling kuat? 👇
+DE | Die Entwicklung der Türkei 🇹🇷 #shorts | 2.200 Jahre türkische Geschichte auf einer Karte — von den Xiongnu und Göktürken über die Seldschuken und das Osmanische Reich bis zur Republik Türkei. Welche Epoche war die stärkste? 👇
+
+================ 2) iran_en ================
+EN | Evolution of Iran 🇮🇷 #shorts | 2,500 years of Persian history on one map — the Achaemenid, Parthian, Sasanian and Safavid empires, Qajar Persia and Iran today. Which Persian empire was the greatest? 👇
+TR | İran'ın Evrimi 🇮🇷 #shorts | 2500 yıllık Pers tarihi tek haritada: Ahameniş, Part, Sasani ve Safevi imparatorlukları, Kaçar İranı ve bugünkü İran. Sizce en büyük Pers imparatorluğu hangisi? 👇
+HI | ईरान का विकास 🇮🇷 #shorts | एक नक्शे पर 2,500 साल का फ़ारसी इतिहास — हख़ामनी, पार्थियन, सासानी और सफ़वी साम्राज्य, क़ाजार फ़ारस और आज का ईरान। सबसे महान फ़ारसी साम्राज्य कौन सा था? 👇
+ES | La evolución de Irán 🇮🇷 #shorts | 2.500 años de historia persa en un mapa: los imperios aqueménida, parto, sasánida y safávida, la Persia kayar y el Irán actual. ¿Cuál fue el mayor imperio persa? 👇
+PT | A evolução do Irã 🇮🇷 #shorts | 2.500 anos de história persa num só mapa — os impérios aquemênida, parta, sassânida e safávida, a Pérsia qajar e o Irã de hoje. Qual foi o maior império persa? 👇
+AR | تطوّر إيران 🇮🇷 #shorts | 2500 عام من التاريخ الفارسي على خريطة واحدة — الإمبراطوريات الأخمينية والفرثية والساسانية والصفوية، وبلاد فارس القاجارية وإيران اليوم. أيّ إمبراطورية فارسية كانت الأعظم؟ 👇
+ID | Evolusi Iran 🇮🇷 #shorts | 2.500 tahun sejarah Persia dalam satu peta — Kekaisaran Akhemeniyah, Parthia, Sasaniyah dan Safawi, Persia Qajar, dan Iran hari ini. Kekaisaran Persia mana yang terbesar? 👇
+DE | Die Entwicklung des Iran 🇮🇷 #shorts | 2.500 Jahre persische Geschichte auf einer Karte — die Reiche der Achämeniden, Parther, Sassaniden und Safawiden, das Persien der Kadscharen und der heutige Iran. Welches persische Reich war das größte? 👇
+
+================ 3) misir_en ================
+EN | Evolution of Egypt 🇪🇬 #shorts | 3,500 years of Egypt on one map — the New Kingdom of the pharaohs, the Ptolemies, the Fatimid Caliphate, the Mamluks and modern Egypt. Which era was the greatest? 👇
+TR | Mısır'ın Evrimi 🇪🇬 #shorts | 3500 yıllık Mısır tek haritada: firavunların Yeni Krallığı, Ptolemaioslar, Fatımi Halifeliği, Memlükler ve bugünkü Mısır. Sizce en büyük dönem hangisi? 👇
+HI | मिस्र का विकास 🇪🇬 #shorts | एक नक्शे पर 3,500 साल का मिस्र — फ़राओ का नया साम्राज्य, टॉलेमी वंश, फ़ातिमी ख़िलाफ़त, मामलूक और आज का मिस्र। सबसे महान दौर कौन सा था? 👇
+ES | La evolución de Egipto 🇪🇬 #shorts | 3.500 años de Egipto en un mapa: el Imperio Nuevo de los faraones, los Ptolomeos, el Califato fatimí, los mamelucos y el Egipto moderno. ¿Qué época fue la más grande? 👇
+PT | A evolução do Egito 🇪🇬 #shorts | 3.500 anos de Egito num só mapa — o Novo Império dos faraós, os Ptolomeus, o Califado Fatímida, os mamelucos e o Egito moderno. Qual época foi a maior? 👇
+AR | تطوّر مصر 🇪🇬 #shorts | 3500 عام من تاريخ مصر على خريطة واحدة — الدولة الحديثة للفراعنة، والبطالمة، والخلافة الفاطمية، والمماليك، ومصر الحديثة. أيّ حقبة كانت الأعظم؟ 👇
+ID | Evolusi Mesir 🇪🇬 #shorts | 3.500 tahun Mesir dalam satu peta — Kerajaan Baru para firaun, Dinasti Ptolemaik, Kekhalifahan Fatimiyah, Mamluk, dan Mesir modern. Era mana yang paling hebat? 👇
+DE | Die Entwicklung Ägyptens 🇪🇬 #shorts | 3.500 Jahre Ägypten auf einer Karte — das Neue Reich der Pharaonen, die Ptolemäer, das Fatimiden-Kalifat, die Mamluken und das moderne Ägypten. Welche Epoche war die größte? 👇
+
+(Her satırda: DİL | BAŞLIK | AÇIKLAMA)
