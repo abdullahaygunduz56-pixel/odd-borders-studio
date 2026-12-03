@@ -12,3 +12,5 @@
 3. Ters köşe: izleyiciyi beklediği yönden başka yöne çek ("Ama hikâye ... değil, ... başladı").
 Kanca en fazla ~8 sn. Evolution videolarında "kanca_asama" ile en büyük dönemi + bugünkü sınırı göster.
 - Kullanıcı tercihi: Atatürk portresi/adı videolara konmaz (tarihî olgu adı geçmeden doğru anlatılır).
+- Başlıklara "#shorts" KOYMA (otomatik çeviri etiketi bozuyor: #шорты, "kısa pantolon"…). #shorts sadece açıklamada.
+- Eklenti talimatında: video yüklenince başlığı HEMEN gir (YouTube otomatik çeviriyi dosya adından yapıyor).
