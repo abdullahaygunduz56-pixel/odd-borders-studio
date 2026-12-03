@@ -297,3 +297,9 @@ E HaberKlipleri klasörü, F binance videosunu tamamla, H kanal profilleri, G ko
 - Kanca kuralı (kullanıcı): Bağlam → Öne eğilme → Ters köşe. CLAUDE.md'de.
 - Kullanıcı istemeden çoklu video üretme ("örnek dedim"): önce tek örnek, onay sonra seri.
 - Veri hataları: historical-basemaps 1930/1938 Türkiye doğusu eksik, 900 Oğuz yanlış. Hindistan (Keşmir) şimdilik yok.
+
+## 3 Aralık 2026 — 8 dil + ilk Evolution (EN) videoları
+- Kanal açıklaması 8 dilde (EN ana + TR, HI, ES, PT, AR, ID, DE). Otomatik dublaj AÇIK (YouTube her videoya ~20 dil ekliyor).
+- Evolution of Türkiye/Iran/Egypt (EN, evrim2.py) 3 Ara 02:00/16:00/22:00. Eski 3 Ara Shorts'ları 6 Ara 16:00, 22:00, 7 Ara 02:00'ye kaydı.
+- DİKKAT: YouTube otomatik çeviriyi taslak dosya adından yapıyor → videoyu yükleyince başlığı HEMEN gir; yanlış otomatik çevirileri sil (misir_en'de 14 dil silindi). Türkiye/İran için 3 Ara akşamı kontrol.
+- "×" işareti Anton fontunda yok → "X" kullan.
