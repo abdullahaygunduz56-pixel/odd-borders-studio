@@ -1,0 +1,177 @@
+{
+ "ses": "tr-TR-AhmetNeural",
+ "hiz": "-4%",
+ "kamera_asama": 0,
+ "soru": "Osmanlı neden yıkıldı? Sence?",
+ "yorum_cagri": "YORUMLARA YAZ",
+ "asamalar": [
+  {
+   "dosya": "world_1650",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "yil": "1683",
+   "yazi": "Dünyanın en güçlüsü",
+   "soz": "1683. Osmanlı, dünyanın en güçlü imparatorluklarından biriydi.",
+   "top": {
+    "bayrak": "bayrak/osmanli_kare.png",
+    "mod": "gurur",
+    "tac": true
+   }
+  },
+  {
+   "dosya": "world_1700",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "yil": "1683",
+   "yazi": "Viyana kapısında",
+   "soz": "Ama Viyana kapısında her şey değişti.",
+   "sarsinti": true,
+   "oklar": [
+    [
+     [
+      28.97,
+      41.01
+     ],
+     [
+      16.37,
+      48.21
+     ]
+    ]
+   ],
+   "top": {
+    "bayrak": "bayrak/osmanli_kare.png",
+    "mod": "sok"
+   },
+   "toplar": [
+    [
+     "avusturya",
+     16.37,
+     48.21,
+     "kizgin"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1800",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "yil": "1800",
+   "yazi": "Toprak toprak",
+   "soz": "Toprak toprak kaybetti.",
+   "top": {
+    "bayrak": "bayrak/osmanli_kare.png",
+    "mod": "uzgun"
+   },
+   "toplar": [
+    [
+     "rusya",
+     36.0,
+     48.5,
+     "sinsi"
+    ],
+    [
+     "avusturya",
+     19.0,
+     46.5,
+     "sinsi"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1914",
+   "ad": [
+    "Ottoman Empire"
+   ],
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "yil": "1914",
+   "yazi": "Herkes bir parça aldı",
+   "soz": "Rusya kuzeyden, İngiltere ve Fransa güneyden topraklarını aldı.",
+   "griton": true,
+   "top": {
+    "bayrak": "bayrak/osmanli.png",
+    "mod": "uzgun"
+   },
+   "toplar": [
+    [
+     "rusya",
+     44.0,
+     44.5,
+     "sinsi"
+    ],
+    [
+     "bayrak/ingiltere.png",
+     31.0,
+     27.0,
+     "sinsi"
+    ],
+    [
+     "fransa",
+     9.5,
+     34.0,
+     "sinsi"
+    ]
+   ]
+  },
+  {
+   "dosya": "world_1920",
+   "ad": [
+    "Ottoman Sultanate"
+   ],
+   "renk": [
+    150,
+    25,
+    35
+   ],
+   "yil": "1920",
+   "yazi": "Neredeyse hiçbir şey",
+   "soz": "1920'de neredeyse hiçbir şey kalmamıştı.",
+   "griton": true,
+   "top": {
+    "bayrak": "bayrak/osmanli.png",
+    "mod": "uzgun"
+   }
+  },
+  {
+   "dosya": "world_1945",
+   "ad": [
+    "Turkey"
+   ],
+   "renk": [
+    220,
+    30,
+    40
+   ],
+   "yil": "1923",
+   "yazi": "Küllerinden doğdu",
+   "soz": "Ama küllerinden yeni bir ülke doğdu: Türkiye.",
+   "umut": true,
+   "yakinlas": true,
+   "top": {
+    "bayrak": "bayrak/turkiye.png",
+    "mod": "gurur"
+   }
+  }
+ ]
+}
