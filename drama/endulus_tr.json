@@ -1,0 +1,293 @@
+{
+ "kamera_kutu": [
+  -9.8,
+  35.8,
+  3.5,
+  43.9
+ ],
+ "soru": "Sence Endülüs neden düştü?",
+ "yorum_cagri": "YORUMLARA YAZ",
+ "bant": true,
+ "sesler": {
+  "N": {
+   "ses": "tr-TR-AhmetNeural",
+   "hiz": "-8%",
+   "perde": "-4Hz"
+  },
+  "KAS": {
+   "ses": "tr-TR-AhmetNeural",
+   "hiz": "-12%",
+   "perde": "-22Hz"
+  },
+  "SUL": {
+   "ses": "tr-TR-AhmetNeural",
+   "hiz": "-22%",
+   "perde": "+6Hz"
+  },
+  "ANNE": {
+   "ses": "tr-TR-EmelNeural",
+   "hiz": "-15%",
+   "perde": "-6Hz"
+  }
+ },
+ "sahneler": [
+  {
+   "tip": "harita",
+   "dosya": "world_1279",
+   "ad": [
+    "Granada"
+   ],
+   "renk": [
+    200,
+    30,
+    40
+   ],
+   "rakip_sekil": [
+    "Castile"
+   ],
+   "kirp": [
+    -10,
+    35.8,
+    4,
+    44.5
+   ],
+   "griton": true,
+   "kul": 70,
+   "yil": "1492",
+   "yazi": "Son bakış",
+   "soz": "1492. Bir sultan, son kez dönüp şehrine baktı... ve ağladı.",
+   "ek": 0.5,
+   "toplar": [
+    {
+     "bayrak": "bayrak/nasri.png",
+     "lon": -3.6,
+     "lat": 35.98,
+     "mod": "uzgun",
+     "tac": true,
+     "boy": 300
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "dosya": "world_1000",
+   "ad": [
+    "Caliphate of Córdoba"
+   ],
+   "renk": [
+    40,
+    170,
+    90
+   ],
+   "yil": "800 YIL",
+   "yazi": "Endülüs",
+   "vurus": true,
+   "soz": "Sekiz yüz yıl boyunca burada Endülüs vardı. Kurtuba, dünyanın en büyük şehirlerinden biriydi.",
+   "toplar": [
+    {
+     "bayrak": "bayrak/emevi.png",
+     "lon": -4.78,
+     "lat": 37.88,
+     "mod": "gurur",
+     "tac": true,
+     "boy": 300
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "dosya": "world_1200",
+   "ad": [
+    "Almohad Caliphate"
+   ],
+   "renk": [
+    40,
+    150,
+    80
+   ],
+   "kirp": [
+    -10,
+    35.8,
+    4,
+    44.5
+   ],
+   "rakip_sekil": [
+    "Castilla",
+    "León",
+    "Portugal",
+    "Aragón"
+   ],
+   "yil": "1200",
+   "yazi": "Kardeş kardeşe düştü",
+   "vurus": true,
+   "soz": "Ama içeride kardeş kardeşe düştü. Kuzeyden krallıklar ilerledi.",
+   "toplar": [
+    {
+     "bayrak": "bayrak/emevi.png",
+     "lon": -4.5,
+     "lat": 37.6,
+     "mod": "uzgun",
+     "boy": 260
+    },
+    {
+     "bayrak": "bayrak/kastilya.png",
+     "lon": -4.0,
+     "lat": 41.6,
+     "mod": "sinsi",
+     "boy": 240
+    }
+   ]
+  },
+  {
+   "tip": "harita",
+   "dosya": "world_1279",
+   "ad": [
+    "Granada"
+   ],
+   "renk": [
+    200,
+    30,
+    40
+   ],
+   "kirp": [
+    -10,
+    35.8,
+    4,
+    44.5
+   ],
+   "rakip_sekil": [
+    "Castile",
+    "Aragón",
+    "Portugal"
+   ],
+   "griton": true,
+   "yil": "1300",
+   "yazi": "Sadece Gırnata kaldı",
+   "vurus": true,
+   "soz": "Şehir şehir kaybedildi. Geriye sadece Gırnata kaldı.",
+   "toplar": [
+    {
+     "bayrak": "bayrak/nasri.png",
+     "lon": -3.6,
+     "lat": 36.38,
+     "mod": "uzgun",
+     "tac": true,
+     "boy": 230
+    },
+    {
+     "bayrak": "bayrak/kastilya.png",
+     "lon": -4.0,
+     "lat": 40.5,
+     "mod": "sinsi",
+     "boy": 330
+    }
+   ]
+  },
+  {
+   "tip": "yakin",
+   "kim": "KAS",
+   "yil": "2 OCAK 1492",
+   "vurus": true,
+   "soz": "Anahtarları ver.",
+   "ek": 0.6,
+   "konusan": {
+    "bayrak": "bayrak/kastilya.png",
+    "mod": "kizgin"
+   },
+   "digeri": {
+    "bayrak": "bayrak/nasri.png",
+    "mod": "uzgun",
+    "tac": true,
+    "x": 820
+   }
+  },
+  {
+   "tip": "yakin",
+   "kim": "SUL",
+   "kul": 50,
+   "soz": "Al... Bunlar artık senin.",
+   "ek": 0.8,
+   "konusan": {
+    "bayrak": "bayrak/nasri.png",
+    "mod": "uzgun",
+    "tac": true
+   },
+   "digeri": {
+    "bayrak": "bayrak/kastilya.png",
+    "mod": "sinsi",
+    "x": 820
+   }
+  },
+  {
+   "tip": "harita",
+   "dosya": "world_1492",
+   "ad": [
+    "Castille"
+   ],
+   "renk": [
+    150,
+    150,
+    150
+   ],
+   "kirp": [
+    -10,
+    35.8,
+    4,
+    44.5
+   ],
+   "griton": true,
+   "kul": 90,
+   "yazi": "Son kez baktı",
+   "soz": "Rivayete göre sultan bir tepede durdu ve son kez Gırnata'ya baktı. Annesi ona döndü...",
+   "toplar": [
+    {
+     "bayrak": "bayrak/nasri.png",
+     "lon": -3.6,
+     "lat": 37.18,
+     "mod": "uzgun",
+     "boy": 300
+    }
+   ]
+  },
+  {
+   "tip": "siyah",
+   "kim": "ANNE",
+   "sessiz": true,
+   "alinti": "Erkek gibi koruyamadığın şehre, kadın gibi ağla.",
+   "kaynak": "— Rivayete göre annesi Aişe",
+   "ek": 1.4,
+   "soz": "Erkek gibi koruyamadığın şehre, kadın gibi ağla."
+  },
+  {
+   "tip": "harita",
+   "dosya": "world_1492",
+   "ad": [
+    "Castille"
+   ],
+   "renk": [
+    150,
+    150,
+    150
+   ],
+   "kirp": [
+    -10,
+    35.8,
+    4,
+    44.5
+   ],
+   "griton": true,
+   "kul": 90,
+   "yazi": "Mağribinin son iç çekişi",
+   "soz": "O tepenin adı bugün hâlâ aynı: Mağribinin son iç çekişi.",
+   "toplar": [
+    {
+     "bayrak": "bayrak/nasri.png",
+     "lon": -3.6,
+     "lat": 37.18,
+     "mod": "uzgun",
+     "boy": 300
+    }
+   ]
+  }
+ ]
+}

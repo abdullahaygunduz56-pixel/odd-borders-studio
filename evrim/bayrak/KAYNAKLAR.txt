@@ -15,3 +15,7 @@ bayrak/fatimi.png: Fatimid Flag.svg | CC BY-SA 3.0
 bayrak/memluk.png: Mameluke Flag.svg | PD
 bayrak/misir1922.png: Flag of Egypt (1922-1958).svg | PD
 bayrak/misir.png: Flag of Egypt.svg | PD
+nasri.png: Nasrid Flag.svg | CC BY-SA 4.0
+kastilya.png: Flag of Castile and León.svg | CC BY 3.0
+emevi.png: Umayyad Flag.svg | PD
+ingiltere.png: Flag of the United Kingdom (1-2).svg | PD
