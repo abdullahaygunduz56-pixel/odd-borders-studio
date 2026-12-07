@@ -5,6 +5,8 @@ Sahne: {"soz","kim"(konuşan oyuncu id ya da "N"), "zemin":"harita"|"yakin"|"siy
         mod_seq:[[oran,mod]]}}, "carp":[[oran,"A","B","YAZI"]], "anahtar":[oran0,oran1,"A","B"], efektler: griton, kul, sarsinti...}
 """
 import json, math, os, random, subprocess, sys, tempfile, wave
+from PIL import ImageFont
+ImageFont_truetype = ImageFont.truetype
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 from shapely.geometry import box
@@ -309,6 +311,78 @@ def duygusal_muzik(sure_, yol, sessiz):
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((out * 32767).astype("<i2").tobytes())
 
 
+def yagmur(img, t, yogun=320):
+    d = ImageDraw.Draw(img); rnd = random.Random(3)
+    for i in range(yogun):
+        x = (rnd.uniform(0, W) + t * 180) % W; y = (rnd.uniform(0, H) + t * rnd.uniform(1400, 2000)) % H; L = rnd.uniform(25, 55)
+        d.line((x, y, x - L * .25, y + L), fill=(235, 240, 255, 210), width=3)
+    return Image.alpha_composite(img, Image.new("RGBA", (W, H), (15, 25, 45, 90)))
+
+
+def alev(img, x, y, t, sc=1.0):
+    """Kale üstünde titreyen alevler + duman."""
+    d = ImageDraw.Draw(img); rnd = random.Random(int(x))
+    for k in range(5):
+        ox = (k - 2) * 14 * sc; h = (40 + 25 * math.sin(t * 9 + k * 1.7)) * sc
+        d.polygon([(x + ox - 12 * sc, y), (x + ox, y - h), (x + ox + 12 * sc, y)], fill=(255, 120 + k * 15, 20, 230))
+        d.polygon([(x + ox - 6 * sc, y), (x + ox, y - h * .6), (x + ox + 6 * sc, y)], fill=(255, 230, 90, 240))
+    for k in range(4):
+        py = y - 60 * sc - ((t * 40 + k * 30) % 120) * sc; r = (14 + k * 6) * sc
+        d.ellipse((x - r + 10 * math.sin(t + k), py - r, x + r + 10 * math.sin(t + k), py + r), fill=(70, 65, 60, 110))
+
+
+def gunbatimi(img, k=1.0):
+    gr = Image.new("RGBA", (1, H)); gr.putdata([(255, int(120 + 60 * (yy / H)), int(60 + 80 * (yy / H)), int(70 * k)) for yy in range(H)])
+    return Image.alpha_composite(img, gr.resize((W, H)))
+
+
+def ortam_izi(araliklar, sure_, yol):
+    """Ortam sesleri: ruzgar, yagmur, nal, kalabalik, ates. araliklar=[(tip,bas,bit),...]"""
+    sr = 48000; n = int(sure_ * sr); out = np.zeros(n); rng = np.random.default_rng(5)
+    def lp(x, a):   # tek kutuplu alçak geçiren
+        y = np.zeros_like(x); acc = 0.0
+        for i in range(len(x)):
+            acc += a * (x[i] - acc); y[i] = acc
+        return y
+    for tip, a, b in araliklar:
+        ia, ib = int(a * sr), min(n, int(b * sr)); m = ib - ia
+        if m <= 0:
+            continue
+        tt = np.arange(m) / sr; z = np.minimum(1, tt / .6) * np.minimum(1, (tt[-1] - tt + 1e-9) / .6)
+        if tip == "ruzgar":
+            sig = lp(rng.standard_normal(m), .02) * (0.6 + 0.4 * np.sin(2 * np.pi * .23 * tt)) * 6
+        elif tip == "yagmur":
+            sig = (rng.standard_normal(m) - lp(rng.standard_normal(m), .3)) * .35
+        elif tip == "ates":
+            sig = lp(rng.standard_normal(m), .15) * 1.5 + (rng.random(m) > .9993) * rng.standard_normal(m) * 3
+        elif tip == "kalabalik":
+            sig = lp(rng.standard_normal(m), .08) * 3 * (0.7 + 0.3 * np.sin(2 * np.pi * 1.3 * tt) * np.sin(2 * np.pi * .4 * tt))
+        elif tip == "nal":
+            sig = np.zeros(m); per = int(.19 * sr)
+            for k in range(0, m, per):
+                ln = min(m - k, int(.05 * sr)); q = np.arange(ln) / sr
+                sig[k:k + ln] += np.sin(2 * np.pi * (300 + 200 * (k // per % 2)) * q) * np.exp(-q * 70)
+        else:
+            continue
+        out[ia:ib] += sig * z
+    out = out / (np.abs(out).max() + 1e-9) * .6
+    with wave.open(yol, "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((out * 32767).astype("<i2").tobytes())
+
+
+def imza_muzik(yol, sure_):
+    """Kanalın 2 sn'lik imza melodisi: derin vuruş + yükselen üç nota (zil/arp)."""
+    sr = 48000; n = int(sure_ * sr); out = np.zeros(n)
+    tt = np.arange(int(1.2 * sr)) / sr
+    out[:len(tt)] += np.sin(2 * np.pi * (40 + 60 * np.exp(-tt * 12)) * tt) * np.exp(-tt * 3) * .9
+    for k, f in enumerate((440.0, 554.37, 659.25)):
+        b = int((.15 + k * .22) * sr); q = np.arange(int(1.4 * sr)) / sr; e = min(n, b + len(q))
+        out[b:e] += (np.sin(2 * np.pi * f * q) + .3 * np.sin(2 * np.pi * 2.76 * f * q))[:e - b] * np.exp(-q * 3)[:e - b] * .35
+    out = out / (np.abs(out).max() + 1e-9) * .7
+    with wave.open(yol, "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((out * 32767).astype("<i2").tobytes())
+
+
 def thud_izi(anlar, sure_, yol):
     sr = 48000; n = int(sure_ * sr); out = np.zeros(n)
     for t0 in anlar:
@@ -403,6 +477,10 @@ def main(js, cikti):
             img = big.crop((xo, (big.height - H) // 2, xo + W, (big.height - H) // 2 + H)).convert("RGBA")
             gr = Image.new("L", (1, H)); gr.putdata([int(max(0, (yy - H * .55) / (H * .45)) * 200) for yy in range(H)])
             img = Image.composite(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, gr.resize((W, H)))
+            if s.get("sepya"):
+                g_ = ImageOps.grayscale(img.convert("RGB")); img = Image.blend(img, ImageOps.colorize(g_, (40, 25, 10), (240, 220, 180)).convert("RGBA"), .35)
+            if s.get("gunbatimi"):
+                img = gunbatimi(img, .7)
             if yerel < .6:
                 img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, yerel / .6)
             d = ImageDraw.Draw(img); pop = ease(yerel / .3)
@@ -414,6 +492,33 @@ def main(js, cikti):
                 d.text((40, H - 150), s["kredi"], font=motor.font(24), fill=(230, 230, 230))
             if t < zam[-1][1]:
                 evrim2.altyazi(d, s["soz"], yerel, sn)
+        elif zemin == "mektup":
+            img = kagit().copy().convert("RGBA")
+            img = Image.blend(img, Image.new("RGBA", (W, H), (255, 240, 210, 255)), .25)
+            d = ImageDraw.Draw(img)
+            for yy in range(590, H - 240, 118):   # sayfa çizgileri
+                d.line((110, yy, W - 110, yy), fill=(150, 125, 95, 110), width=2)
+            fh = ImageFont_truetype(os.path.join(KOK, "motor", "font", "caveat.ttf"), 100)
+            if s.get("baslik_m"):
+                d.text((120, 400), s["baslik_m"], font=ImageFont_truetype(os.path.join(KOK, "motor", "font", "caveat.ttf"), 76), fill=(90, 50, 30))
+            metin = s["mektup"]; kac = int(len(metin) * min(1.0, yerel / max(s["_konus"], .1)))
+            satirlar = []; cur = ""
+            for kel in metin.split():
+                if d.textlength((cur + " " + kel).strip(), font=fh) > W - 230:
+                    satirlar.append(cur); cur = kel
+                else:
+                    cur = (cur + " " + kel).strip()
+            satirlar.append(cur)
+            kalan = kac; yy = 510; son_xy = (120, 510)
+            for line in satirlar:
+                if kalan <= 0:
+                    break
+                parca = line[:kalan]; kalan -= len(line) + 1
+                d.text((125, yy), parca, font=fh, fill=(35, 20, 12), stroke_width=1, stroke_fill=(35, 20, 12)); son_xy = (125 + d.textlength(parca, font=fh), yy + 55); yy += 118
+            if kac < len(metin):   # kalem ucu
+                x, y = son_xy; d.line((x + 8, y, x + 70, y - 90), fill=(60, 40, 25), width=8); d.ellipse((x + 2, y - 4, x + 12, y + 6), fill=(20, 10, 5))
+            mum = .5 + .5 * math.sin(t * 11) * math.sin(t * 7.3)
+            img = Image.alpha_composite(img, Image.new("RGBA", (W, H), (255, 170, 60, int(18 + 14 * mum))))
         elif zemin == "siyah":
             img = Image.new("RGBA", (W, H), (0, 0, 0, 255)); d = ImageDraw.Draw(img); a = min(1.0, yerel / .6)
             f2, sat = motor.sigan_satirlar(evrim2.BUYUK(s["alinti"]), d, W - 160, 700, 96, 54)
@@ -460,6 +565,8 @@ def main(js, cikti):
                         bf = bb
                 kx, ky = P(kl["lon"], kl["lat"])
                 kale_ciz(img, kx, ky, bayr(bf), kl.get("olcek", 1.3), kl.get("yanik_u", 9) <= u)
+                if kl.get("yanik_u", 9) <= u:
+                    alev(img, kx, ky - 50 * kl.get("olcek", 1.3), t, kl.get("olcek", 1.3))
                 if kl.get("ad"):
                     dd = ImageDraw.Draw(img); f = motor.font(34); w = dd.textlength(kl["ad"], font=f)
                     dd.text((kx - w / 2, ky + 4), kl["ad"], font=f, fill=(255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0))
@@ -543,6 +650,10 @@ def main(js, cikti):
                     anahtar(ImageDraw.Draw(img), x, y, 60, k * 6.28)
             if s.get("kul"):
                 drama2.kul(img, t, s["kul"])
+            if s.get("yagmur"):
+                img = yagmur(img, t)
+            if s.get("gunbatimi"):
+                img = gunbatimi(img)
             d = ImageDraw.Draw(img)
             pop = ease(yerel / .2)
             if s.get("yil"):
@@ -560,6 +671,11 @@ def main(js, cikti):
             if t < zam[-1][1]:
                 evrim2.altyazi(d, s["soz"], yerel, sn)
         drama2.bant(img); d = ImageDraw.Draw(img)
+        if b.get("logo"):
+            f = motor.font(40); d.text((40, 34), b["logo"], font=f, fill=(255, 214, 0))
+        if b.get("bolum"):
+            f = motor.font(40); w = d.textlength(b["bolum"], font=f)
+            d.rounded_rectangle((W - w - 70, 26, W - 30, 86), 12, fill=(200, 30, 40)); d.text((W - w - 50, 30), b["bolum"], font=f, fill=(255, 255, 255))
         sonb = zam[-1][1]
         if t > sonb - .1:
             aa = min(1.0, (t - sonb + .1) / .3)
@@ -570,6 +686,9 @@ def main(js, cikti):
             for line in sat:
                 w = d.textlength(line, font=f2); d.text(((W - w) / 2, yy), line, font=f2, fill=(255, 255, 255)); yy += f2.size * 1.18
             f3 = motor.font(50); m = b.get("yorum_cagri", "YORUMLARA YAZ"); w = d.textlength(m, font=f3); d.text(((W - w) / 2, yy + 22), m, font=f3, fill=SARI)
+            if b.get("devam"):
+                f4 = motor.font(50); m = evrim2.BUYUK(b["devam"]); w = d.textlength(m, font=f4)
+                d.rounded_rectangle(((W - w) / 2 - 26, 1250, (W + w) / 2 + 26, 1330), 16, fill=(200, 30, 40, int(240 * aa))); d.text(((W - w) / 2, 1256), m, font=f4, fill=(255, 255, 255))
         d.text((28, H - 100), b.get("kaynak_yazi", "Sınırlar yaklaşık: historical-basemaps (GPL-3.0) · Uydu: Sentinel-2 cloudless, EOX (CC BY 4.0)"), font=motor.font(20), fill=(200, 200, 200, 160))
         img.convert("RGB").save(os.path.join(tmp, "k", f"{fi:05d}.jpg"), quality=90)
         return fi
@@ -589,10 +708,14 @@ def main(js, cikti):
     m = os.path.join(tmp, "m.wav"); duygusal_muzik(toplam, m, sessiz)
     efekt = os.path.join(tmp, "wh.wav"); motor.whoosh_izi([zam[j][0] for j, s in enumerate(S) if s.get("vurus")], toplam, efekt)
     thud = os.path.join(tmp, "th.wav"); clang_izi(carpmalar, toplam, thud)
+    ort = os.path.join(tmp, "ort.wav")
+    ortam_izi([(o, zam[j][0], zam[j][1]) for j, s in enumerate(S) for o in s.get("ortam", [])], toplam, ort)
+    imz = os.path.join(tmp, "imz.wav"); imza_muzik(imz, toplam)
+    kapi = os.path.join(tmp, "kapi.wav"); thud_izi([zam[j][0] + s["kapi"] * (zam[j][1] - zam[j][0]) for j, s in enumerate(S) if "kapi" in s], toplam, kapi)
     ses = os.path.join(tmp, "ses.wav")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", anlatim, "-i", m, "-i", efekt, "-i", thud, "-filter_complex",
-                    f"[0:a]apad,atrim=0:{toplam:.2f}[v];[1:a]volume=0.34[m];[2:a]volume=0.35[e];[3:a]volume=0.55[t];"
-                    f"[v][m][e][t]amix=inputs=4:duration=first:normalize=0,afade=t=out:st={toplam - 1.2:.2f}:d=1.2,loudnorm=I=-14:TP=-1.5[o]",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", anlatim, "-i", m, "-i", efekt, "-i", thud, "-i", ort, "-i", imz, "-i", kapi, "-filter_complex",
+                    f"[0:a]apad,atrim=0:{toplam:.2f}[v];[1:a]volume=0.34[m];[2:a]volume=0.35[e];[3:a]volume=0.55[t];[4:a]volume=0.35[o2];[5:a]volume=0.5[i];[6:a]volume=0.6[k];"
+                    f"[v][m][e][t][o2][i][k]amix=inputs=7:duration=first:normalize=0,afade=t=out:st={toplam - 1.2:.2f}:d=1.2,loudnorm=I=-14:TP=-1.5[o]",
                     "-map", "[o]", "-ar", "48000", ses], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "k", "%05d.jpg"), "-i", ses,
                     "-c:v", "libx264", "-crf", "22", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", cikti], check=True)
