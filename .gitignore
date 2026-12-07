@@ -21,3 +21,10 @@ evrim/teslim/
 evrim/*.mp4
 evrim/teslim3/*.mp4
 drama/*.mp4
+countryballs_kit/models/
+countryballs_kit/geo/
+countryballs_kit/*/frames/
+countryballs_kit/*/*.wav
+countryballs_kit/*.mp4
+countryballs_kit/*/timeline.json
+countryballs_kit/*/meta.json
