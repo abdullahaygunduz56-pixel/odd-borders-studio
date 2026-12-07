@@ -169,6 +169,87 @@ def anahtar(d, x, y, r, ang):
         d.line([R(px, 0), R(px, r * .35)], fill=SARI + (255,), width=int(r * .2))
 
 
+def kilic_ciz(img, x, y, cap, aci):
+    """Topun yanında tutulan kılıç; aci: derece (0 = sağa yatay)."""
+    d = ImageDraw.Draw(img); L = cap * .75; a = math.radians(aci)
+    hx, hy = x + math.cos(a) * cap * .42, y + math.sin(a) * cap * .42          # kabza topun kenarında
+    tx, ty = hx + math.cos(a) * L, hy + math.sin(a) * L                          # uç
+    nx, ny = -math.sin(a), math.cos(a); w = cap * .045
+    d.polygon([(hx + nx * w, hy + ny * w), (tx, ty), (hx - nx * w, hy - ny * w)], fill=(225, 230, 240, 255), outline=(40, 40, 50, 255))
+    d.line((hx, hy, tx, ty), fill=(255, 255, 255, 200), width=2)
+    gw = cap * .14
+    d.line((hx + nx * gw, hy + ny * gw, hx - nx * gw, hy - ny * gw), fill=(200, 160, 40, 255), width=int(cap * .045))   # siper
+    d.line((hx, hy, hx - math.cos(a) * cap * .14, hy - math.sin(a) * cap * .14), fill=(90, 50, 25, 255), width=int(cap * .06))  # kabza
+    return tx, ty
+
+
+def kivilcim(img, x, y, k):
+    d = ImageDraw.Draw(img); rnd = random.Random(int(x + y))
+    for i in range(14):
+        a = rnd.uniform(0, 6.28); r0 = 10 + 90 * k * rnd.uniform(.5, 1); r1 = r0 + 30
+        d.line((x + math.cos(a) * r0, y + math.sin(a) * r0, x + math.cos(a) * r1, y + math.sin(a) * r1), fill=(255, 230, 120, int(255 * (1 - k))), width=5)
+    rr = 40 * (1 - k) + 10
+    d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=(255, 255, 220, int(220 * (1 - k))))
+
+
+def clang_izi(anlar, sure_, yol):
+    """Kılıç çarpışma (metal) sesi: uyumsuz kısmi tonlar, hızlı sönüm."""
+    sr = 48000; n = int(sure_ * sr); out = np.zeros(n)
+    for t0 in anlar:
+        b = int(t0 * sr); m = min(n - b, int(1.2 * sr))
+        if m <= 0:
+            continue
+        tt = np.arange(m) / sr; sig = np.zeros(m)
+        for f, a, dk in ((1180, 1, 6), (1730, .7, 8), (2650, .5, 10), (3920, .35, 14), (5100, .2, 18)):
+            sig += a * np.sin(2 * np.pi * f * tt) * np.exp(-tt * dk)
+        sig += np.random.default_rng(int(t0 * 100)).standard_normal(m) * np.exp(-tt * 60) * .5
+        out[b:b + m] += sig
+    out = out / (np.abs(out).max() + 1e-9) * .7
+    with wave.open(yol, "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((out * 32767).astype("<i2").tobytes())
+
+
+def duygusal_muzik(sure_, yol, sessiz):
+    """Sakin, duygusal yaylı altyapı (Am–F–C–G) + yumuşak melodi + yankı. Davul yok."""
+    sr = 48000; n = int(sure_ * sr); t = np.arange(n) / sr; out = np.zeros(n)
+    A = 110.0
+    ak = [(0, 3, 7), (-4, 0, 3), (3, 7, 10), (-2, 2, 5)]          # Am F C G (A'ya göre yarım ton)
+    blok = 4.0
+    for i in range(int(sure_ / blok) + 2):
+        b0 = int(i * blok * sr); b1 = min(n, int((i + 1) * blok * sr + sr * 1.5))
+        if b0 >= n:
+            break
+        tt = t[b0:b1] - t[b0]; z = np.minimum(1, tt / 1.6) * np.minimum(1, np.maximum(0, (blok + 1.5 - tt) / 1.5))
+        for st in ak[i % 4]:
+            f = A * 2 ** (st / 12) * 2
+            for det in (-.4, 0, .4):   # hafif akortsuz üç ses = yaylı korosu
+                ff = f + det
+                out[b0:b1] += z * (np.sin(2 * np.pi * ff * tt) + .35 * np.sin(2 * np.pi * 2 * ff * tt) + .15 * np.sin(2 * np.pi * 3 * ff * tt)) * .09
+        bas = A * 2 ** (ak[i % 4][0] / 12)
+        out[b0:b1] += z * np.sin(2 * np.pi * bas * tt) * .25
+    mel = [12, 10, 7, 8, 7, 5, 3, 5, 7, 3, 2, 0]
+    nt = 2.0
+    for k in range(int(sure_ / nt)):
+        b0 = int(k * nt * sr); m = min(n - b0, int(nt * 1.6 * sr))
+        if m <= 0:
+            break
+        tt = np.arange(m) / sr; f = A * 4 * 2 ** (mel[k % len(mel)] / 12)
+        vib = 1 + .004 * np.sin(2 * np.pi * 5 * tt)
+        out[b0:b0 + m] += np.sin(2 * np.pi * f * vib * tt) * np.minimum(1, tt / .4) * np.exp(-tt * .9) * .22
+    ek = np.zeros_like(out)   # basit yankı
+    for gec, g in ((.11, .35), (.23, .25), (.37, .18), (.53, .12)):
+        k = int(gec * sr); ek[k:] += out[:-k] * g
+    out = out + ek
+    kaz = np.ones(n)
+    for a, b in sessiz:
+        ia, ib = int(a * sr), int(b * sr)
+        seg = kaz[max(0, ia - sr // 2):ia]; kaz[max(0, ia - sr // 2):ia] = np.linspace(1, .04, len(seg))
+        kaz[ia:ib] = .04; seg = kaz[ib:ib + sr]; kaz[ib:ib + sr] = np.linspace(.04, 1, len(seg))
+    out = out * kaz; out = out / (np.abs(out).max() + 1e-9) * .8
+    with wave.open(yol, "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((out * 32767).astype("<i2").tobytes())
+
+
 def thud_izi(anlar, sure_, yol):
     sr = 48000; n = int(sure_ * sr); out = np.zeros(n)
     for t0 in anlar:
@@ -233,7 +314,7 @@ def main(js, cikti):
         for c in s.get("carp", []):
             dt = (u - c[0]) * sn
             if 0 <= dt < 0.45:
-                sars = max(sars, 1 - dt / 0.45); flas = max(flas, 1 - dt / 0.18)
+                sars = max(sars, (1 - dt / 0.45) * .35); flas = max(flas, (1 - dt / 0.18) * .3)
             if 0 <= dt < 1.4 and len(c) > 3:
                 cyazi = (c[3], dt)
         zemin = s.get("zemin", "harita")
@@ -332,7 +413,28 @@ def main(js, cikti):
                 tb = tb.resize((int(tb.width * (1 + sq)), int(tb.height * (1 - sq))), Image.LANCZOS)
                 if abs(hiz) > 1.5:
                     tb = tb.rotate(-max(-12, min(12, hiz * .6)), expand=True, resample=Image.BICUBIC)
-                img.alpha_composite(tb, (int(x - tb.width / 2 + titre), int(y - tb.height / 2 - hop - konus_hop + bob - (1 - giris) * 120)))
+                cy_ = y - hop - konus_hop + bob - (1 - giris) * 120
+                img.alpha_composite(tb, (int(x - tb.width / 2 + titre), int(cy_ - tb.height / 2)))
+                if o.get("kilic"):
+                    hedef = diger[0] if diger else (x + 1, y)
+                    yonaci = math.degrees(math.atan2(hedef[1] - cy_, hedef[0] - x))
+                    aci = yonaci - 70   # bekleme: kılıç havada
+                    for c in s.get("carp", []):
+                        if oid in c[1:3]:
+                            dt = (u - c[0]) * sn
+                            if -0.35 <= dt < 0:
+                                aci = yonaci - 70 - 40 * ease((dt + .35) / .35)       # kaldır
+                            elif 0 <= dt < 0.12:
+                                aci = yonaci - 110 + 110 * ease(dt / .12)              # indir (vuruş)
+                            elif 0.12 <= dt < 0.6:
+                                aci = yonaci - 70 * ease((dt - .12) / .48)             # geri çek
+                    uc = kilic_ciz(img, x + titre, cy_, cap * (0.5 + 0.5 * giris), aci)
+                    o["_uc"] = uc
+            for c in s.get("carp", []):   # kılıçlar çarpışınca kıvılcım
+                dt = (u - c[0]) * sn
+                if 0 <= dt < .35 and c[1] in konum and c[2] in konum:
+                    (ax, ay), (bx_, by_) = konum[c[1]], konum[c[2]]
+                    kivilcim(img, (ax + bx_) / 2, (ay + by_) / 2 - 40, dt / .35)
             # anahtar uçuşu
             if s.get("anahtar"):
                 a0, a1, src, dst = s["anahtar"]
@@ -385,12 +487,12 @@ def main(js, cikti):
             if k % 300 == 0:
                 print("kare", k, "/", n, flush=True)
     sessiz = [zam[j] for j, s in enumerate(S) if s.get("sessiz")]
-    m = os.path.join(tmp, "m.wav"); drama2.ud_muzik(toplam, m, sessiz)
+    m = os.path.join(tmp, "m.wav"); duygusal_muzik(toplam, m, sessiz)
     efekt = os.path.join(tmp, "wh.wav"); motor.whoosh_izi([zam[j][0] for j, s in enumerate(S) if s.get("vurus")], toplam, efekt)
-    thud = os.path.join(tmp, "th.wav"); thud_izi(carpmalar, toplam, thud)
+    thud = os.path.join(tmp, "th.wav"); clang_izi(carpmalar, toplam, thud)
     ses = os.path.join(tmp, "ses.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", anlatim, "-i", m, "-i", efekt, "-i", thud, "-filter_complex",
-                    f"[0:a]apad,atrim=0:{toplam:.2f}[v];[1:a]volume=0.28[m];[2:a]volume=0.45[e];[3:a]volume=0.8[t];"
+                    f"[0:a]apad,atrim=0:{toplam:.2f}[v];[1:a]volume=0.34[m];[2:a]volume=0.35[e];[3:a]volume=0.55[t];"
                     f"[v][m][e][t]amix=inputs=4:duration=first:normalize=0,afade=t=out:st={toplam - 1.2:.2f}:d=1.2,loudnorm=I=-14:TP=-1.5[o]",
                     "-map", "[o]", "-ar", "48000", ses], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "k", "%05d.jpg"), "-i", ses,
