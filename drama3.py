@@ -99,6 +99,65 @@ def top3(fl, cap, mod, t, tac, agiz, bak, kirp):
     return out.resize((cap, cap), Image.LANCZOS)
 
 
+_KAGIT = {}
+
+
+def kagit():
+    """Eski parşömen dokusu (bir kez üretilir): sıcak kâğıt rengi + lekeler + yanık kenar."""
+    if "k" in _KAGIT:
+        return _KAGIT["k"]
+    rng = np.random.default_rng(11)
+    kaba = Image.fromarray((rng.random((H // 16, W // 16)) * 255).astype("uint8")).resize((W, H), Image.BICUBIC).filter(ImageFilter.GaussianBlur(30))
+    ince = Image.fromarray((rng.random((H, W)) * 255).astype("uint8")).filter(ImageFilter.GaussianBlur(1.2))
+    k = np.asarray(kaba, dtype=np.float32) / 255; i = np.asarray(ince, dtype=np.float32) / 255
+    yy, xx = np.mgrid[0:H, 0:W]; r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+    yanik = np.clip((r - .75) * 1.6, 0, 1)
+    ton = .9 + .12 * (k - .5) + .05 * (i - .5) - .45 * yanik
+    renk = np.stack([232 * ton, 212 * ton, 168 * ton], -1).clip(0, 255).astype("uint8")
+    _KAGIT["k"] = Image.fromarray(renk)
+    return _KAGIT["k"]
+
+
+def parsomen(kam, ulk):
+    """Uydu yerine eski harita: kâğıt + mürekkep kıyılar + soluk deniz taraması + sınırlar + pusula."""
+    img = kagit().copy(); P = motor.ekrana(kam); gor = motor.gorunen_alan(kam)
+    deniz = Image.new("L", (W, H), 255); dm = ImageDraw.Draw(deniz)
+    sade = ulk.sadelik(kam[2]); gb = gor.bounds; kara = []
+    for kod, g in sade.items():
+        bx = ulk.kutu[kod]
+        if bx[2] < gb[0] or bx[0] > gb[2] or bx[3] < gb[1] or bx[1] > gb[3]:
+            continue
+        gg = g.intersection(gor)
+        for pp in getattr(gg, "geoms", [gg]):
+            if pp.geom_type == "Polygon" and not pp.is_empty:
+                pts = [P(*c) for c in pp.exterior.coords]; dm.polygon(pts, fill=0); kara.append(pts)
+    # deniz: hafif mavi-gri yıkama + dalga çizgileri
+    mavi = Image.blend(img, Image.new("RGB", (W, H), (150, 170, 175)), .32)
+    dd = ImageDraw.Draw(mavi)
+    for y in range(0, H, 26):
+        for x in range(0, W, 90):
+            dd.arc((x + (y // 26 % 2) * 45, y, x + 40 + (y // 26 % 2) * 45, y + 14), 200, 340, fill=(110, 125, 130), width=2)
+    img = Image.composite(mavi, img, deniz)
+    # kara gölgesi (kıyıdan içe koyulaşan)
+    ic = deniz.point(lambda v: 255 - v).filter(ImageFilter.GaussianBlur(18))
+    koyu = Image.blend(img, Image.new("RGB", (W, H), (150, 120, 80)), .18)
+    img = Image.composite(img, koyu, ic)
+    d = ImageDraw.Draw(img)
+    kenar = deniz.filter(ImageFilter.FIND_EDGES).filter(ImageFilter.MaxFilter(3))
+    img.paste((80, 55, 35), mask=kenar)                                  # kıyı çizgisi (koyu mürekkep)
+    # pusula
+    cx, cy, r = W - 150, 420, 70
+    for k_ in range(8):
+        a = k_ * math.pi / 4; L = r if k_ % 2 == 0 else r * .55
+        d.polygon([(cx, cy), (cx + math.cos(a + .18) * L * .3, cy + math.sin(a + .18) * L * .3), (cx + math.cos(a) * L, cy + math.sin(a) * L)], fill=(90, 60, 35) if k_ % 2 == 0 else (190, 150, 90), outline=(70, 45, 25))
+    d.ellipse((cx - r * .2, cy - r * .2, cx + r * .2, cy + r * .2), outline=(70, 45, 25), width=3)
+    d.text((cx - 10, cy - r - 40), "N", font=motor.font(36), fill=(70, 45, 25))
+    # altın çerçeve
+    for k_, (pad, w_) in enumerate(((22, 6), (36, 2))):
+        d.rectangle((pad, 112 + pad, W - pad, H - 112 - pad), outline=(185, 145, 60), width=w_)
+    return img
+
+
 def asker(d, x, y, sc, tip, kalkan, adim, ol=0.0, yon=1):
     """Minyatür asker: dönemin kıyafeti (sarik: Endülüs/Mağribi, sovalye: Kastilya, yeniceri, roma)."""
     if ol > 0:   # düşen asker: yana yatar
@@ -263,6 +322,24 @@ def thud_izi(anlar, sure_, yol):
         f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr); f.writeframes((out * 32767).astype("<i2").tobytes())
 
 
+_FOTO = {}
+
+
+def _foto_yukle(yol):
+    if yol not in _FOTO:
+        _FOTO[yol] = ImageOps.exif_transpose(Image.open(yol)).convert("RGB")
+    return _FOTO[yol]
+
+
+_ULK = {}
+
+
+def drama2_ulk():
+    if "u" not in _ULK:
+        _ULK["u"] = motor.Ulkeler()
+    return _ULK["u"]
+
+
 def main(js, cikti):
     b = json.load(open(js, encoding="utf-8")); taban = os.path.dirname(os.path.abspath(js))
     evrim2.TR = True
@@ -318,7 +395,26 @@ def main(js, cikti):
             if 0 <= dt < 1.4 and len(c) > 3:
                 cyazi = (c[3], dt)
         zemin = s.get("zemin", "harita")
-        if zemin == "siyah":
+        if zemin == "foto":
+            fo = _foto_yukle(os.path.join(taban, s["dosya"]))
+            sc_ = H / fo.height * 1.05; fw = int(fo.width * sc_)
+            big = fo.resize((fw, int(fo.height * sc_)), Image.LANCZOS)
+            px0 = s.get("pan", [0.15, 0.55]); xo = int((fw - W) * (px0[0] + (px0[1] - px0[0]) * ease(u)))
+            img = big.crop((xo, (big.height - H) // 2, xo + W, (big.height - H) // 2 + H)).convert("RGBA")
+            gr = Image.new("L", (1, H)); gr.putdata([int(max(0, (yy - H * .55) / (H * .45)) * 200) for yy in range(H)])
+            img = Image.composite(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, gr.resize((W, H)))
+            if yerel < .6:
+                img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, yerel / .6)
+            d = ImageDraw.Draw(img); pop = ease(yerel / .3)
+            if s.get("yil"):
+                evrim.yazi_ortala(d, s["yil"], 160, int(150 * (.75 + .25 * pop)), SARI)
+            if s.get("yazi"):
+                evrim.yazi_ortala(d, evrim2.BUYUK(s["yazi"]), 340, int(96 * (.8 + .2 * pop)), (255, 255, 255))
+            if s.get("kredi"):
+                d.text((40, H - 150), s["kredi"], font=motor.font(24), fill=(230, 230, 230))
+            if t < zam[-1][1]:
+                evrim2.altyazi(d, s["soz"], yerel, sn)
+        elif zemin == "siyah":
             img = Image.new("RGBA", (W, H), (0, 0, 0, 255)); d = ImageDraw.Draw(img); a = min(1.0, yerel / .6)
             f2, sat = motor.sigan_satirlar(evrim2.BUYUK(s["alinti"]), d, W - 160, 700, 96, 54)
             hh = len(sat) * f2.size * 1.22; yy = H / 2 - hh / 2 - 60
@@ -331,13 +427,16 @@ def main(js, cikti):
             mer = s.get("merkez")
             kam = motor.sinirla(((mer[0] if mer else KAM[0]), (mer[1] if mer else KAM[1]), zoom))
             kam = (kam[0] + math.sin(t * 80) * 0.12 * sars, kam[1] + math.cos(t * 70) * 0.08 * sars, kam[2])
-            img = motor.arka_plan(kam); img = Image.blend(img, Image.new("RGB", img.size, (0, 0, 0)), 0.3)
+            if b.get("stil") == "parsomen":
+                img = parsomen(kam, drama2_ulk())
+            else:
+                img = motor.arka_plan(kam); img = Image.blend(img, Image.new("RGB", img.size, (0, 0, 0)), 0.3)
             if s.get("griton"):
                 img = Image.blend(img, ImageOps.grayscale(img).convert("RGB"), min(.85, .3 + u))
             img = img.convert("RGBA"); P = motor.ekrana(kam)
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
             for rg in s["_rak"]:
-                evrim.poly_ciz(d, rg, P, (120, 120, 120, 90), (220, 220, 220, 170), 3)
+                evrim.poly_ciz(d, rg, P, (120, 120, 120, 90) if b.get("stil") != "parsomen" else (110, 90, 70, 70), (220, 220, 220, 170) if b.get("stil") != "parsomen" else (90, 65, 40, 200), 3)
             if s["_sek"]:
                 ak = [x for x in s["_sek"] if x[0] <= u][-1] if any(x[0] <= u for x in s["_sek"]) else s["_sek"][0]
                 ki = s["_sek"].index(ak)
@@ -349,7 +448,7 @@ def main(js, cikti):
                 glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dg = ImageDraw.Draw(glow)
                 evrim.poly_ciz(dg, ak[1], P, (0, 0, 0, 0), ak[2] + (230,), 24)
                 ov = Image.alpha_composite(ov, glow.filter(ImageFilter.GaussianBlur(12))); d = ImageDraw.Draw(ov)
-                evrim.poly_ciz(d, ak[1], P, ak[2] + (150,), (255, 255, 255, 250), 5)
+                evrim.poly_ciz(d, ak[1], P, ak[2] + (150 if b.get("stil") != "parsomen" else 120,), (255, 255, 255, 250) if b.get("stil") != "parsomen" else (70, 40, 20, 255), 5)
             img = Image.alpha_composite(img, ov)
             if zemin == "yakin":
                 img = img.filter(ImageFilter.GaussianBlur(14)); img = Image.blend(img, Image.new("RGBA", (W, H), (0, 0, 0, 255)), .35)
@@ -471,7 +570,7 @@ def main(js, cikti):
             for line in sat:
                 w = d.textlength(line, font=f2); d.text(((W - w) / 2, yy), line, font=f2, fill=(255, 255, 255)); yy += f2.size * 1.18
             f3 = motor.font(50); m = b.get("yorum_cagri", "YORUMLARA YAZ"); w = d.textlength(m, font=f3); d.text(((W - w) / 2, yy + 22), m, font=f3, fill=SARI)
-        d.text((28, H - 100), "Sınırlar yaklaşık: historical-basemaps (GPL-3.0) · Uydu: Sentinel-2 cloudless, EOX (CC BY 4.0)", font=motor.font(20), fill=(200, 200, 200, 160))
+        d.text((28, H - 100), b.get("kaynak_yazi", "Sınırlar yaklaşık: historical-basemaps (GPL-3.0) · Uydu: Sentinel-2 cloudless, EOX (CC BY 4.0)"), font=motor.font(20), fill=(200, 200, 200, 160))
         img.convert("RGB").save(os.path.join(tmp, "k", f"{fi:05d}.jpg"), quality=90)
         return fi
 
