@@ -1,0 +1,589 @@
+{
+ "dil": "en",
+ "stil": "parsomen",
+ "logo": "THE ODD BORDERS",
+ "kamera_kutu": [
+  11,
+  46,
+  36,
+  58
+ ],
+ "kirp": [
+  8,
+  42,
+  42,
+  62
+ ],
+ "soru": "Which country should we tell next?",
+ "yorum_cagri": "TELL US IN THE COMMENTS",
+ "kaynak_yazi": "Borders approximate: historical-basemaps (GPL-3.0) · Photo: Scotch Mist (CC BY-SA 4.0) · Dramatized narration",
+ "sesler": {
+  "N": {
+   "ses": "en-GB-MaisieNeural",
+   "hiz": "-8%"
+  },
+  "C": {
+   "ses": "en-GB-MaisieNeural",
+   "hiz": "-10%"
+  },
+  "RU": {
+   "ses": "en-US-GuyNeural",
+   "hiz": "-10%",
+   "perde": "-20Hz"
+  },
+  "PR": {
+   "ses": "en-GB-RyanNeural",
+   "hiz": "-6%",
+   "perde": "-8Hz"
+  },
+  "AU": {
+   "ses": "en-GB-ThomasNeural",
+   "hiz": "-8%",
+   "perde": "-6Hz"
+  },
+  "MARS": {
+   "ses": "en-GB-RyanNeural",
+   "hiz": "-18%",
+   "perde": "-6Hz"
+  }
+ },
+ "sahneler": [
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_1783",
+    [
+     "Poland"
+    ],
+    [
+     220,
+     30,
+     50
+    ]
+   ],
+   "kim": "C",
+   "kul": 50,
+   "yil": "1795",
+   "ortam": [
+    "ruzgar"
+   ],
+   "zoom": 0.6,
+   "soz": "In 1795, my country disappeared from every map in the world.",
+   "ek": 0.5,
+   "oyuncular": {
+    "PL": {
+     "bayrak": "polonya",
+     "boy": 640,
+     "mod": "uzgun",
+     "egil": true,
+     "px": [
+      [
+       0,
+       540,
+       980
+      ],
+      [
+       1,
+       540,
+       990
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_1650",
+    [
+     "Polish–Lithuanian Commonwealth"
+    ],
+    [
+     220,
+     30,
+     50
+    ]
+   ],
+   "kim": "C",
+   "yazi": "One of Europe's giants",
+   "yil": "1650",
+   "vurus": true,
+   "soz": "Once, it was one of the biggest countries in Europe.",
+   "kaleler": [
+    {
+     "lon": 21.01,
+     "lat": 52.23,
+     "ad": "Warsaw",
+     "bayrak": "polonya",
+     "olcek": 2.0
+    }
+   ],
+   "ordular": [
+    {
+     "tip": "sovalye",
+     "kalkan": [
+      220,
+      30,
+      50
+     ],
+     "sancak_bayrak": "polonya",
+     "sayi": 12,
+     "sutun": 4,
+     "olcek": 2.8,
+     "yol": [
+      [
+       0,
+       19.0,
+       55.2
+      ],
+      [
+       1,
+       26.0,
+       55.2
+      ]
+     ]
+    }
+   ],
+   "oyuncular": {
+    "PL": {
+     "bayrak": "polonya",
+     "boy": 300,
+     "mod": "gurur",
+     "tac": true,
+     "yol": [
+      [
+       0,
+       28.0,
+       50.6
+      ],
+      [
+       1,
+       28.3,
+       50.8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_1783",
+    [
+     "Poland"
+    ],
+    [
+     220,
+     30,
+     50
+    ]
+   ],
+   "rakip": [
+    [
+     "world_1783",
+     [
+      "Russian Empire",
+      "Prussia",
+      "Austrian Empire"
+     ]
+    ]
+   ],
+   "kim": "C",
+   "vurus": true,
+   "soz": "Then three empires came closer... and closer.",
+   "ek": 0.4,
+   "oyuncular": {
+    "PL": {
+     "bayrak": "polonya",
+     "boy": 230,
+     "mod": "sok",
+     "yol": [
+      [
+       0,
+       21.5,
+       52.4
+      ],
+      [
+       1,
+       21.5,
+       52.4
+      ]
+     ]
+    },
+    "RU": {
+     "bayrak": "rus_imp",
+     "boy": 260,
+     "mod": "sinsi",
+     "yol": [
+      [
+       0,
+       34.0,
+       55.0
+      ],
+      [
+       1,
+       28.5,
+       53.5
+      ]
+     ]
+    },
+    "PR": {
+     "bayrak": "prusya",
+     "boy": 230,
+     "mod": "sinsi",
+     "yol": [
+      [
+       0,
+       12.5,
+       54.5
+      ],
+      [
+       1,
+       16.5,
+       53.6
+      ]
+     ]
+    },
+    "AU": {
+     "bayrak": "habsburg",
+     "boy": 230,
+     "mod": "sinsi",
+     "yol": [
+      [
+       0,
+       16.0,
+       47.0
+      ],
+      [
+       1,
+       19.5,
+       49.4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_1783",
+    [
+     "Poland"
+    ],
+    [
+     220,
+     30,
+     50
+    ]
+   ],
+   "kim": "RU",
+   "soz": "This part is mine.",
+   "ek": 0.2,
+   "oyuncular": {
+    "RU": {
+     "bayrak": "rus_imp",
+     "boy": 480,
+     "mod": "sinsi",
+     "px": [
+      [
+       0,
+       700,
+       900
+      ],
+      [
+       1,
+       700,
+       900
+      ]
+     ]
+    },
+    "PL": {
+     "bayrak": "polonya",
+     "boy": 260,
+     "mod": "sok",
+     "px": [
+      [
+       0,
+       260,
+       1250
+      ],
+      [
+       1,
+       260,
+       1250
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_1783",
+    [
+     "Poland"
+    ],
+    [
+     220,
+     30,
+     50
+    ]
+   ],
+   "kim": "PR",
+   "soz": "And this one.",
+   "ek": 0.2,
+   "oyuncular": {
+    "PR": {
+     "bayrak": "prusya",
+     "boy": 480,
+     "mod": "sinsi",
+     "px": [
+      [
+       0,
+       380,
+       900
+      ],
+      [
+       1,
+       380,
+       900
+      ]
+     ]
+    },
+    "PL": {
+     "bayrak": "polonya",
+     "boy": 260,
+     "mod": "sok",
+     "px": [
+      [
+       0,
+       820,
+       1250
+      ],
+      [
+       1,
+       820,
+       1250
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_1783",
+    [
+     "Poland"
+    ],
+    [
+     220,
+     30,
+     50
+    ]
+   ],
+   "kim": "AU",
+   "soz": "I'll take the rest.",
+   "ek": 0.4,
+   "oyuncular": {
+    "AU": {
+     "bayrak": "habsburg",
+     "boy": 480,
+     "mod": "sinsi",
+     "px": [
+      [
+       0,
+       700,
+       900
+      ],
+      [
+       1,
+       700,
+       900
+      ]
+     ]
+    },
+    "PL": {
+     "bayrak": "polonya",
+     "boy": 260,
+     "mod": "uzgun",
+     "px": [
+      [
+       0,
+       260,
+       1250
+      ],
+      [
+       1,
+       260,
+       1250
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "rakip": [
+    [
+     "world_1800",
+     [
+      "Russian Empire",
+      "Prussia",
+      "Austrian Empire"
+     ]
+    ]
+   ],
+   "griton": true,
+   "kul": 70,
+   "yagmur": true,
+   "ortam": [
+    "ruzgar",
+    "yagmur"
+   ],
+   "kim": "C",
+   "yil": "123 YEARS",
+   "yazi": "Gone from the map",
+   "zoom": 0.3,
+   "soz": "Poland was gone. For one hundred and twenty three years.",
+   "ek": 0.5,
+   "oyuncular": {
+    "RU": {
+     "bayrak": "rus_imp",
+     "boy": 200,
+     "mod": "sinsi",
+     "yol": [
+      [
+       0,
+       27.5,
+       54.0
+      ],
+      [
+       1,
+       27.5,
+       54.0
+      ]
+     ]
+    },
+    "PR": {
+     "bayrak": "prusya",
+     "boy": 200,
+     "mod": "sinsi",
+     "yol": [
+      [
+       0,
+       16.0,
+       53.3
+      ],
+      [
+       1,
+       16.0,
+       53.3
+      ]
+     ]
+    },
+    "AU": {
+     "bayrak": "habsburg",
+     "boy": 200,
+     "mod": "sinsi",
+     "yol": [
+      [
+       0,
+       19.5,
+       48.6
+      ],
+      [
+       1,
+       19.5,
+       48.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "mektup",
+   "kim": "C",
+   "baslik_m": "Warsaw, 1885",
+   "ortam": [
+    "ruzgar"
+   ],
+   "ek": 0.8,
+   "mektup": "Dear Mama, at school they forbid us to speak Polish. So I whisper it to you, here, in my letters.",
+   "soz": "Dear Mama, at school they forbid us to speak Polish. So I whisper it to you, here, in my letters."
+  },
+  {
+   "zemin": "siyah",
+   "kim": "MARS",
+   "sessiz": true,
+   "alinti": "Poland is not yet lost, as long as we live.",
+   "kaynak": "— Polish national anthem, written in 1797",
+   "ek": 1.4,
+   "soz": "Poland is not yet lost... as long as we live."
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_1920",
+    [
+     "Poland"
+    ],
+    [
+     220,
+     30,
+     50
+    ]
+   ],
+   "kim": "C",
+   "yil": "1918",
+   "yazi": "Poland returns",
+   "gunbatimi": true,
+   "vurus": true,
+   "soz": "And in 1918... Poland came back.",
+   "ek": 0.5,
+   "kaleler": [
+    {
+     "lon": 21.01,
+     "lat": 52.23,
+     "ad": "Warsaw",
+     "bayrak": "polonya",
+     "olcek": 2.0
+    }
+   ],
+   "oyuncular": {
+    "PL": {
+     "bayrak": "polonya",
+     "boy": 320,
+     "mod": "gurur",
+     "yol": [
+      [
+       0,
+       22.0,
+       49.0
+      ],
+      [
+       1,
+       22.5,
+       50.5
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "foto",
+   "dosya": "foto/varsova.jpg",
+   "yil": "TODAY",
+   "yazi": "Warsaw",
+   "pan": [
+    0.5,
+    0.5
+   ],
+   "gunbatimi": true,
+   "kredi": "Warsaw Mermaid — Photo: Scotch Mist (CC BY-SA 4.0)",
+   "kim": "C",
+   "soz": "They erased us from the map. They never erased us from ourselves.",
+   "ek": 1.0
+  }
+ ]
+}

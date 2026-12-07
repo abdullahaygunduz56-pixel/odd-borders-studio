@@ -18,7 +18,19 @@ UCRENK = {"fransa": [(0, 85, 164), (255, 255, 255), (239, 65, 53), "dikey"], "it
           "yunanistan": None}
 
 
+IKIRENK = {"polonya": [(255, 255, 255), (220, 20, 60)], "prusya": [(20, 20, 20), (255, 255, 255)], "habsburg": [(20, 20, 20), (255, 205, 0)]}
+UCYATAY = {"rus_imp": [(20, 20, 20), (255, 200, 0), (255, 255, 255)]}
+
+
 def bayrak(ad, taban):
+    if ad in IKIRENK:
+        im = Image.new("RGB", (300, 200)); d = ImageDraw.Draw(im); a_, b_ = IKIRENK[ad]
+        d.rectangle((0, 0, 300, 100), fill=a_); d.rectangle((0, 100, 300, 200), fill=b_); return im
+    if ad in UCYATAY:
+        im = Image.new("RGB", (300, 201)); d = ImageDraw.Draw(im)
+        for k, r in enumerate(UCYATAY[ad]):
+            d.rectangle((0, k * 67, 300, k * 67 + 67), fill=r)
+        return im
     if ad in UCRENK and UCRENK[ad]:
         a, b, c, yon = UCRENK[ad]; im = Image.new("RGB", (300, 200)); d = ImageDraw.Draw(im)
         for k, r in enumerate((a, b, c)):

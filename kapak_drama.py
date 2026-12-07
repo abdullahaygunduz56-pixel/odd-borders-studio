@@ -6,13 +6,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(
 import motor, drama, drama3, evrim
 W, H = motor.W, motor.H
 ana, rakip, ust, alt, cd, cy = sys.argv[1:7]
+sapka_ana = sys.argv[7] if len(sys.argv) > 7 else "sarik"; sapka_rak = sys.argv[8] if len(sys.argv) > 8 else "migfer"
+sapka_ana = False if sapka_ana == "yok" else sapka_ana; sapka_rak = False if sapka_rak == "yok" else sapka_rak
 taban = os.getcwd()
 img = drama3.kagit().copy().convert("RGBA")
 img = Image.alpha_composite(img, Image.new("RGBA", (W, H), (30, 20, 10, 70)))
 drama3.kale_ciz(img, 300, 1150, drama.bayrak(rakip, taban), 3.2, True); drama3.alev(img, 300, 990, 0.7, 3.0)
-tb = drama3.top3(drama.bayrak(ana, taban), 760, "uzgun", 0.55, "sarik", 0, (-0.6, -0.2), False)
+tb = drama3.top3(drama.bayrak(ana, taban), 760, "uzgun", 0.55, sapka_ana, 0, (-0.6, -0.2), False)
 img.alpha_composite(tb, (W - 760 + 60, 820))
-rk = drama3.top3(drama.bayrak(rakip, taban), 300, "sinsi", 0, "migfer", 0, (1, 0.3), False)
+rk = drama3.top3(drama.bayrak(rakip, taban), 300, "sinsi", 0, sapka_rak, 0, (1, 0.3), False)
 img.alpha_composite(rk, (40, 560))
 drama2 = __import__("drama2"); drama2.kul(img, 3.0, 80)
 d = ImageDraw.Draw(img)

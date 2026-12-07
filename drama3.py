@@ -42,7 +42,8 @@ def top3(fl, cap, mod, t, tac, agiz, bak, kirp):
     m = Image.new("L", (s, s), 0); ImageDraw.Draw(m).ellipse((6, 6, s - 6, s - 6), fill=255)
     out = Image.new("RGBA", (s, s), (0, 0, 0, 0)); out.paste(im, (0, 0), m)
     d = ImageDraw.Draw(out); d.ellipse((6, 6, s - 6, s - 6), outline=(0, 0, 0, 255), width=int(s * .03))
-    d.ellipse((s * .22, s * .14, s * .42, s * .26), fill=(255, 255, 255, 70))   # parlama
+    par = Image.new("RGBA", (s, s), (0, 0, 0, 0)); ImageDraw.Draw(par).ellipse((s * .22, s * .14, s * .42, s * .26), fill=(255, 255, 255, 70))
+    out = Image.alpha_composite(out, par); d = ImageDraw.Draw(out)   # parlama (üstüne karıştır, delik açma)
     bx, by = bak; ey = s * .42; er = s * .105
     for i, x in enumerate((s * .36, s * .64)):
         if kirp:
@@ -416,7 +417,7 @@ def drama2_ulk():
 
 def main(js, cikti):
     b = json.load(open(js, encoding="utf-8")); taban = os.path.dirname(os.path.abspath(js))
-    evrim2.TR = True
+    evrim2.TR = b.get("dil", "tr") == "tr"
     S = b["sahneler"]; sesler = b["sesler"]; fl = {}
     KIRP = b.get("kirp")
 
@@ -619,6 +620,9 @@ def main(js, cikti):
                 tb = tb.resize((int(tb.width * (1 + sq)), int(tb.height * (1 - sq))), Image.LANCZOS)
                 if abs(hiz) > 1.5:
                     tb = tb.rotate(-max(-12, min(12, hiz * .6)), expand=True, resample=Image.BICUBIC)
+                elif o.get("egil"):   # yas: baş öne eğilir, yavaşça sallanır
+                    eg = ease(min(1, yerel / 1.5)); tb = tb.rotate(-o.get("egil_yon", 1) * (9 * eg + 2.5 * math.sin(t * 1.6)), expand=True, resample=Image.BICUBIC)
+                    y += 25 * eg
                 cy_ = y - hop - konus_hop + bob - (1 - giris) * 120
                 img.alpha_composite(tb, (int(x - tb.width / 2 + titre), int(cy_ - tb.height / 2)))
                 if o.get("kilic"):
@@ -671,9 +675,10 @@ def main(js, cikti):
             if t < zam[-1][1]:
                 evrim2.altyazi(d, s["soz"], yerel, sn)
         drama2.bant(img); d = ImageDraw.Draw(img)
-        if b.get("logo"):
+        gor_logo = t < 2.5 or t > zam[-1][1] - 0.3
+        if b.get("logo") and gor_logo:
             f = motor.font(40); d.text((40, 34), b["logo"], font=f, fill=(255, 214, 0))
-        if b.get("bolum"):
+        if b.get("bolum") and gor_logo:
             f = motor.font(40); w = d.textlength(b["bolum"], font=f)
             d.rounded_rectangle((W - w - 70, 26, W - 30, 86), 12, fill=(200, 30, 40)); d.text((W - w - 50, 30), b["bolum"], font=f, fill=(255, 255, 255))
         sonb = zam[-1][1]
