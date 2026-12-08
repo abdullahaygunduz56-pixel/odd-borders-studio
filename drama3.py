@@ -478,6 +478,9 @@ def main(js, cikti):
             img = big.crop((xo, (big.height - H) // 2, xo + W, (big.height - H) // 2 + H)).convert("RGBA")
             gr = Image.new("L", (1, H)); gr.putdata([int(max(0, (yy - H * .55) / (H * .45)) * 200) for yy in range(H)])
             img = Image.composite(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, gr.resize((W, H)))
+            if s.get("parlak"):
+                from PIL import ImageEnhance
+                img = ImageEnhance.Brightness(img.convert("RGB")).enhance(s["parlak"]).convert("RGBA")
             if s.get("sepya"):
                 g_ = ImageOps.grayscale(img.convert("RGB")); img = Image.blend(img, ImageOps.colorize(g_, (40, 25, 10), (240, 220, 180)).convert("RGBA"), .35)
             if s.get("gunbatimi"):

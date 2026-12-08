@@ -1,0 +1,349 @@
+{
+ "dil": "en",
+ "stil": "parsomen",
+ "logo": "THE ODD BORDERS",
+ "kamera_kutu": [
+  14,
+  39,
+  29,
+  47.5
+ ],
+ "kirp": [
+  10,
+  36,
+  32,
+  50
+ ],
+ "soru": "Which country should we tell next?",
+ "yorum_cagri": "TELL US IN THE COMMENTS",
+ "kaynak_yazi": "Borders approximate: historical-basemaps (GPL-3.0) · Dramatized narration",
+ "sesler": {
+  "N": {
+   "ses": "en-GB-MaisieNeural",
+   "hiz": "-8%"
+  },
+  "C": {
+   "ses": "en-GB-MaisieNeural",
+   "hiz": "-8%"
+  },
+  "SR": {
+   "ses": "en-GB-RyanNeural",
+   "hiz": "-8%",
+   "perde": "-6Hz"
+  },
+  "OS": {
+   "ses": "en-US-GuyNeural",
+   "hiz": "-12%",
+   "perde": "-10Hz"
+  }
+ },
+ "sahneler": [
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_1800",
+    [
+     "Ottoman Empire"
+    ],
+    [
+     200,
+     40,
+     50
+    ]
+   ],
+   "merkez": [
+    20.5,
+    44.0
+   ],
+   "kim": "C",
+   "kul": 50,
+   "yil": "SERBIA",
+   "ortam": [
+    "ruzgar"
+   ],
+   "zoom": 0.5,
+   "soz": "For over three hundred years, my country didn't exist on any map.",
+   "ek": 0.4,
+   "oyuncular": {
+    "SR": {
+     "bayrak": "sirbistan",
+     "boy": 640,
+     "mod": "uzgun",
+     "egil": true,
+     "px": [
+      [
+       0,
+       540,
+       980
+      ],
+      [
+       1,
+       540,
+       990
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_1800",
+    [
+     "Ottoman Empire"
+    ],
+    [
+     200,
+     40,
+     50
+    ]
+   ],
+   "kim": "C",
+   "yil": "1800",
+   "yazi": "Inside an empire",
+   "zoom0": 0.3,
+   "merkez": [
+    21,
+    43.5
+   ],
+   "soz": "We lived inside a great empire. Our language survived only in our songs.",
+   "ek": 0.3,
+   "oyuncular": {
+    "OS": {
+     "bayrak": "bayrak/osmanli_kare.png",
+     "boy": 330,
+     "mod": "normal",
+     "yol": [
+      [
+       0,
+       26.0,
+       41.6
+      ],
+      [
+       1,
+       26.0,
+       41.6
+      ]
+     ]
+    },
+    "SR": {
+     "bayrak": "sirbistan",
+     "boy": 190,
+     "mod": "uzgun",
+     "yol": [
+      [
+       0,
+       20.8,
+       44.2
+      ],
+      [
+       1,
+       20.8,
+       44.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_1800",
+    [
+     "Ottoman Empire"
+    ],
+    [
+     200,
+     40,
+     50
+    ]
+   ],
+   "kim": "C",
+   "yil": "1804",
+   "yazi": "The uprising",
+   "zoom0": 0.6,
+   "merkez": [
+    20.8,
+    44.0
+   ],
+   "vurus": true,
+   "ortam": [
+    "kalabalik",
+    "nal"
+   ],
+   "soz": "Then, in 1804, farmers picked up their weapons.",
+   "ek": 0.3,
+   "toz": [
+    [
+     0.45,
+     1.0,
+     20.6,
+     44.1
+    ]
+   ],
+   "ordular": [
+    {
+     "tip": "sovalye",
+     "kalkan": [
+      198,
+      54,
+      60
+     ],
+     "sancak_bayrak": "sirbistan",
+     "sayi": 12,
+     "sutun": 4,
+     "olcek": 3.0,
+     "yol": [
+      [
+       0,
+       19.2,
+       45.0
+      ],
+      [
+       1,
+       20.3,
+       44.3
+      ]
+     ]
+    },
+    {
+     "tip": "yeniceri",
+     "kalkan": [
+      200,
+      30,
+      40
+     ],
+     "sancak_bayrak": "bayrak/osmanli_kare.png",
+     "sayi": 12,
+     "sutun": 4,
+     "olcek": 3.0,
+     "yol": [
+      [
+       0,
+       22.6,
+       43.0
+      ],
+      [
+       1,
+       21.2,
+       43.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_1800",
+    [
+     "Ottoman Empire"
+    ],
+    [
+     200,
+     40,
+     50
+    ]
+   ],
+   "merkez": [
+    20.8,
+    44.0
+   ],
+   "kim": "SR",
+   "zoom": 0.3,
+   "soz": "This land is our home.",
+   "ek": 0.3,
+   "oyuncular": {
+    "SR": {
+     "bayrak": "sirbistan",
+     "boy": 540,
+     "mod": "kizgin",
+     "px": [
+      [
+       0,
+       400,
+       920
+      ],
+      [
+       1,
+       410,
+       920
+      ]
+     ]
+    },
+    "OS": {
+     "bayrak": "bayrak/osmanli_kare.png",
+     "boy": 300,
+     "mod": "sok",
+     "px": [
+      [
+       0,
+       850,
+       1250
+      ],
+      [
+       1,
+       850,
+       1250
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_1878",
+    [
+     "Serbia"
+    ],
+    [
+     198,
+     54,
+     60
+    ]
+   ],
+   "kim": "C",
+   "yil": "1878",
+   "yazi": "Free again",
+   "gunbatimi": true,
+   "vurus": true,
+   "zoom0": 0.6,
+   "merkez": [
+    20.8,
+    44.0
+   ],
+   "soz": "Seventy four years later, Serbia was finally free.",
+   "ek": 0.9,
+   "kaleler": [
+    {
+     "lon": 20.46,
+     "lat": 44.82,
+     "ad": "Belgrade",
+     "bayrak": "sirbistan",
+     "olcek": 2.0
+    }
+   ],
+   "oyuncular": {
+    "SR": {
+     "bayrak": "sirbistan",
+     "boy": 320,
+     "mod": "gurur",
+     "tac": true,
+     "yol": [
+      [
+       0,
+       21.4,
+       43.3
+      ],
+      [
+       1,
+       21.6,
+       43.6
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

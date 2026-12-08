@@ -66,10 +66,10 @@ def poly_ciz(d, g, P, fill, line, w):
     for p in getattr(g, "geoms", [g]):
         if p.geom_type != "Polygon" or p.is_empty:
             continue
-        pts = [P(*c) for c in p.exterior.coords]
+        pts = [P(*c[:2]) for c in p.exterior.coords]
         d.polygon(pts, fill=fill)
         for h in p.interiors:
-            d.polygon([P(*c) for c in h.coords], fill=(0, 0, 0, 0))
+            d.polygon([P(*c[:2]) for c in h.coords], fill=(0, 0, 0, 0))
         d.line(pts, fill=line, width=w)
 
 

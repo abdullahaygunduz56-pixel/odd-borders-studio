@@ -19,3 +19,6 @@ nasri.png: Nasrid Flag.svg | CC BY-SA 4.0
 kastilya.png: Flag of Castile and León.svg | CC BY 3.0
 emevi.png: Umayyad Flag.svg | PD
 ingiltere.png: Flag of the United Kingdom (1-2).svg | PD
+meksika.png: Flag of Mexico.svg | PD
+hawaii.png: Flag of Hawaii.svg | PD
+abd.png: Flag of the United States.svg | PD

@@ -1,0 +1,403 @@
+{
+ "dil": "en",
+ "stil": "parsomen",
+ "logo": "THE ODD BORDERS",
+ "kamera_kutu": [
+  -124,
+  14,
+  -86,
+  43
+ ],
+ "kirp": [
+  -130,
+  10,
+  -80,
+  50
+ ],
+ "soru": "Did you know this?",
+ "yorum_cagri": "TELL US IN THE COMMENTS",
+ "kaynak_yazi": "Borders approximate: historical-basemaps (GPL-3.0), Natural Earth · Dramatized narration",
+ "sesler": {
+  "N": {
+   "ses": "en-US-AnaNeural",
+   "hiz": "-8%"
+  },
+  "C": {
+   "ses": "en-US-AnaNeural",
+   "hiz": "-8%"
+  },
+  "US": {
+   "ses": "en-US-GuyNeural",
+   "hiz": "-8%",
+   "perde": "-12Hz"
+  },
+  "Q": {
+   "ses": "en-US-AvaNeural",
+   "hiz": "-12%"
+  }
+ },
+ "sahneler": [
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "ozel_meksika1821",
+    [
+     "Mexico 1821"
+    ],
+    [
+     0,
+     130,
+     70
+    ]
+   ],
+   "kim": "C",
+   "kul": 40,
+   "yil": "1848",
+   "ortam": [
+    "ruzgar"
+   ],
+   "zoom": 0.5,
+   "soz": "In 1848, my country lost half of everything it had.",
+   "ek": 0.4,
+   "oyuncular": {
+    "MX": {
+     "bayrak": "bayrak/meksika.png",
+     "boy": 640,
+     "mod": "uzgun",
+     "egil": true,
+     "px": [
+      [
+       0,
+       540,
+       980
+      ],
+      [
+       1,
+       540,
+       990
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "ozel_meksika1821",
+    [
+     "Mexico 1821"
+    ],
+    [
+     0,
+     130,
+     70
+    ]
+   ],
+   "kim": "C",
+   "yil": "1821",
+   "yazi": "Mexico",
+   "vurus": true,
+   "soz": "When we became free in 1821, our land reached all the way to Oregon.",
+   "ek": 0.3,
+   "oyuncular": {
+    "MX": {
+     "bayrak": "bayrak/meksika.png",
+     "boy": 300,
+     "mod": "gurur",
+     "tac": false,
+     "yol": [
+      [
+       0,
+       -102,
+       24
+      ],
+      [
+       1,
+       -101.5,
+       24.5
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekiller": [
+    [
+     0,
+     "ozel_meksika1821",
+     [
+      "Mexico 1821"
+     ],
+     [
+      0,
+      130,
+      70
+     ]
+    ],
+    [
+     0.55,
+     "world_1880",
+     [
+      "Mexico"
+     ],
+     [
+      0,
+      130,
+      70
+     ]
+    ]
+   ],
+   "rakip": [
+    [
+     "ozel_meksika1821",
+     [
+      "Ceded lands"
+     ]
+    ]
+   ],
+   "kim": "C",
+   "yil": "1846",
+   "yazi": "War",
+   "vurus": true,
+   "ortam": [
+    "nal",
+    "kalabalik"
+   ],
+   "toz": [
+    [
+     0.35,
+     0.6,
+     -103,
+     30
+    ]
+   ],
+   "soz": "Then war came. When it ended, California, Arizona, Nevada and Texas were gone.",
+   "ek": 0.3,
+   "ordular": [
+    {
+     "tip": "sovalye",
+     "kalkan": [
+      40,
+      70,
+      160
+     ],
+     "sancak_bayrak": "bayrak/abd.png",
+     "sayi": 16,
+     "sutun": 4,
+     "olcek": 3.0,
+     "yol": [
+      [
+       0,
+       -96,
+       37.5
+      ],
+      [
+       0.5,
+       -102,
+       31
+      ],
+      [
+       1,
+       -104,
+       30
+      ]
+     ]
+    }
+   ],
+   "oyuncular": {
+    "US": {
+     "bayrak": "bayrak/abd.png",
+     "boy": 300,
+     "mod": "sinsi",
+     "yol": [
+      [
+       0,
+       -93,
+       40
+      ],
+      [
+       1,
+       -110,
+       36
+      ]
+     ]
+    },
+    "MX": {
+     "bayrak": "bayrak/meksika.png",
+     "boy": 240,
+     "mod": "uzgun",
+     "yol": [
+      [
+       0,
+       -101.5,
+       24.5
+      ],
+      [
+       1,
+       -101.5,
+       23.8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_1880",
+    [
+     "Mexico"
+    ],
+    [
+     0,
+     130,
+     70
+    ]
+   ],
+   "kim": "US",
+   "zoom": 0.3,
+   "soz": "Those lands are ours now.",
+   "ek": 0.4,
+   "oyuncular": {
+    "US": {
+     "bayrak": "bayrak/abd.png",
+     "boy": 540,
+     "mod": "sinsi",
+     "px": [
+      [
+       0,
+       420,
+       920
+      ],
+      [
+       1,
+       430,
+       920
+      ]
+     ]
+    },
+    "MX": {
+     "bayrak": "bayrak/meksika.png",
+     "boy": 280,
+     "mod": "uzgun",
+     "px": [
+      [
+       0,
+       850,
+       1250
+      ],
+      [
+       1,
+       850,
+       1250
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_1880",
+    [
+     "Mexico"
+    ],
+    [
+     0,
+     130,
+     70
+    ]
+   ],
+   "rakip": [
+    [
+     "ozel_meksika1821",
+     [
+      "Ceded lands"
+     ]
+    ]
+   ],
+   "kim": "C",
+   "griton": true,
+   "yazi": "Half of Mexico",
+   "zoom": 0.3,
+   "soz": "Families who had lived there for generations woke up in another country.",
+   "ek": 0.3,
+   "oyuncular": {
+    "MX": {
+     "bayrak": "bayrak/meksika.png",
+     "boy": 260,
+     "mod": "uzgun",
+     "egil": true,
+     "yol": [
+      [
+       0,
+       -101.5,
+       24
+      ],
+      [
+       1,
+       -101.5,
+       24
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "siyah",
+   "kim": "Q",
+   "sessiz": true,
+   "alinti": "We didn't cross the border. The border crossed us.",
+   "kaynak": "— a saying in the American Southwest",
+   "ek": 1.5,
+   "soz": "We didn't cross the border... The border crossed us."
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_1880",
+    [
+     "Mexico"
+    ],
+    [
+     0,
+     130,
+     70
+    ]
+   ],
+   "rakip": [
+    [
+     "ozel_meksika1821",
+     [
+      "Ceded lands"
+     ]
+    ]
+   ],
+   "kim": "C",
+   "yil": "TODAY",
+   "gunbatimi": true,
+   "soz": "Today, those lands are home to millions of Mexican-Americans.",
+   "ek": 0.9,
+   "oyuncular": {
+    "MX": {
+     "bayrak": "bayrak/meksika.png",
+     "boy": 280,
+     "mod": "normal",
+     "yol": [
+      [
+       0,
+       -101.5,
+       24
+      ],
+      [
+       1,
+       -101.5,
+       24.3
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}
