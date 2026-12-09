@@ -22,3 +22,4 @@ ingiltere.png: Flag of the United Kingdom (1-2).svg | PD
 meksika.png: Flag of Mexico.svg | PD
 hawaii.png: Flag of Hawaii.svg | PD
 abd.png: Flag of the United States.svg | PD
+hindistan.png: Flag of India.svg | PD | Wikimedia Commons
