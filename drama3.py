@@ -678,7 +678,7 @@ def main(js, cikti):
             if t < zam[-1][1]:
                 evrim2.altyazi(d, s["soz"], yerel, sn)
         drama2.bant(img); d = ImageDraw.Draw(img)
-        gor_logo = t < 2.5 or t > zam[-1][1] - 0.3
+        gor_logo = t > zam[-1][1] - 0.3  # ilk karede logo yok (kaydirma)
         if b.get("logo") and gor_logo:
             f = motor.font(40); d.text((40, 34), b["logo"], font=f, fill=(255, 214, 0))
         if b.get("bolum") and gor_logo:

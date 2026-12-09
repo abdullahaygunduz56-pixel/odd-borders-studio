@@ -1,0 +1,296 @@
+{
+ "dil": "en",
+ "stil": "parsomen",
+ "logo": "THE ODD BORDERS",
+ "yorum_cagri": "TELL US IN THE COMMENTS",
+ "kamera_kutu": [
+  68,
+  8,
+  92,
+  30
+ ],
+ "kirp": [
+  55,
+  2,
+  100,
+  38
+ ],
+ "soru": "What else did India give the world?",
+ "kaynak_yazi": "Borders approximate: historical-basemaps (GPL-3.0) · Dramatized narration",
+ "sesler": {
+  "N": {
+   "ses": "en-IN-NeerjaNeural",
+   "hiz": "-6%"
+  },
+  "C": {
+   "ses": "en-IN-NeerjaNeural",
+   "hiz": "-6%"
+  },
+  "IN": {
+   "ses": "en-IN-PrabhatNeural",
+   "hiz": "-6%"
+  }
+ },
+ "sahneler": [
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_2010",
+    [
+     "India"
+    ],
+    [
+     255,
+     153,
+     51
+    ]
+   ],
+   "merkez": [
+    79,
+    22
+   ],
+   "kim": "N",
+   "yil": "INDIA",
+   "yazi": "0",
+   "zoom": 0.4,
+   "vurus": true,
+   "soz": "India gave the world something you use every single second. And no, it's not spices.",
+   "ek": 0.3,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 640,
+     "mod": "gurur",
+     "px": [
+      [
+       0,
+       540,
+       980
+      ],
+      [
+       1,
+       540,
+       990
+      ]
+     ],
+     "zipla_gir": true
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekiller": [
+    [
+     0,
+     "world_600",
+     [
+      "Kanauj",
+      "Chalukyas",
+      "Pallavas"
+     ],
+     [
+      255,
+      153,
+      51
+     ]
+    ]
+   ],
+   "kim": "IN",
+   "yil": "628 AD",
+   "yazi": "Zero becomes a number",
+   "zoom0": 0.2,
+   "merkez": [
+    78,
+    22
+   ],
+   "soz": "In 628, our mathematician Brahmagupta wrote the first rules for zero.",
+   "ek": 0.3,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 300,
+     "mod": "gurur",
+     "yol": [
+      [
+       0,
+       78,
+       23
+      ],
+      [
+       1,
+       78.3,
+       23.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekiller": [
+    [
+     0,
+     "world_800",
+     [
+      "Abbasid Caliphate"
+     ],
+     [
+      30,
+      120,
+      60
+     ]
+    ]
+   ],
+   "kim": "N",
+   "yil": "800 AD",
+   "yazi": "\"Arabic\" numerals?",
+   "zoom0": -0.6,
+   "merkez": [
+    60,
+    28
+   ],
+   "soz": "Arab scholars carried our numbers west. Europe called them Arabic numerals. They were Indian.",
+   "ek": 0.3,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 240,
+     "mod": "sinsi",
+     "yol": [
+      [
+       0,
+       78,
+       22
+      ],
+      [
+       1,
+       60,
+       30
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "yakin",
+   "sekiller": [
+    [
+     0,
+     "world_600",
+     [
+      "Kanauj"
+     ],
+     [
+      255,
+      153,
+      51
+     ]
+    ],
+    [
+     0,
+     "world_600",
+     [
+      "Sasanian Empire"
+     ],
+     [
+      160,
+      40,
+      40
+     ]
+    ]
+   ],
+   "merkez": [
+    70,
+    28
+   ],
+   "kim": "IN",
+   "yil": "CHESS",
+   "yazi": "Chaturanga",
+   "zoom": 0.3,
+   "soz": "We also gave the world chess. The Persians learned it from us.",
+   "ek": 0.3,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 460,
+     "mod": "gurur",
+     "px": [
+      [
+       0,
+       330,
+       980
+      ],
+      [
+       1,
+       340,
+       980
+      ]
+     ],
+     "kilic": true
+    },
+    "PE": {
+     "bayrak": "bayrak/sasani.png",
+     "boy": 380,
+     "mod": "sok",
+     "px": [
+      [
+       0,
+       790,
+       1020
+      ],
+      [
+       1,
+       780,
+       1020
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_2010",
+    [
+     "India"
+    ],
+    [
+     255,
+     153,
+     51
+    ]
+   ],
+   "kim": "N",
+   "yil": "TODAY",
+   "yazi": "Every phone. Every computer.",
+   "gunbatimi": true,
+   "zoom0": 0.2,
+   "merkez": [
+    79,
+    22
+   ],
+   "soz": "Today, every phone and every computer runs on an Indian idea. Zero.",
+   "ek": 0.9,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 320,
+     "mod": "gurur",
+     "yol": [
+      [
+       0,
+       79,
+       22
+      ],
+      [
+       1,
+       79,
+       22.4
+      ]
+     ],
+     "tac": true
+    }
+   }
+  }
+ ]
+}

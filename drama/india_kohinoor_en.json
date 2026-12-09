@@ -1,0 +1,344 @@
+{
+ "dil": "en",
+ "stil": "parsomen",
+ "logo": "THE ODD BORDERS",
+ "yorum_cagri": "TELL US IN THE COMMENTS",
+ "kamera_kutu": [
+  66,
+  20,
+  84,
+  36
+ ],
+ "kirp": [
+  55,
+  10,
+  95,
+  42
+ ],
+ "soru": "Should Britain give it back?",
+ "kaynak_yazi": "Borders approximate: historical-basemaps (GPL-3.0) · Dramatized narration",
+ "sesler": {
+  "N": {
+   "ses": "en-IN-NeerjaNeural",
+   "hiz": "-10%"
+  },
+  "C": {
+   "ses": "en-IN-PrabhatNeural",
+   "hiz": "-12%",
+   "perde": "-4Hz"
+  },
+  "D": {
+   "ses": "en-IN-PrabhatNeural",
+   "hiz": "-12%",
+   "perde": "-4Hz"
+  },
+  "UK": {
+   "ses": "en-GB-RyanNeural",
+   "hiz": "-8%",
+   "perde": "-8Hz"
+  },
+  "Q": {
+   "ses": "en-IN-PrabhatNeural",
+   "hiz": "-18%",
+   "perde": "-6Hz"
+  }
+ },
+ "sahneler": [
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_1800",
+    [
+     "Sikhs"
+    ],
+    [
+     230,
+     150,
+     40
+    ]
+   ],
+   "merkez": [
+    74.3,
+    31.5
+   ],
+   "kim": "D",
+   "kul": 40,
+   "yil": "LAHORE, 1849",
+   "yazi": "186 carats",
+   "zoom": 0.4,
+   "ortam": [
+    "ruzgar"
+   ],
+   "soz": "The Koh-i-Noor was the most famous diamond in the world. At ten years old, I had to give it away.",
+   "ek": 0.4,
+   "oyuncular": {
+    "D": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 640,
+     "mod": "uzgun",
+     "px": [
+      [
+       0,
+       540,
+       980
+      ],
+      [
+       1,
+       540,
+       990
+      ]
+     ],
+     "tac": true,
+     "egil": true
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_1800",
+    [
+     "Sikhs"
+    ],
+    [
+     230,
+     150,
+     40
+    ]
+   ],
+   "kim": "D",
+   "yil": "1843",
+   "yazi": "A king at five",
+   "zoom0": 0.3,
+   "merkez": [
+    74.5,
+    31.5
+   ],
+   "kaleler": [
+    {
+     "lon": 74.31,
+     "lat": 31.55,
+     "ad": "Lahore",
+     "bayrak": "bayrak/hindistan.png",
+     "olcek": 1.8
+    }
+   ],
+   "soz": "I became Maharaja when I was five. The diamond shone on my arm.",
+   "ek": 0.3,
+   "oyuncular": {
+    "D": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 280,
+     "mod": "gurur",
+     "yol": [
+      [
+       0,
+       75.6,
+       30.6
+      ],
+      [
+       1,
+       75.8,
+       30.8
+      ]
+     ],
+     "tac": true
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekiller": [
+    [
+     0,
+     "world_1800",
+     [
+      "Sikhs"
+     ],
+     [
+      230,
+      150,
+      40
+     ]
+    ],
+    [
+     0.5,
+     "world_1880",
+     [
+      "British Raj"
+     ],
+     [
+      200,
+      40,
+      50
+     ]
+    ]
+   ],
+   "kim": "D",
+   "yil": "1849",
+   "yazi": "Treaty of Lahore",
+   "zoom0": 0.1,
+   "merkez": [
+    75,
+    30
+   ],
+   "vurus": true,
+   "griton": true,
+   "kaleler": [
+    {
+     "lon": 74.31,
+     "lat": 31.55,
+     "ad": "Lahore",
+     "bayrak": "bayrak/hindistan.png",
+     "bayrak_seq": [
+      [
+       0.5,
+       "bayrak/ingiltere.png"
+      ]
+     ],
+     "olcek": 1.8
+    }
+   ],
+   "soz": "Then the British took my kingdom. The treaty said: the diamond goes to the Queen.",
+   "ek": 0.3,
+   "oyuncular": {
+    "UK": {
+     "bayrak": "bayrak/ingiltere.png",
+     "boy": 300,
+     "mod": "sinsi",
+     "yol": [
+      [
+       0,
+       80,
+       26
+      ],
+      [
+       1,
+       76.5,
+       29.5
+      ]
+     ]
+    },
+    "D": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 240,
+     "mod": "sok",
+     "yol": [
+      [
+       0,
+       75.6,
+       31.6
+      ],
+      [
+       1,
+       75.6,
+       31.6
+      ]
+     ],
+     "tac": true
+    }
+   }
+  },
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_1880",
+    [
+     "British Raj"
+    ],
+    [
+     200,
+     40,
+     50
+    ]
+   ],
+   "merkez": [
+    74.3,
+    31.5
+   ],
+   "kim": "N",
+   "yil": "LONDON, 1852",
+   "yazi": "186 → 105 carats",
+   "zoom": 0.2,
+   "yagmur": true,
+   "ortam": [
+    "yagmur"
+   ],
+   "soz": "They shipped it to London. Then they cut it almost in half, to make it shine more.",
+   "ek": 0.3,
+   "oyuncular": {
+    "UK": {
+     "bayrak": "bayrak/ingiltere.png",
+     "boy": 560,
+     "mod": "gurur",
+     "px": [
+      [
+       0,
+       540,
+       980
+      ],
+      [
+       1,
+       550,
+       980
+      ]
+     ],
+     "tac": true
+    }
+   }
+  },
+  {
+   "zemin": "siyah",
+   "kim": "Q",
+   "sessiz": true,
+   "alinti": "I never saw Punjab again.",
+   "kaynak": "— Maharaja Duleep Singh (dramatized)",
+   "ek": 1.2,
+   "soz": "I never saw Punjab again."
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_2010",
+    [
+     "India"
+    ],
+    [
+     255,
+     153,
+     51
+    ]
+   ],
+   "kim": "N",
+   "yil": "TODAY",
+   "yazi": "Tower of London",
+   "gunbatimi": true,
+   "zoom0": 0.5,
+   "merkez": [
+    78,
+    21
+   ],
+   "soz": "Today it sits in a crown in London. India has asked for it back. The answer is still no.",
+   "ek": 0.9,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 300,
+     "mod": "uzgun",
+     "yol": [
+      [
+       0,
+       78,
+       21
+      ],
+      [
+       1,
+       78,
+       21.2
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

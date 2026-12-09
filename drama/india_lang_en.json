@@ -1,0 +1,256 @@
+{
+ "dil": "en",
+ "stil": "parsomen",
+ "logo": "THE ODD BORDERS",
+ "yorum_cagri": "TELL US IN THE COMMENTS",
+ "kamera_kutu": [
+  68,
+  8,
+  92,
+  30
+ ],
+ "kirp": [
+  55,
+  2,
+  100,
+  38
+ ],
+ "soru": "Should India have ONE national language?",
+ "kaynak_yazi": "Sources: Constitution of India (Art. 343, 8th Schedule) · Census of India 2011 · Borders approximate",
+ "sesler": {
+  "N": {
+   "ses": "en-IN-NeerjaNeural",
+   "hiz": "-6%"
+  },
+  "C": {
+   "ses": "en-IN-NeerjaNeural",
+   "hiz": "-6%"
+  },
+  "IN": {
+   "ses": "en-IN-PrabhatNeural",
+   "hiz": "-6%"
+  }
+ },
+ "sahneler": [
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_2010",
+    [
+     "India"
+    ],
+    [
+     255,
+     153,
+     51
+    ]
+   ],
+   "merkez": [
+    79,
+    22
+   ],
+   "kim": "N",
+   "yil": "INDIA",
+   "yazi": "0 national languages",
+   "zoom": 0.4,
+   "vurus": true,
+   "soz": "India's national language is Hindi, right? Wrong. India doesn't have one.",
+   "ek": 0.3,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 640,
+     "mod": "sok",
+     "px": [
+      [
+       0,
+       540,
+       980
+      ],
+      [
+       1,
+       540,
+       990
+      ]
+     ],
+     "zipla_gir": true
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_2010",
+    [
+     "India"
+    ],
+    [
+     255,
+     153,
+     51
+    ]
+   ],
+   "kim": "N",
+   "yil": "1950",
+   "yazi": "Not in the constitution",
+   "zoom0": 0.2,
+   "merkez": [
+    79,
+    22
+   ],
+   "soz": "It's not in the constitution. Not in any law. Hindi and English are only official languages of the government.",
+   "ek": 0.3,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 300,
+     "mod": "normal",
+     "yol": [
+      [
+       0,
+       79,
+       22
+      ],
+      [
+       1,
+       79,
+       22.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_2010",
+    [
+     "India"
+    ],
+    [
+     255,
+     153,
+     51
+    ]
+   ],
+   "kim": "N",
+   "yil": "TODAY",
+   "yazi": "22 official languages",
+   "zoom0": 0.3,
+   "merkez": [
+    79,
+    22
+   ],
+   "vurus": true,
+   "soz": "The constitution lists twenty two languages. And India speaks hundreds more.",
+   "ek": 0.3,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 300,
+     "mod": "gurur",
+     "yol": [
+      [
+       0,
+       79,
+       22
+      ],
+      [
+       1,
+       79,
+       22.2
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "yakin",
+   "sekil": [
+    "world_2010",
+    [
+     "India"
+    ],
+    [
+     255,
+     153,
+     51
+    ]
+   ],
+   "merkez": [
+    79,
+    20
+   ],
+   "kim": "N",
+   "yil": "CENSUS 2011",
+   "yazi": "56% NOT Hindi",
+   "zoom": 0.3,
+   "soz": "And more than half of Indians don't speak Hindi as their mother tongue.",
+   "ek": 0.3,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 560,
+     "mod": "sinsi",
+     "px": [
+      [
+       0,
+       540,
+       980
+      ],
+      [
+       1,
+       550,
+       980
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "zemin": "harita",
+   "sekil": [
+    "world_2010",
+    [
+     "India"
+    ],
+    [
+     255,
+     153,
+     51
+    ]
+   ],
+   "kim": "IN",
+   "yil": "INDIA",
+   "yazi": "One country. 22 voices.",
+   "gunbatimi": true,
+   "zoom0": 0.2,
+   "merkez": [
+    79,
+    22
+   ],
+   "soz": "One country. Twenty two voices. So, prove me wrong.",
+   "ek": 0.9,
+   "oyuncular": {
+    "IN": {
+     "bayrak": "bayrak/hindistan.png",
+     "boy": 320,
+     "mod": "gurur",
+     "yol": [
+      [
+       0,
+       79,
+       22
+      ],
+      [
+       1,
+       79,
+       22.4
+      ]
+     ],
+     "tac": true
+    }
+   }
+  }
+ ]
+}
