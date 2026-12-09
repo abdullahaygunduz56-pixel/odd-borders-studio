@@ -314,3 +314,4 @@ E HaberKlipleri klasörü, F binance videosunu tamamla, H kanal profilleri, G ko
   İlk kare = ülke topu/bayrak + büyük iddia; logo açılışta olmayacak (drama3 logo ilk 2.5 sn -> kaldır). 20-30 sn.
   Büyük nüfuslu kitleler: Hindistan, Endonezya, Filipinler, Brezilya, Meksika, Polonya, Türkiye.
 - Hawaii/Serbia/Mexico tutma grafiği ~11 Ara'da hazır, tekrar bak.
+- 10 Ara: HİNDİSTAN GÜNÜ planlandı (yeni yapı: tek ülke/gün; 02 gurur, 16 tartışma "Prove me wrong", 22 duygusal). india_pride_en / india_lang_en / india_kohinoor_en. Sabit yorumlar 22:00 sonrası. Süreler 36-42 sn -> sonraki pakette 25-30 sn'ye indir.
