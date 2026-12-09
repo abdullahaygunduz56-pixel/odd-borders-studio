@@ -303,3 +303,14 @@ E HaberKlipleri klasörü, F binance videosunu tamamla, H kanal profilleri, G ko
 - Evolution of Türkiye/Iran/Egypt (EN, evrim2.py) 3 Ara 02:00/16:00/22:00. Eski 3 Ara Shorts'ları 6 Ara 16:00, 22:00, 7 Ara 02:00'ye kaydı.
 - DİKKAT: YouTube otomatik çeviriyi taslak dosya adından yapıyor → videoyu yükleyince başlığı HEMEN gir; yanlış otomatik çevirileri sil (misir_en'de 14 dil silindi). Türkiye/İran için 3 Ara akşamı kontrol.
 - "×" işareti Anton fontunda yok → "X" kullan.
+
+## 9 Ara 2026 — Kanal analizi (eklenti raporu)
+- 28g: 54.4k görüntüleme, %95.7 Shorts akışı, abone 23 (net +20), %99 yeni izleyici.
+- KAZANANLAR (devam oranı >%40): Poland %46 (1506, 25 beğeni), Oldest Republic %42 (1547, 19 beğeni), Indian Islands %44. Atlantic->Pacific %30 (1407).
+- KAYBEDENLER (%5-10): genel coğrafya bilgisi (Lake, Landlocked Navy, Caspian, Russia vs Pluto, Alaska, Point Roberts, Kentucky), Granada %10.
+- Tüm zamanlar top: India-Sri Lanka yürüyüş 4432, Zigzag island, Egypt square, Michigan, San Marino.
+- Kitle: ABD %21, TR %10, Hindistan %9, UK %5, Endonezya %5; erkek %76, 25-44 yaş.
+- KARAR: ülke kimliği/gurur/kayıp konuları (izleyici "benim ülkem" diyor, yorum yazıyor). Genel trivia bırakılıyor.
+  İlk kare = ülke topu/bayrak + büyük iddia; logo açılışta olmayacak (drama3 logo ilk 2.5 sn -> kaldır). 20-30 sn.
+  Büyük nüfuslu kitleler: Hindistan, Endonezya, Filipinler, Brezilya, Meksika, Polonya, Türkiye.
+- Hawaii/Serbia/Mexico tutma grafiği ~11 Ara'da hazır, tekrar bak.
