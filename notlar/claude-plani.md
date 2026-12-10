@@ -315,3 +315,15 @@ E HaberKlipleri klasörü, F binance videosunu tamamla, H kanal profilleri, G ko
   Büyük nüfuslu kitleler: Hindistan, Endonezya, Filipinler, Brezilya, Meksika, Polonya, Türkiye.
 - Hawaii/Serbia/Mexico tutma grafiği ~11 Ara'da hazır, tekrar bak.
 - 10 Ara: HİNDİSTAN GÜNÜ planlandı (yeni yapı: tek ülke/gün; 02 gurur, 16 tartışma "Prove me wrong", 22 duygusal). india_pride_en / india_lang_en / india_kohinoor_en. Sabit yorumlar 22:00 sonrası. Süreler 36-42 sn -> sonraki pakette 25-30 sn'ye indir.
+
+## 10 Ara 2026 — KANAL DÖNÜŞÜMÜ: "US Brief Daily" (ABD gündem haberleri)
+- Kullanıcı kararı: The Odd Borders -> US Brief Daily (isim henüz Studio'da değiştirilmedi; eklentiye yaptırılacak).
+- Format: uzun video 8-12 dk, 16:9, ABD gündemi. Kurs modeli: RetoldJustice (BREAKING tarzı, 45+ ABD kitlesi, yüksek RPM).
+- GÖRÜNTÜ: harita motoru/countryball/eski kanal öğeleri KULLANILMAYACAK (kullanıcı sevmedi). Gerçek haber görüntüleri:
+  resmî (C-SPAN kürsü, basın toplantısı, Beyaz Saray) + haber kanallarından 5-10 sn parçalar, üstüne anlatım/zoom/alt bant.
+  Content ID riski kullanıcıya söylendi; haber kanalı parçaları az ve kısa tutulacak.
+- Doğruluk: her iddia 2+ kaynak, kaynaklar açıklamada; uydurma "BREAKING" yok.
+- Bulut oturumunda YouTube indirme engelli (bot kontrolü) -> çalışma kullanıcının bilgisayarındaki YEREL oturuma taşındı.
+  Yedek: haber/indir_haber.bat (yt-dlp + ffmpeg indirir, 14 klibin ilk 4 dk'sını 720p indirir, zip'ler).
+- Örnek video 1: haber/shutdown_senaryo.md (Cuma 11 Ara kapanma krizi; Senato 45-50, House 344-74, İran fonu kavgası).
+  Bu konu çok hızlı eskir: render öncesi son durumu tekrar araştır.
